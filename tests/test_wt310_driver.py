@@ -1,9 +1,32 @@
 from drivers.wt310 import WT310
 
-wt = WT310()
+meter = WT310()
 
-wt.connect()
+try:
+    meter.connect()
 
-print(wt.get_id())
+    print("=" * 72)
+    print("WT310 Driver Validation")
+    print("=" * 72)
 
-wt.disconnect()
+    print()
+    print("ID:")
+    print(meter.get_id())
+
+    print()
+    print("Voltage:")
+    print(meter.read_voltage())
+
+    print()
+    print("Current:")
+    print(meter.read_current())
+
+    print()
+    print("Power:")
+    print(meter.read_power())
+
+finally:
+    meter.disconnect()
+
+    print()
+    print("Disconnect Complete")

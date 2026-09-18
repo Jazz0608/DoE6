@@ -7,13 +7,7 @@ try:
 
     result = meter.measure()
 
-    print()
-    print("Power Meter Controller Result")
-    print("-" * 40)
     print(result)
 
 finally:
     meter.disconnect()
-
-    print()
-    print("Disconnect Complete")

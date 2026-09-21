@@ -1,6 +1,7 @@
 from pathlib import Path
 
 from drivers.profile_loader import load_profile
+from drivers.executor import run_profile
 
 
 def profile_list():
@@ -36,3 +37,10 @@ def profile_show(profile_name):
             f"PDO={point.voltage}V "
             f"LOAD={point.current:.1f}A"
         )
+
+
+def run(profile_name):
+
+    run_profile(
+        profile_name
+    )

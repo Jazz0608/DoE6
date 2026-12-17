@@ -1,0 +1,6 @@
+2026-12-11 13:08:08,353  INFO      Log file: /home/pi/Documents/github/DoE6/logs/execution_20261211_130808.log
+2026-12-11 13:08:08,401  INFO      Loaded 18 power profiles
+2026-12-11 13:08:08,406  INFO      Using fallback port /dev/ttyUSB1 for CHROMA_1
+2026-12-11 13:08:08,407  INFO      Using fallback port /dev/ttyUSB0 for CHROMA_2
+2026-12-11 13:08:08,408  INFO      Chroma port map: ['C3', 'A1', 'C1', 'C2']
+2026-12-11 13:08:08,411  INFO      WT310 connected: /dev/usbtmc0

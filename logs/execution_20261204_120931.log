@@ -1,0 +1,198 @@
+2026-12-04 12:09:31,162  INFO      Log file: /home/pi/Documents/github/DoE6/logs/execution_20261204_120931.log
+2026-12-04 12:09:31,212  INFO      Loaded 18 power profiles
+2026-12-04 12:09:31,217  INFO      Chroma port map: ['A1', 'A2', 'C1', 'C2']
+2026-12-04 12:09:31,711  WARNING   WT310 not found, Pi/PF will be empty: WT310 not found. Checked USB TMC: ['/dev/usbtmc0'], RS-232: ['/dev/ttyUSB0', '/dev/ttyUSB1']
+2026-12-04 12:10:02,732  INFO      execute_by_name: scenario=A1 allocation=BC12
+2026-12-04 12:10:02,732  INFO      ============================================================
+2026-12-04 12:10:02,733  INFO      EXECUTE START  allocation={'A1': 'BC12'}
+2026-12-04 12:10:02,733  INFO      ============================================================
+2026-12-04 12:10:02,733  INFO      Ports: ['A1'] | Combinations: 1
+2026-12-04 12:10:02,734  INFO      Waiting for device reset...
+2026-12-04 12:10:05,734  INFO      KT002 CONNECT KT002_A
+2026-12-04 12:10:08,906  WARNING   KT002 RESET WARNING KT002_A: expected_header must be an integer
+2026-12-04 12:10:11,958  WARNING   KT002 PING WARNING KT002_A: expected KT002 acknowledgement 0x80000009 was not received before timeout
+2026-12-04 12:10:11,959  INFO      KT002 CONNECTED KT002_A
+2026-12-04 12:10:11,959  INFO      KT002 CONNECT KT002_D
+2026-12-04 12:10:15,135  WARNING   KT002 RESET WARNING KT002_D: expected_header must be an integer
+2026-12-04 12:10:18,190  WARNING   KT002 PING WARNING KT002_D: expected KT002 acknowledgement 0x80000009 was not received before timeout
+2026-12-04 12:10:18,190  INFO      KT002 CONNECTED KT002_D
+2026-12-04 12:10:18,190  INFO      KT002 CONNECT KT002_C
+2026-12-04 12:10:21,361  WARNING   KT002 RESET WARNING KT002_C: expected_header must be an integer
+2026-12-04 12:10:24,416  WARNING   KT002 PING WARNING KT002_C: expected KT002 acknowledgement 0x80000009 was not received before timeout
+2026-12-04 12:10:24,416  INFO      KT002 CONNECTED KT002_C
+2026-12-04 12:10:24,416  INFO      KT002 CONNECT KT002_B
+2026-12-04 12:10:27,588  WARNING   KT002 RESET WARNING KT002_B: expected_header must be an integer
+2026-12-04 12:10:30,640  WARNING   KT002 PING WARNING KT002_B: expected KT002 acknowledgement 0x80000009 was not received before timeout
+2026-12-04 12:10:30,641  INFO      KT002 CONNECTED KT002_B
+2026-12-04 12:10:30,641  INFO      CHROMA CONNECT /dev/ttyUSB0
+2026-12-04 12:10:30,650  INFO      CHROMA CONNECTED /dev/ttyUSB0
+2026-12-04 12:10:30,651  INFO      CHROMA CONNECT /dev/ttyUSB1
+2026-12-04 12:10:30,659  INFO      CHROMA CONNECTED /dev/ttyUSB1
+2026-12-04 12:10:30,660  INFO      COMBO [1/1]: A1 5V/2.4A
+2026-12-04 12:10:40,831  WARNING     A1 5V attempt 1 failed: Timed out waiting for Source Capabilities, retrying...
+2026-12-04 12:10:44,341  WARNING     A1 5V attempt 2 failed: 0:/lua/user/onBoot_2ERROR:LUA:0:/lua/user/onBoot_261118.lua:235: fastChgTrig is alr61118.lua:235: fastChgTrig is already open., retrying...
+2026-12-04 12:10:47,804  WARNING     A1 5V attempt 3 failed: 0:/lua/user/onBoot_261118.lua:235: fastChgTrig is alrLUA ERROR: 0:/lua/user/onBoot_261118.lua:235: fastChgTrig is already open., retrying...
+2026-12-04 12:10:51,314  ERROR       A1 ERROR 5V: all 4 attempts failed: 0:/lua/user/onBoot_261118.lua:235: fastChgTrig is alrLUA ERROR: 0:/lua/user/onBoot_261118.lua:235: fastChgTrig is already open.
+2026-12-04 12:10:51,608  INFO      CHROMA DISCONNECTED /dev/ttyUSB0
+2026-12-04 12:10:51,635  INFO      CHROMA DISCONNECTED /dev/ttyUSB1
+2026-12-04 12:10:56,636  INFO      KT002 CLOSED KT002_A
+2026-12-04 12:11:01,637  INFO      KT002 CLOSED KT002_D
+2026-12-04 12:11:06,638  INFO      KT002 CLOSED KT002_C
+2026-12-04 12:11:11,639  INFO      KT002 CLOSED KT002_B
+2026-12-04 12:11:11,639  INFO      EXECUTE END
+2026-12-04 12:11:11,641  INFO      CSV report: /home/pi/Documents/github/DoE6/reports/20261204_121111_A1_BC12.csv
+2026-12-04 12:11:11,761  INFO      Excel report: /home/pi/Documents/github/DoE6/reports/20261204_121111_A1_BC12.xlsx
+2026-12-04 12:11:53,411  INFO      execute_by_name: scenario=C1 allocation=BC12
+2026-12-04 12:11:53,412  INFO      ============================================================
+2026-12-04 12:11:53,412  INFO      EXECUTE START  allocation={'C1': 'BC12'}
+2026-12-04 12:11:53,413  INFO      ============================================================
+2026-12-04 12:11:53,413  INFO      Ports: ['C1'] | Combinations: 1
+2026-12-04 12:11:53,413  INFO      Waiting for device reset...
+2026-12-04 12:11:56,414  INFO      KT002 CONNECT KT002_A
+2026-12-04 12:11:59,586  WARNING   KT002 RESET WARNING KT002_A: expected_header must be an integer
+2026-12-04 12:12:02,638  WARNING   KT002 PING WARNING KT002_A: expected KT002 acknowledgement 0x80000009 was not received before timeout
+2026-12-04 12:12:02,638  INFO      KT002 CONNECTED KT002_A
+2026-12-04 12:12:02,638  INFO      KT002 CONNECT KT002_D
+2026-12-04 12:12:08,716  WARNING   KT002 RESET WARNING KT002_D: expected_header must be an integer
+2026-12-04 12:12:10,848  WARNING   KT002 PING WARNING KT002_D: KT002 USB read failed: [Errno 32] Pipe error
+2026-12-04 12:12:10,848  INFO      KT002 CONNECTED KT002_D
+2026-12-04 12:12:10,849  INFO      KT002 CONNECT KT002_C
+2026-12-04 12:12:14,025  WARNING   KT002 RESET WARNING KT002_C: expected_header must be an integer
+2026-12-04 12:12:17,079  WARNING   KT002 PING WARNING KT002_C: expected KT002 acknowledgement 0x80000009 was not received before timeout
+2026-12-04 12:12:17,080  INFO      KT002 CONNECTED KT002_C
+2026-12-04 12:12:17,080  INFO      KT002 CONNECT KT002_B
+2026-12-04 12:12:20,255  WARNING   KT002 RESET WARNING KT002_B: expected_header must be an integer
+2026-12-04 12:12:23,309  WARNING   KT002 PING WARNING KT002_B: expected KT002 acknowledgement 0x80000009 was not received before timeout
+2026-12-04 12:12:23,309  INFO      KT002 CONNECTED KT002_B
+2026-12-04 12:12:23,309  INFO      CHROMA CONNECT /dev/ttyUSB0
+2026-12-04 12:12:23,319  INFO      CHROMA CONNECTED /dev/ttyUSB0
+2026-12-04 12:12:23,320  INFO      CHROMA CONNECT /dev/ttyUSB1
+2026-12-04 12:12:23,330  INFO      CHROMA CONNECTED /dev/ttyUSB1
+2026-12-04 12:12:23,331  INFO      COMBO [1/1]: C1 5V/2.4A
+2026-12-04 12:12:31,646  INFO        C1 KT002 OK: 5.102V  PDO=0
+2026-12-04 12:12:31,947  INFO        C1 CH1 check #1: 5.105V (expect 4.2~5.8V)
+2026-12-04 12:12:31,947  INFO        LOAD 25%
+2026-12-04 12:12:32,248  INFO        CH1 load_on (25%)
+2026-12-04 12:12:33,250  INFO        Ramp done: 10 steps × 100ms
+2026-12-04 12:12:34,351  INFO        C1 CH1 25%: 5.045V / 0.593A
+2026-12-04 12:12:34,853  INFO        LOAD 50%
+2026-12-04 12:12:35,154  INFO        CH1 load_on (50%)
+2026-12-04 12:12:36,158  INFO        Ramp done: 10 steps × 100ms
+2026-12-04 12:12:37,260  INFO        C1 CH1 50%: 4.995V / 1.194A
+2026-12-04 12:12:37,762  INFO        LOAD 75%
+2026-12-04 12:12:38,063  INFO        CH1 load_on (75%)
+2026-12-04 12:12:39,067  INFO        Ramp done: 10 steps × 100ms
+2026-12-04 12:12:40,168  INFO        C1 CH1 75%: 4.940V / 1.792A
+2026-12-04 12:12:40,669  INFO        LOAD 100%
+2026-12-04 12:12:40,970  INFO        CH1 load_on (100%)
+2026-12-04 12:12:41,973  INFO        Ramp done: 10 steps × 100ms
+2026-12-04 12:12:43,074  INFO        C1 CH1 100%: 4.890V / 2.393A
+2026-12-04 12:12:43,576  INFO      ============================================================
+2026-12-04 12:12:43,576  INFO      NO LOAD TEST
+2026-12-04 12:12:43,577  INFO      ============================================================
+2026-12-04 12:12:45,875  INFO      CHROMA DISCONNECTED /dev/ttyUSB0
+2026-12-04 12:12:45,903  INFO      CHROMA DISCONNECTED /dev/ttyUSB1
+2026-12-04 12:12:50,904  INFO      KT002 CLOSED KT002_A
+2026-12-04 12:12:55,905  INFO      KT002 CLOSED KT002_D
+2026-12-04 12:13:00,905  INFO      KT002 CLOSED KT002_C
+2026-12-04 12:13:05,907  INFO      KT002 CLOSED KT002_B
+2026-12-04 12:13:05,907  INFO      EXECUTE END
+2026-12-04 12:13:05,909  INFO      CSV report: /home/pi/Documents/github/DoE6/reports/20261204_121305_C1_BC12.csv
+2026-12-04 12:13:06,024  INFO      Excel report: /home/pi/Documents/github/DoE6/reports/20261204_121305_C1_BC12.xlsx
+2026-12-04 12:15:46,294  INFO      execute_by_name: scenario=C2 allocation=BC12
+2026-12-04 12:15:46,295  INFO      ============================================================
+2026-12-04 12:15:46,296  INFO      EXECUTE START  allocation={'C2': 'BC12'}
+2026-12-04 12:15:46,296  INFO      ============================================================
+2026-12-04 12:15:46,297  INFO      Ports: ['C2'] | Combinations: 1
+2026-12-04 12:15:46,298  INFO      Waiting for device reset...
+2026-12-04 12:15:49,298  INFO      KT002 CONNECT KT002_A
+2026-12-04 12:15:56,819  WARNING   KT002 RESET WARNING KT002_A: expected_header must be an integer
+2026-12-04 12:16:01,421  WARNING   KT002 PING WARNING KT002_A: expected KT002 acknowledgement 0x80000009 was not received before timeout
+2026-12-04 12:16:01,421  INFO      KT002 CONNECTED KT002_A
+2026-12-04 12:16:01,421  INFO      KT002 CONNECT KT002_D
+2026-12-04 12:16:04,586  WARNING   KT002 RESET WARNING KT002_D: expected_header must be an integer
+2026-12-04 12:16:07,638  WARNING   KT002 PING WARNING KT002_D: expected KT002 acknowledgement 0x80000009 was not received before timeout
+2026-12-04 12:16:07,639  INFO      KT002 CONNECTED KT002_D
+2026-12-04 12:16:07,639  INFO      KT002 CONNECT KT002_C
+2026-12-04 12:16:10,809  WARNING   KT002 RESET WARNING KT002_C: expected_header must be an integer
+2026-12-04 12:16:13,861  WARNING   KT002 PING WARNING KT002_C: expected KT002 acknowledgement 0x80000009 was not received before timeout
+2026-12-04 12:16:13,862  INFO      KT002 CONNECTED KT002_C
+2026-12-04 12:16:13,862  INFO      KT002 CONNECT KT002_B
+2026-12-04 12:16:17,048  WARNING   KT002 RESET WARNING KT002_B: expected_header must be an integer
+2026-12-04 12:16:20,101  WARNING   KT002 PING WARNING KT002_B: expected KT002 acknowledgement 0x80000009 was not received before timeout
+2026-12-04 12:16:20,101  INFO      KT002 CONNECTED KT002_B
+2026-12-04 12:16:20,101  INFO      CHROMA CONNECT /dev/ttyUSB0
+2026-12-04 12:16:20,107  INFO      CHROMA CONNECTED /dev/ttyUSB0
+2026-12-04 12:16:20,107  INFO      CHROMA CONNECT /dev/ttyUSB1
+2026-12-04 12:16:20,113  INFO      CHROMA CONNECTED /dev/ttyUSB1
+2026-12-04 12:16:20,113  INFO      COMBO [1/1]: C2 5V/2.4A
+2026-12-04 12:16:28,419  INFO        C2 KT002 OK: 5.085V  PDO=0
+2026-12-04 12:16:28,720  INFO        C2 CH3 check #1: 5.100V (expect 4.2~5.8V)
+2026-12-04 12:16:28,720  INFO        LOAD 25%
+2026-12-04 12:16:29,021  INFO        CH3 load_on (25%)
+2026-12-04 12:16:30,027  INFO        Ramp done: 10 steps × 100ms
+2026-12-04 12:16:31,129  INFO        C2 CH3 25%: 5.037V / 0.600A
+2026-12-04 12:16:31,632  INFO        LOAD 50%
+2026-12-04 12:16:31,933  INFO        CH3 load_on (50%)
+2026-12-04 12:16:32,936  INFO        Ramp done: 10 steps × 100ms
+2026-12-04 12:16:34,037  INFO        C2 CH3 50%: 4.990V / 1.198A
+2026-12-04 12:16:34,539  INFO        LOAD 75%
+2026-12-04 12:16:34,840  INFO        CH3 load_on (75%)
+2026-12-04 12:16:35,842  INFO        Ramp done: 10 steps × 100ms
+2026-12-04 12:16:36,944  INFO        C2 CH3 75%: 4.940V / 1.796A
+2026-12-04 12:16:37,446  INFO        LOAD 100%
+2026-12-04 12:16:37,748  INFO        CH3 load_on (100%)
+2026-12-04 12:16:38,752  INFO        Ramp done: 10 steps × 100ms
+2026-12-04 12:16:39,854  INFO        C2 CH3 100%: 4.890V / 2.396A
+2026-12-04 12:16:40,355  INFO      ============================================================
+2026-12-04 12:16:40,356  INFO      NO LOAD TEST
+2026-12-04 12:16:40,356  INFO      ============================================================
+2026-12-04 12:16:42,643  INFO      CHROMA DISCONNECTED /dev/ttyUSB0
+2026-12-04 12:16:42,669  INFO      CHROMA DISCONNECTED /dev/ttyUSB1
+2026-12-04 12:16:47,670  INFO      KT002 CLOSED KT002_A
+2026-12-04 12:16:52,670  INFO      KT002 CLOSED KT002_D
+2026-12-04 12:16:57,671  INFO      KT002 CLOSED KT002_C
+2026-12-04 12:17:02,672  INFO      KT002 CLOSED KT002_B
+2026-12-04 12:17:02,673  INFO      EXECUTE END
+2026-12-04 12:17:02,683  INFO      CSV report: /home/pi/Documents/github/DoE6/reports/20261204_121702_C2_BC12.csv
+2026-12-04 12:17:02,854  INFO      Excel report: /home/pi/Documents/github/DoE6/reports/20261204_121702_C2_BC12.xlsx
+2026-12-04 12:19:35,425  INFO      execute_by_name: scenario=C3 allocation=BC15
+2026-12-04 12:19:35,426  INFO      ============================================================
+2026-12-04 12:19:35,426  INFO      EXECUTE START  allocation={'C3': 'BC15'}
+2026-12-04 12:19:35,427  INFO      ============================================================
+2026-12-04 12:19:35,427  INFO      Ports: ['C3'] | Combinations: 1
+2026-12-04 12:19:35,427  INFO      Waiting for device reset...
+2026-12-04 12:19:38,428  INFO      KT002 CONNECT KT002_A
+2026-12-04 12:19:43,153  WARNING   KT002 RESET WARNING KT002_A: expected_header must be an integer
+2026-12-04 12:19:47,755  WARNING   KT002 PING WARNING KT002_A: expected KT002 acknowledgement 0x80000009 was not received before timeout
+2026-12-04 12:19:47,756  INFO      KT002 CONNECTED KT002_A
+2026-12-04 12:19:47,756  INFO      KT002 CONNECT KT002_D
+2026-12-04 12:19:50,920  WARNING   KT002 RESET WARNING KT002_D: expected_header must be an integer
+2026-12-04 12:19:53,972  WARNING   KT002 PING WARNING KT002_D: expected KT002 acknowledgement 0x80000009 was not received before timeout
+2026-12-04 12:19:53,972  INFO      KT002 CONNECTED KT002_D
+2026-12-04 12:19:53,972  INFO      KT002 CONNECT KT002_C
+2026-12-04 12:19:57,143  WARNING   KT002 RESET WARNING KT002_C: expected_header must be an integer
+2026-12-04 12:20:00,197  WARNING   KT002 PING WARNING KT002_C: expected KT002 acknowledgement 0x80000009 was not received before timeout
+2026-12-04 12:20:00,197  INFO      KT002 CONNECTED KT002_C
+2026-12-04 12:20:00,198  INFO      KT002 CONNECT KT002_B
+2026-12-04 12:20:06,342  WARNING   KT002 RESET WARNING KT002_B: expected_header must be an integer
+2026-12-04 12:20:10,894  WARNING   KT002 PING WARNING KT002_B: expected KT002 acknowledgement 0x80000009 was not received before timeout
+2026-12-04 12:20:10,895  INFO      KT002 CONNECTED KT002_B
+2026-12-04 12:20:10,895  INFO      CHROMA CONNECT /dev/ttyUSB0
+2026-12-04 12:20:10,902  INFO      CHROMA CONNECTED /dev/ttyUSB0
+2026-12-04 12:20:10,902  INFO      CHROMA CONNECT /dev/ttyUSB1
+2026-12-04 12:20:10,910  INFO      CHROMA CONNECTED /dev/ttyUSB1
+2026-12-04 12:20:10,911  INFO      COMBO [1/1]: C3 5V/3.0A
+2026-12-04 12:20:11,063  WARNING     C3 5V attempt 1 failed: No USB-PD source is attached, retrying...
+2026-12-04 12:20:13,376  WARNING     C3 5V attempt 2 failed: 0:/lua/user/onBoot_261118.lua:235: fastChgTrig is already open., retrying...
+2026-12-04 12:20:16,886  WARNING     C3 5V attempt 3 failed: 0:/lua/user/onBoot_261118.lua:23ERROR:LUA:0:/lua/user/onBoot_261118.lua:235: fastChgTrig is alr5: fastChgTrig is already open., retrying...
+2026-12-04 12:20:18,944  ERROR       C3 ERROR 5V: all 4 attempts failed: 0:/lua/user/onBoot_261118.lua:235: fastChgTrig is already open.
+2026-12-04 12:20:19,218  INFO      CHROMA DISCONNECTED /dev/ttyUSB0
+2026-12-04 12:20:19,245  INFO      CHROMA DISCONNECTED /dev/ttyUSB1
+2026-12-04 12:20:24,245  INFO      KT002 CLOSED KT002_A
+2026-12-04 12:20:29,246  INFO      KT002 CLOSED KT002_D
+2026-12-04 12:20:34,246  INFO      KT002 CLOSED KT002_C
+2026-12-04 12:20:39,247  INFO      KT002 CLOSED KT002_B
+2026-12-04 12:20:39,248  INFO      EXECUTE END
+2026-12-04 12:20:39,249  INFO      CSV report: /home/pi/Documents/github/DoE6/reports/20261204_122039_C3_BC15.csv
+2026-12-04 12:20:39,359  INFO      Excel report: /home/pi/Documents/github/DoE6/reports/20261204_122039_C3_BC15.xlsx

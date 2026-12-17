@@ -1,0 +1,45 @@
+2026-12-04 14:16:00,388  INFO      Log file: /home/pi/Documents/github/DoE6/logs/execution_20261204_141600.log
+2026-12-04 14:16:00,438  INFO      Loaded 18 power profiles
+2026-12-04 14:16:00,442  INFO      Chroma port map: ['C3', 'A1', 'C1', 'C2']
+2026-12-04 14:16:00,952  WARNING   WT310 not found or failed to connect, Pi/PF will be empty: WT310 not found. Checked USB TMC: ['/dev/usbtmc0'], RS-232: ['/dev/ttyUSB0', '/dev/ttyUSB2']
+2026-12-04 14:16:00,953  DEBUG     WT310 error details: RuntimeError
+2026-12-04 14:22:56,785  INFO      execute_by_name: scenario=C3 allocation=BC15
+2026-12-04 14:22:56,787  INFO      ============================================================
+2026-12-04 14:22:56,787  INFO      EXECUTE START  allocation={'C3': 'BC15'}
+2026-12-04 14:22:56,788  INFO      ============================================================
+2026-12-04 14:22:56,789  INFO      Ports: ['C3'] | Combinations: 1
+2026-12-04 14:22:56,789  INFO      Waiting for device reset...
+2026-12-04 14:22:59,790  INFO      KT002 CONNECT KT002_A
+2026-12-04 14:23:02,959  WARNING   KT002 RESET WARNING KT002_A: expected_header must be an integer
+2026-12-04 14:23:06,013  WARNING   KT002 PING WARNING KT002_A: expected KT002 acknowledgement 0x80000009 was not received before timeout
+2026-12-04 14:23:06,013  INFO      KT002 CONNECTED KT002_A
+2026-12-04 14:23:06,013  INFO      KT002 CONNECT KT002_D
+2026-12-04 14:23:09,178  WARNING   KT002 RESET WARNING KT002_D: expected_header must be an integer
+2026-12-04 14:23:12,230  WARNING   KT002 PING WARNING KT002_D: expected KT002 acknowledgement 0x80000009 was not received before timeout
+2026-12-04 14:23:12,231  INFO      KT002 CONNECTED KT002_D
+2026-12-04 14:23:12,232  INFO      KT002 CONNECT KT002_C
+2026-12-04 14:23:15,402  WARNING   KT002 RESET WARNING KT002_C: expected_header must be an integer
+2026-12-04 14:23:18,454  WARNING   KT002 PING WARNING KT002_C: expected KT002 acknowledgement 0x80000009 was not received before timeout
+2026-12-04 14:23:18,455  INFO      KT002 CONNECTED KT002_C
+2026-12-04 14:23:18,455  INFO      KT002 CONNECT KT002_B
+2026-12-04 14:23:21,640  WARNING   KT002 RESET WARNING KT002_B: expected_header must be an integer
+2026-12-04 14:23:24,693  WARNING   KT002 PING WARNING KT002_B: expected KT002 acknowledgement 0x80000009 was not received before timeout
+2026-12-04 14:23:24,693  INFO      KT002 CONNECTED KT002_B
+2026-12-04 14:23:24,693  INFO      CHROMA CONNECT /dev/ttyUSB0
+2026-12-04 14:23:24,705  INFO      CHROMA CONNECTED /dev/ttyUSB0
+2026-12-04 14:23:24,706  INFO      CHROMA CONNECT /dev/ttyUSB2
+2026-12-04 14:23:24,712  INFO      CHROMA CONNECTED /dev/ttyUSB2
+2026-12-04 14:23:24,713  INFO      COMBO [1/1]: C3 5V/3.0A
+2026-12-04 14:23:34,876  WARNING     C3 5V attempt 1 failed: Timed out waiting for Source Capabilities, retrying...
+2026-12-04 14:23:36,938  WARNING     C3 5V attempt 2 failed: 0:/lua/user/onBoot_261118.lua:235: fastChgTrig is already opeERROR:LUA:0:/lua/user/onBoot_261118.lua:235: fastChgTrig is alrn., retrying...
+2026-12-04 14:23:39,049  WARNING     C3 5V attempt 3 failed: KT002 Lua controller reported an error: ERROR:LERROR:LUA:0:/lua/user/onBoot_261118.lua:235: fastChgTrig is alrUA:0:/lua/user/onBoot_261118.lua:235: fastChgTrig is already open., retrying...
+2026-12-04 14:23:42,559  ERROR       C3 ERROR 5V: all 4 attempts failed: 0:/lua/user/onBoot_261118.lua:2ERROR:LUA:0:/lua/user/onBoot_261118.lua:235: fastChgTrig is alr35: fastChgTrig is already open.
+2026-12-04 14:23:42,860  INFO      CHROMA DISCONNECTED /dev/ttyUSB0
+2026-12-04 14:23:42,887  INFO      CHROMA DISCONNECTED /dev/ttyUSB2
+2026-12-04 14:23:47,888  INFO      KT002 CLOSED KT002_A
+2026-12-04 14:23:54,889  INFO      KT002 CLOSED KT002_D
+2026-12-04 14:24:01,890  INFO      KT002 CLOSED KT002_C
+2026-12-04 14:24:08,891  INFO      KT002 CLOSED KT002_B
+2026-12-04 14:24:10,891  INFO      EXECUTE END
+2026-12-04 14:24:10,893  INFO      CSV report: /home/pi/Documents/github/DoE6/reports/20261204_142410_C3_BC15.csv
+2026-12-04 14:24:11,018  INFO      Excel report: /home/pi/Documents/github/DoE6/reports/20261204_142410_C3_BC15.xlsx

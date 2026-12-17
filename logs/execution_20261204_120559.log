@@ -1,0 +1,39 @@
+2026-12-04 12:05:59,074  INFO      Log file: /home/pi/Documents/github/DoE6/logs/execution_20261204_120559.log
+2026-12-04 12:05:59,125  INFO      Loaded 18 power profiles
+2026-12-04 12:05:59,130  INFO      Chroma port map: ['A1', 'A2', 'C1', 'C2']
+2026-12-04 12:05:59,651  WARNING   WT310 not found, Pi/PF will be empty: WT310 not found. Checked USB TMC: ['/dev/usbtmc0'], RS-232: ['/dev/ttyUSB0', '/dev/ttyUSB1']
+2026-12-04 12:06:46,581  INFO      execute_by_name: scenario=A1 allocation=BC12
+2026-12-04 12:06:46,582  INFO      ============================================================
+2026-12-04 12:06:46,582  INFO      EXECUTE START  allocation={'A1': 'BC12'}
+2026-12-04 12:06:46,582  INFO      ============================================================
+2026-12-04 12:06:46,583  INFO      Ports: ['A1'] | Combinations: 1
+2026-12-04 12:06:46,583  INFO      KT002 CONNECT KT002_A
+2026-12-04 12:06:46,754  WARNING   KT002 RESET WARNING KT002_A: expected_header must be an integer
+2026-12-04 12:06:46,754  INFO      KT002 CONNECTED KT002_A
+2026-12-04 12:06:46,754  INFO      KT002 CONNECT KT002_D
+2026-12-04 12:06:46,927  WARNING   KT002 RESET WARNING KT002_D: expected_header must be an integer
+2026-12-04 12:06:46,927  INFO      KT002 CONNECTED KT002_D
+2026-12-04 12:06:46,927  INFO      KT002 CONNECT KT002_B
+2026-12-04 12:06:47,103  WARNING   KT002 RESET WARNING KT002_B: expected_header must be an integer
+2026-12-04 12:06:47,103  INFO      KT002 CONNECTED KT002_B
+2026-12-04 12:06:47,103  INFO      KT002 CONNECT KT002_C
+2026-12-04 12:06:47,273  WARNING   KT002 RESET WARNING KT002_C: expected_header must be an integer
+2026-12-04 12:06:47,273  INFO      KT002 CONNECTED KT002_C
+2026-12-04 12:06:47,274  INFO      CHROMA CONNECT /dev/ttyUSB0
+2026-12-04 12:06:47,279  INFO      CHROMA CONNECTED /dev/ttyUSB0
+2026-12-04 12:06:47,279  INFO      CHROMA CONNECT /dev/ttyUSB1
+2026-12-04 12:06:47,285  INFO      CHROMA CONNECTED /dev/ttyUSB1
+2026-12-04 12:06:47,285  INFO      COMBO [1/1]: A1 5V/2.4A
+2026-12-04 12:06:57,443  WARNING     A1 5V attempt 1 failed: Timed out waiting for Source Capabilities, retrying...
+2026-12-04 12:06:59,503  WARNING     A1 5V attempt 2 failed: 0:/lua/user/onBoot_261118.lua:235: fastChgTrig is alrPD initialization starting, retrying...
+2026-12-04 12:07:03,010  WARNING     A1 5V attempt 3 failed: 0:/lua/user/onBoot_261118.lua:235: fastChgTrig is already open., retrying...
+2026-12-04 12:07:06,518  ERROR       A1 ERROR 5V: all 4 attempts failed: 0:/lua/user/onBoot_261118.lua:235: fastChgTrig is already open.
+2026-12-04 12:07:06,803  INFO      CHROMA DISCONNECTED /dev/ttyUSB0
+2026-12-04 12:07:06,829  INFO      CHROMA DISCONNECTED /dev/ttyUSB1
+2026-12-04 12:07:11,829  INFO      KT002 CLOSED KT002_A
+2026-12-04 12:07:16,830  INFO      KT002 CLOSED KT002_D
+2026-12-04 12:07:21,831  INFO      KT002 CLOSED KT002_B
+2026-12-04 12:07:26,832  INFO      KT002 CLOSED KT002_C
+2026-12-04 12:07:26,832  INFO      EXECUTE END
+2026-12-04 12:07:26,833  INFO      CSV report: /home/pi/Documents/github/DoE6/reports/20261204_120726_A1_BC12.csv
+2026-12-04 12:07:26,943  INFO      Excel report: /home/pi/Documents/github/DoE6/reports/20261204_120726_A1_BC12.xlsx

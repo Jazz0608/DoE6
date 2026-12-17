@@ -1,0 +1,264 @@
+2026-12-08 11:58:31,505  INFO      Log file: /home/pi/Documents/github/DoE6/logs/execution_20261208_115831.log
+2026-12-08 11:58:31,574  INFO      Loaded 18 power profiles
+2026-12-08 11:58:31,579  INFO      Using fallback port /dev/ttyUSB1 for CHROMA_1
+2026-12-08 11:58:31,580  INFO      Using fallback port /dev/ttyUSB0 for CHROMA_2
+2026-12-08 11:58:31,580  INFO      Chroma port map: ['C3', 'A1', 'C1', 'C2']
+2026-12-08 11:58:31,584  INFO      WT310 connected: /dev/usbtmc0
+2026-12-08 11:59:07,178  INFO      execute_by_name: scenario=C1+A1 allocation=PD45+BC12
+2026-12-08 11:59:07,182  INFO      ============================================================
+2026-12-08 11:59:07,183  INFO      EXECUTE START  allocation={'C1': 'PD45', 'A1': 'BC12'}
+2026-12-08 11:59:07,184  INFO      ============================================================
+2026-12-08 11:59:07,185  INFO      Pre-cleanup: closing any existing connections...
+2026-12-08 11:59:07,186  INFO      CHROMA DISCONNECTED /dev/ttyUSB1
+2026-12-08 11:59:08,187  INFO      CHROMA DISCONNECTED /dev/ttyUSB0
+2026-12-08 11:59:10,190  INFO      WT310 DISCONNECTED
+2026-12-08 11:59:10,692  INFO      Waiting for serial ports to fully release (15s)...
+2026-12-08 11:59:25,696  INFO      Ports: ['C1', 'A1'] | Combinations: 5
+2026-12-08 11:59:25,697  INFO      Building fresh controllers (after cleanup delay)...
+2026-12-08 11:59:27,699  INFO      Built 4 controllers
+2026-12-08 11:59:27,700  INFO      Extra cleanup delay for Lua state (15s)...
+2026-12-08 11:59:42,702  INFO      Waiting for device reset (5s)...
+2026-12-08 11:59:47,704  INFO      KT002 CONNECT KT002_A (1/4)
+2026-12-08 12:00:00,084  INFO      KT002 RESET KT002_A
+2026-12-08 12:00:02,340  INFO      KT002 DRAIN KT002_A
+2026-12-08 12:00:02,394  INFO      KT002 LUA REGISTERED KT002_A (timeout=3.0s, attempts=3)
+2026-12-08 12:00:02,396  INFO      KT002 CONNECTED KT002_A
+2026-12-08 12:00:02,401  INFO      KT002 CONNECT KT002_D (2/4)
+2026-12-08 12:00:14,785  INFO      KT002 RESET KT002_D
+2026-12-08 12:00:17,042  INFO      KT002 DRAIN KT002_D
+2026-12-08 12:00:17,095  INFO      KT002 LUA REGISTERED KT002_D (timeout=3.0s, attempts=3)
+2026-12-08 12:00:17,096  INFO      KT002 CONNECTED KT002_D
+2026-12-08 12:00:17,098  INFO      KT002 CONNECT KT002_C (3/4)
+2026-12-08 12:00:29,481  INFO      KT002 RESET KT002_C
+2026-12-08 12:00:31,735  INFO      KT002 DRAIN KT002_C
+2026-12-08 12:00:31,789  INFO      KT002 LUA REGISTERED KT002_C (timeout=3.0s, attempts=3)
+2026-12-08 12:00:31,790  INFO      KT002 CONNECTED KT002_C
+2026-12-08 12:00:31,792  INFO      KT002 CONNECT KT002_B (4/4)
+2026-12-08 12:00:31,794  INFO      Device KT002_B is #4, using extended delay (3s)
+2026-12-08 12:00:45,193  INFO      KT002 RESET KT002_B
+2026-12-08 12:00:47,450  INFO      KT002 DRAIN KT002_B
+2026-12-08 12:00:47,503  INFO      KT002 LUA REGISTERED KT002_B (timeout=5.0s, attempts=5)
+2026-12-08 12:00:47,505  INFO      KT002 CONNECTED KT002_B
+2026-12-08 12:00:48,507  INFO      CHROMA CONNECT /dev/ttyUSB1
+2026-12-08 12:00:48,517  INFO      CHROMA CONNECTED /dev/ttyUSB1
+2026-12-08 12:00:48,519  INFO      CHROMA CONNECT /dev/ttyUSB0
+2026-12-08 12:00:48,534  INFO      CHROMA CONNECTED /dev/ttyUSB0
+2026-12-08 12:00:48,535  INFO      COMBO [1/5]: C1 5V/3.0A + A1 5V/2.4A
+2026-12-08 12:00:48,537  INFO        C1 protocol='PD', checking BC...
+2026-12-08 12:00:58,774  INFO        C1 PD OK: 5.152V  PDO=0
+2026-12-08 12:00:58,775  INFO        A1 protocol='BC1.2', checking BC...
+2026-12-08 12:00:58,777  INFO        A1 BC (5V fixed): 5.000V  PDO=0
+2026-12-08 12:00:59,080  INFO        C1 CH1 check #1: 5.133V (expect 4.2~5.8V)
+2026-12-08 12:00:59,382  INFO        A1 CH3 check #1: 4.936V (expect 4.2~5.8V)
+2026-12-08 12:00:59,384  INFO        LOAD 25%
+2026-12-08 12:00:59,686  INFO        CH1 load_on (25%)
+2026-12-08 12:00:59,988  INFO        CH3 load_on (25%)
+2026-12-08 12:01:00,994  INFO        Ramp done: 10 steps × 100ms
+2026-12-08 12:01:02,099  INFO        C1 CH1 25%: 5.058V / 0.743A
+2026-12-08 12:01:02,717  INFO        A1 CH3 25%: 4.694V / 0.603A
+2026-12-08 12:01:02,721  ERROR       WT310 READ ERROR 25%: RuntimeError: WT310 not connected
+2026-12-08 12:01:03,227  INFO        LOAD 50%
+2026-12-08 12:01:03,533  INFO        CH1 load_on (50%)
+2026-12-08 12:01:03,838  INFO        CH3 load_on (50%)
+2026-12-08 12:01:04,847  INFO        Ramp done: 10 steps × 100ms
+2026-12-08 12:01:05,950  INFO        C1 CH1 50%: 4.990V / 1.492A
+2026-12-08 12:01:06,553  INFO        A1 CH3 50%: 4.620V / 1.205A
+2026-12-08 12:01:06,555  ERROR       WT310 READ ERROR 50%: RuntimeError: WT310 not connected
+2026-12-08 12:01:07,058  INFO        LOAD 75%
+2026-12-08 12:01:07,361  INFO        CH1 load_on (75%)
+2026-12-08 12:01:07,663  INFO        CH3 load_on (75%)
+2026-12-08 12:01:08,668  INFO        Ramp done: 10 steps × 100ms
+2026-12-08 12:01:09,771  INFO        C1 CH1 75%: 4.925V / 2.241A
+2026-12-08 12:01:10,377  INFO        A1 CH3 75%: 4.425V / 1.807A
+2026-12-08 12:01:10,381  ERROR       WT310 READ ERROR 75%: RuntimeError: WT310 not connected
+2026-12-08 12:01:10,889  INFO        LOAD 100%
+2026-12-08 12:01:11,194  INFO        CH1 load_on (100%)
+2026-12-08 12:01:11,499  INFO        CH3 load_on (100%)
+2026-12-08 12:01:12,508  INFO        Ramp done: 10 steps × 100ms
+2026-12-08 12:01:13,613  INFO        C1 CH1 100%: 4.855V / 2.991A
+2026-12-08 12:01:14,216  INFO        A1 CH3 100%: 4.291V / 2.407A
+2026-12-08 12:01:14,218  ERROR       WT310 READ ERROR 100%: RuntimeError: WT310 not connected
+2026-12-08 12:01:14,721  INFO      ============================================================
+2026-12-08 12:01:14,723  INFO      NO LOAD TEST
+2026-12-08 12:01:14,726  INFO      ============================================================
+2026-12-08 12:01:15,729  ERROR       WT310 READ ERROR (NO LOAD): RuntimeError: WT310 not connected
+2026-12-08 12:01:16,731  INFO      COMBO [2/5]: C1 9V/3.0A + A1 5V/2.4A
+2026-12-08 12:01:16,733  INFO        C1 protocol='PD', checking BC...
+2026-12-08 12:01:19,911  INFO        C1 PD OK: 9.158V  PDO=1
+2026-12-08 12:01:19,916  INFO        A1 protocol='BC1.2', checking BC...
+2026-12-08 12:01:19,925  INFO        A1 BC (5V fixed): 5.000V  PDO=0
+2026-12-08 12:01:20,233  INFO        C1 CH1 check #1: 9.145V (expect 7.7~10.3V)
+2026-12-08 12:01:20,539  INFO        A1 CH3 check #1: 4.938V (expect 4.2~5.8V)
+2026-12-08 12:01:20,542  INFO        LOAD 25%
+2026-12-08 12:01:20,847  INFO        CH1 load_on (25%)
+2026-12-08 12:01:21,152  INFO        CH3 load_on (25%)
+2026-12-08 12:01:22,162  INFO        Ramp done: 10 steps × 100ms
+2026-12-08 12:01:23,266  INFO        C1 CH1 25%: 9.068V / 0.743A
+2026-12-08 12:01:23,869  INFO        A1 CH3 25%: 4.699V / 0.605A
+2026-12-08 12:01:23,871  ERROR       WT310 READ ERROR 25%: RuntimeError: WT310 not connected
+2026-12-08 12:01:24,374  INFO        LOAD 50%
+2026-12-08 12:01:24,677  INFO        CH1 load_on (50%)
+2026-12-08 12:01:24,979  INFO        CH3 load_on (50%)
+2026-12-08 12:01:25,984  INFO        Ramp done: 10 steps × 100ms
+2026-12-08 12:01:27,087  INFO        C1 CH1 50%: 8.998V / 1.491A
+2026-12-08 12:01:27,692  INFO        A1 CH3 50%: 4.661V / 1.208A
+2026-12-08 12:01:27,696  ERROR       WT310 READ ERROR 50%: RuntimeError: WT310 not connected
+2026-12-08 12:01:28,202  INFO        LOAD 75%
+2026-12-08 12:01:28,508  INFO        CH1 load_on (75%)
+2026-12-08 12:01:28,813  INFO        CH3 load_on (75%)
+2026-12-08 12:01:29,822  INFO        Ramp done: 10 steps × 100ms
+2026-12-08 12:01:30,928  INFO        C1 CH1 75%: 8.928V / 2.241A
+2026-12-08 12:01:31,532  INFO        A1 CH3 75%: 4.480V / 1.804A
+2026-12-08 12:01:31,534  ERROR       WT310 READ ERROR 75%: RuntimeError: WT310 not connected
+2026-12-08 12:01:32,037  INFO        LOAD 100%
+2026-12-08 12:01:32,340  INFO        CH1 load_on (100%)
+2026-12-08 12:01:32,642  INFO        CH3 load_on (100%)
+2026-12-08 12:01:33,647  INFO        Ramp done: 10 steps × 100ms
+2026-12-08 12:01:34,750  INFO        C1 CH1 100%: 8.857V / 2.991A
+2026-12-08 12:01:35,353  INFO        A1 CH3 100%: 4.335V / 2.407A
+2026-12-08 12:01:35,355  ERROR       WT310 READ ERROR 100%: RuntimeError: WT310 not connected
+2026-12-08 12:01:35,859  INFO      ============================================================
+2026-12-08 12:01:35,861  INFO      NO LOAD TEST
+2026-12-08 12:01:35,864  INFO      ============================================================
+2026-12-08 12:01:36,867  ERROR       WT310 READ ERROR (NO LOAD): RuntimeError: WT310 not connected
+2026-12-08 12:01:37,873  INFO      COMBO [3/5]: C1 12V/3.0A + A1 5V/2.4A
+2026-12-08 12:01:37,878  INFO        C1 protocol='PD', checking BC...
+2026-12-08 12:01:41,054  INFO        C1 PD OK: 12.148V  PDO=2
+2026-12-08 12:01:41,057  INFO        A1 protocol='BC1.2', checking BC...
+2026-12-08 12:01:41,060  INFO        A1 BC (5V fixed): 5.000V  PDO=0
+2026-12-08 12:01:41,363  INFO        C1 CH1 check #1: 12.148V (expect 10.2~13.8V)
+2026-12-08 12:01:41,665  INFO        A1 CH3 check #1: 4.936V (expect 4.2~5.8V)
+2026-12-08 12:01:41,667  INFO        LOAD 25%
+2026-12-08 12:01:41,970  INFO        CH1 load_on (25%)
+2026-12-08 12:01:42,273  INFO        CH3 load_on (25%)
+2026-12-08 12:01:43,278  INFO        Ramp done: 10 steps × 100ms
+2026-12-08 12:01:44,384  INFO        C1 CH1 25%: 12.068V / 0.743A
+2026-12-08 12:01:44,986  INFO        A1 CH3 25%: 4.709V / 0.603A
+2026-12-08 12:01:44,988  ERROR       WT310 READ ERROR 25%: RuntimeError: WT310 not connected
+2026-12-08 12:01:45,491  INFO        LOAD 50%
+2026-12-08 12:01:45,794  INFO        CH1 load_on (50%)
+2026-12-08 12:01:46,096  INFO        CH3 load_on (50%)
+2026-12-08 12:01:47,101  INFO        Ramp done: 10 steps × 100ms
+2026-12-08 12:01:48,204  INFO        C1 CH1 50%: 11.998V / 1.491A
+2026-12-08 12:01:48,806  INFO        A1 CH3 50%: 4.674V / 1.206A
+2026-12-08 12:01:48,808  ERROR       WT310 READ ERROR 50%: RuntimeError: WT310 not connected
+2026-12-08 12:01:49,312  INFO        LOAD 75%
+2026-12-08 12:01:49,617  INFO        CH1 load_on (75%)
+2026-12-08 12:01:49,922  INFO        CH3 load_on (75%)
+2026-12-08 12:01:50,932  INFO        Ramp done: 10 steps × 100ms
+2026-12-08 12:01:52,038  INFO        C1 CH1 75%: 11.930V / 2.241A
+2026-12-08 12:01:52,643  INFO        A1 CH3 75%: 4.509V / 1.805A
+2026-12-08 12:01:52,647  ERROR       WT310 READ ERROR 75%: RuntimeError: WT310 not connected
+2026-12-08 12:01:53,152  INFO        LOAD 100%
+2026-12-08 12:01:53,455  INFO        CH1 load_on (100%)
+2026-12-08 12:01:53,757  INFO        CH3 load_on (100%)
+2026-12-08 12:01:54,762  INFO        Ramp done: 10 steps × 100ms
+2026-12-08 12:01:55,865  WARNING     C1 CH1 Chroma reading anomaly: 1.208V (expected ~12V), retrying...
+2026-12-08 12:01:56,768  INFO        C1 CH1 Chroma retry result: 3.638V / 0.000A
+2026-12-08 12:01:56,770  INFO        C1 CH1 100%: 3.638V / 0.000A
+2026-12-08 12:01:57,373  INFO        A1 CH3 100%: 4.361V / 2.408A
+2026-12-08 12:01:57,376  ERROR       WT310 READ ERROR 100%: RuntimeError: WT310 not connected
+2026-12-08 12:01:57,880  INFO      ============================================================
+2026-12-08 12:01:57,884  INFO      NO LOAD TEST
+2026-12-08 12:01:57,893  INFO      ============================================================
+2026-12-08 12:01:58,899  ERROR       WT310 READ ERROR (NO LOAD): RuntimeError: WT310 not connected
+2026-12-08 12:01:59,903  INFO      COMBO [4/5]: C1 15V/3.0A + A1 5V/2.4A
+2026-12-08 12:01:59,908  INFO        C1 protocol='PD', checking BC...
+2026-12-08 12:02:03,099  INFO        C1 PD OK: 15.150V  PDO=3
+2026-12-08 12:02:03,101  INFO        A1 protocol='BC1.2', checking BC...
+2026-12-08 12:02:03,111  INFO        A1 BC (5V fixed): 5.000V  PDO=0
+2026-12-08 12:02:03,416  INFO        C1 CH1 check #1: 15.150V (expect 12.8~17.2V)
+2026-12-08 12:02:03,719  INFO        A1 CH3 check #1: 4.936V (expect 4.2~5.8V)
+2026-12-08 12:02:03,721  INFO        LOAD 25%
+2026-12-08 12:02:04,024  INFO        CH1 load_on (25%)
+2026-12-08 12:02:04,326  INFO        CH3 load_on (25%)
+2026-12-08 12:02:05,332  INFO        Ramp done: 10 steps × 100ms
+2026-12-08 12:02:06,438  INFO        C1 CH1 25%: 15.068V / 0.743A
+2026-12-08 12:02:07,040  INFO        A1 CH3 25%: 4.714V / 0.604A
+2026-12-08 12:02:07,043  ERROR       WT310 READ ERROR 25%: RuntimeError: WT310 not connected
+2026-12-08 12:02:07,546  INFO        LOAD 50%
+2026-12-08 12:02:07,848  INFO        CH1 load_on (50%)
+2026-12-08 12:02:08,151  INFO        CH3 load_on (50%)
+2026-12-08 12:02:09,155  INFO        Ramp done: 10 steps × 100ms
+2026-12-08 12:02:10,258  INFO        C1 CH1 50%: 15.000V / 1.491A
+2026-12-08 12:02:10,861  INFO        A1 CH3 50%: 4.681V / 1.205A
+2026-12-08 12:02:10,863  ERROR       WT310 READ ERROR 50%: RuntimeError: WT310 not connected
+2026-12-08 12:02:11,366  INFO        LOAD 75%
+2026-12-08 12:02:11,671  INFO        CH1 load_on (75%)
+2026-12-08 12:02:11,977  INFO        CH3 load_on (75%)
+2026-12-08 12:02:12,987  INFO        Ramp done: 10 steps × 100ms
+2026-12-08 12:02:14,092  WARNING     C1 CH1 Chroma reading anomaly: 1.015V (expected ~15V), retrying...
+2026-12-08 12:02:14,998  INFO        C1 CH1 Chroma retry result: 5.577V / 0.000A
+2026-12-08 12:02:15,000  INFO        C1 CH1 75%: 5.577V / 0.000A
+2026-12-08 12:02:15,604  INFO        A1 CH3 75%: 4.537V / 1.806A
+2026-12-08 12:02:15,606  ERROR       WT310 READ ERROR 75%: RuntimeError: WT310 not connected
+2026-12-08 12:02:16,109  INFO        LOAD 100%
+2026-12-08 12:02:16,412  INFO        CH1 load_on (100%)
+2026-12-08 12:02:16,714  INFO        CH3 load_on (100%)
+2026-12-08 12:02:17,719  INFO        Ramp done: 10 steps × 100ms
+2026-12-08 12:02:18,822  WARNING     C1 CH1 Chroma reading anomaly: 2.590V (expected ~15V), retrying...
+2026-12-08 12:02:19,725  INFO        C1 CH1 Chroma retry result: 0.000V / 0.743A
+2026-12-08 12:02:19,727  INFO        C1 CH1 100%: 0.000V / 0.743A
+2026-12-08 12:02:20,331  INFO        A1 CH3 100%: 4.389V / 2.408A
+2026-12-08 12:02:20,335  ERROR       WT310 READ ERROR 100%: RuntimeError: WT310 not connected
+2026-12-08 12:02:20,842  INFO      ============================================================
+2026-12-08 12:02:20,844  INFO      NO LOAD TEST
+2026-12-08 12:02:20,847  INFO      ============================================================
+2026-12-08 12:02:21,851  ERROR       WT310 READ ERROR (NO LOAD): RuntimeError: WT310 not connected
+2026-12-08 12:02:22,853  INFO      COMBO [5/5]: C1 20V/2.25A + A1 5V/2.4A
+2026-12-08 12:02:22,855  INFO        C1 protocol='PD', checking BC...
+2026-12-08 12:02:26,036  INFO        C1 PD OK: 20.151V  PDO=4
+2026-12-08 12:02:26,040  INFO        A1 protocol='BC1.2', checking BC...
+2026-12-08 12:02:26,045  INFO        A1 BC (5V fixed): 5.000V  PDO=0
+2026-12-08 12:02:26,350  INFO        C1 CH1 check #1: 20.148V (expect 17.0~23.0V)
+2026-12-08 12:02:26,656  INFO        A1 CH3 check #1: 4.939V (expect 4.2~5.8V)
+2026-12-08 12:02:26,660  INFO        LOAD 25%
+2026-12-08 12:02:26,966  INFO        CH1 load_on (25%)
+2026-12-08 12:02:27,272  INFO        CH3 load_on (25%)
+2026-12-08 12:02:28,276  INFO        Ramp done: 10 steps × 100ms
+2026-12-08 12:02:29,379  WARNING     C1 CH1 Chroma reading anomaly: 0.000V (expected ~20V), retrying...
+2026-12-08 12:02:30,282  INFO        C1 CH1 Chroma retry result: 5.077V / 0.547A
+2026-12-08 12:02:30,285  INFO        C1 CH1 25%: 5.077V / 0.547A
+2026-12-08 12:02:30,888  INFO        A1 CH3 25%: 4.718V / 0.604A
+2026-12-08 12:02:30,890  ERROR       WT310 READ ERROR 25%: RuntimeError: WT310 not connected
+2026-12-08 12:02:31,393  INFO        LOAD 50%
+2026-12-08 12:02:31,695  INFO        CH1 load_on (50%)
+2026-12-08 12:02:31,998  INFO        CH3 load_on (50%)
+2026-12-08 12:02:33,004  INFO        Ramp done: 10 steps × 100ms
+2026-12-08 12:02:34,107  WARNING     C1 CH1 Chroma reading anomaly: 5.022V (expected ~20V), retrying...
+2026-12-08 12:02:35,010  INFO        C1 CH1 Chroma retry result: 5.022V / 1.117A
+2026-12-08 12:02:35,012  INFO        C1 CH1 50%: 5.022V / 1.117A
+2026-12-08 12:02:35,615  INFO        A1 CH3 50%: 4.688V / 1.204A
+2026-12-08 12:02:35,617  ERROR       WT310 READ ERROR 50%: RuntimeError: WT310 not connected
+2026-12-08 12:02:36,120  INFO        LOAD 75%
+2026-12-08 12:02:36,423  INFO        CH1 load_on (75%)
+2026-12-08 12:02:36,725  INFO        CH3 load_on (75%)
+2026-12-08 12:02:37,731  INFO        Ramp done: 10 steps × 100ms
+2026-12-08 12:02:38,836  WARNING     C1 CH1 Chroma reading anomaly: 4.970V (expected ~20V), retrying...
+2026-12-08 12:02:39,742  INFO        C1 CH1 Chroma retry result: 4.970V / 1.671A
+2026-12-08 12:02:39,747  INFO        C1 CH1 75%: 4.970V / 1.671A
+2026-12-08 12:02:40,353  INFO        A1 CH3 75%: 4.527V / 1.806A
+2026-12-08 12:02:40,358  ERROR       WT310 READ ERROR 75%: RuntimeError: WT310 not connected
+2026-12-08 12:02:40,863  INFO        LOAD 100%
+2026-12-08 12:02:41,169  INFO        CH1 load_on (100%)
+2026-12-08 12:02:41,475  INFO        CH3 load_on (100%)
+2026-12-08 12:02:42,480  INFO        Ramp done: 10 steps × 100ms
+2026-12-08 12:02:43,583  WARNING     C1 CH1 Chroma reading anomaly: 4.918V (expected ~20V), retrying...
+2026-12-08 12:02:44,485  INFO        C1 CH1 Chroma retry result: 4.915V / 2.241A
+2026-12-08 12:02:44,487  INFO        C1 CH1 100%: 4.915V / 2.241A
+2026-12-08 12:02:45,091  INFO        A1 CH3 100%: 4.383V / 2.408A
+2026-12-08 12:02:45,093  ERROR       WT310 READ ERROR 100%: RuntimeError: WT310 not connected
+2026-12-08 12:02:45,596  INFO      ============================================================
+2026-12-08 12:02:45,599  INFO      NO LOAD TEST
+2026-12-08 12:02:45,602  INFO      ============================================================
+2026-12-08 12:02:46,607  ERROR       WT310 READ ERROR (NO LOAD): RuntimeError: WT310 not connected
+2026-12-08 12:02:47,906  INFO      CHROMA DISCONNECTED /dev/ttyUSB1
+2026-12-08 12:02:48,936  INFO      CHROMA DISCONNECTED /dev/ttyUSB0
+2026-12-08 12:02:54,941  INFO      KT002 CLOSED KT002_A
+2026-12-08 12:03:01,943  INFO      KT002 CLOSED KT002_D
+2026-12-08 12:03:08,946  INFO      KT002 CLOSED KT002_C
+2026-12-08 12:03:15,949  INFO      KT002 CLOSED KT002_B
+2026-12-08 12:03:17,954  INFO      WT310 DISCONNECTED
+2026-12-08 12:03:17,956  INFO      EXECUTE END
+2026-12-08 12:03:17,962  INFO      CSV report: /home/pi/Documents/github/DoE6/reports/20261208_120317_C1_A1_PD45_BC12.csv
+2026-12-08 12:03:18,275  INFO      Excel report: /home/pi/Documents/github/DoE6/reports/20261208_120317_C1_A1_PD45_BC12.xlsx

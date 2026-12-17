@@ -1,0 +1,229 @@
+2026-12-11 13:09:42,953  INFO      Log file: /home/pi/Documents/github/DoE6/logs/execution_20261211_130942.log
+2026-12-11 13:09:43,002  INFO      Loaded 18 power profiles
+2026-12-11 13:09:43,007  INFO      Using fallback port /dev/ttyUSB1 for CHROMA_1
+2026-12-11 13:09:43,008  INFO      Using fallback port /dev/ttyUSB0 for CHROMA_2
+2026-12-11 13:09:43,008  INFO      Chroma port map: ['C3', 'A1', 'C1', 'C2']
+2026-12-11 13:09:43,011  INFO      WT310 connected: /dev/usbtmc0
+2026-12-11 13:10:22,518  INFO      execute_by_name: scenario=C2 allocation=PD65
+2026-12-11 13:10:22,519  INFO      ============================================================
+2026-12-11 13:10:22,520  INFO      EXECUTE START  allocation={'C2': 'PD65'}
+2026-12-11 13:10:22,520  INFO      ============================================================
+2026-12-11 13:10:22,520  INFO      Pre-cleanup: closing any existing connections...
+2026-12-11 13:10:22,521  INFO      CHROMA DISCONNECTED /dev/ttyUSB1
+2026-12-11 13:10:23,521  INFO      CHROMA DISCONNECTED /dev/ttyUSB0
+2026-12-11 13:10:25,522  INFO      WT310 DISCONNECTED
+2026-12-11 13:10:26,022  INFO      Waiting for serial ports to fully release (15s)...
+2026-12-11 13:10:41,023  INFO      Ports: ['C2'] | Combinations: 5
+2026-12-11 13:10:41,023  INFO      Building fresh controllers (after cleanup delay)...
+2026-12-11 13:10:43,024  INFO      Built 4 controllers
+2026-12-11 13:10:43,025  INFO      Extra cleanup delay for Lua state (15s)...
+2026-12-11 13:10:58,026  INFO      Waiting for device reset (5s)...
+2026-12-11 13:11:03,032  INFO      KT002 CONNECT KT002_A (1/4)
+2026-12-11 13:11:28,913  INFO      KT002 RESET KT002_A
+2026-12-11 13:11:36,966  INFO      KT002 DRAIN KT002_A
+2026-12-11 13:11:38,516  INFO      KT002 LUA REGISTERED KT002_A (timeout=3.0s, attempts=3)
+2026-12-11 13:11:38,516  INFO      KT002 CONNECTED KT002_A
+2026-12-11 13:11:38,517  INFO      KT002 CONNECT KT002_D (2/4)
+2026-12-11 13:12:05,947  INFO      KT002 RESET KT002_D
+2026-12-11 13:12:15,400  INFO      KT002 DRAIN KT002_D
+2026-12-11 13:12:16,950  INFO      KT002 LUA REGISTERED KT002_D (timeout=3.0s, attempts=3)
+2026-12-11 13:12:16,951  INFO      KT002 CONNECTED KT002_D
+2026-12-11 13:12:16,951  INFO      KT002 CONNECT KT002_C (3/4)
+2026-12-11 13:12:43,435  INFO      KT002 RESET KT002_C
+2026-12-11 13:12:52,938  INFO      KT002 DRAIN KT002_C
+2026-12-11 13:12:54,488  INFO      KT002 LUA REGISTERED KT002_C (timeout=3.0s, attempts=3)
+2026-12-11 13:12:54,489  INFO      KT002 CONNECTED KT002_C
+2026-12-11 13:12:54,489  INFO      KT002 CONNECT KT002_B (4/4)
+2026-12-11 13:12:54,490  INFO      Device KT002_B is #4, using extended delay (3s)
+2026-12-11 13:13:20,464  INFO      KT002 RESET KT002_B
+2026-12-11 13:13:28,567  INFO      KT002 DRAIN KT002_B
+2026-12-11 13:13:30,118  INFO      KT002 LUA REGISTERED KT002_B (timeout=5.0s, attempts=5)
+2026-12-11 13:13:30,119  INFO      KT002 CONNECTED KT002_B
+2026-12-11 13:13:31,119  INFO      CHROMA CONNECT /dev/ttyUSB1
+2026-12-11 13:13:31,129  INFO      CHROMA CONNECTED /dev/ttyUSB1
+2026-12-11 13:13:31,130  INFO      CHROMA CONNECT /dev/ttyUSB0
+2026-12-11 13:13:31,138  INFO      CHROMA CONNECTED /dev/ttyUSB0
+2026-12-11 13:13:31,139  INFO      COMBO [1/5]: C2 5V/3.0A
+2026-12-11 13:13:31,140  INFO        C2 protocol='PD', checking BC...
+2026-12-11 13:13:41,393  INFO        C2 PD OK: 5.099V  PDO=0
+2026-12-11 13:13:42,394  INFO        C2 CH3 check #1: 5.112V (expect 4.2~5.8V)
+2026-12-11 13:13:42,394  INFO        LOAD 25%
+2026-12-11 13:13:43,495  INFO        CH3 load_on (25%)
+2026-12-11 13:13:44,498  INFO        Ramp done: 10 steps × 100ms
+2026-12-11 13:13:47,601  INFO        C2 CH3 25%: 5.035V / 0.750A
+2026-12-11 13:13:48,102  WARNING     WT310 connection lost, attempting to reconnect...
+2026-12-11 13:13:48,105  INFO        WT310 reconnected: /dev/usbtmc0
+2026-12-11 13:13:48,109  INFO        WT310 25%: Pi=4.958W  PF=0.3114
+2026-12-11 13:13:48,611  INFO        LOAD 50%
+2026-12-11 13:13:49,612  INFO        CH3 load_on (50%)
+2026-12-11 13:13:50,614  INFO        Ramp done: 10 steps × 100ms
+2026-12-11 13:13:53,716  INFO        C2 CH3 50%: 4.968V / 1.498A
+2026-12-11 13:13:54,245  INFO        WT310 50%: Pi=9.313W  PF=0.3573
+2026-12-11 13:13:54,747  INFO        LOAD 75%
+2026-12-11 13:13:55,749  INFO        CH3 load_on (75%)
+2026-12-11 13:13:56,753  INFO        Ramp done: 10 steps × 100ms
+2026-12-11 13:13:59,854  INFO        C2 CH3 75%: 4.900V / 2.248A
+2026-12-11 13:14:00,360  INFO        WT310 75%: Pi=13.760W  PF=0.3824
+2026-12-11 13:14:00,861  INFO        LOAD 100%
+2026-12-11 13:14:01,862  INFO        CH3 load_on (100%)
+2026-12-11 13:14:02,867  INFO        Ramp done: 10 steps × 100ms
+2026-12-11 13:14:05,969  INFO        C2 CH3 100%: 4.838V / 2.996A
+2026-12-11 13:14:06,475  INFO        WT310 100%: Pi=18.410W  PF=0.4189
+2026-12-11 13:14:06,976  INFO      ============================================================
+2026-12-11 13:14:06,977  INFO      NO LOAD TEST
+2026-12-11 13:14:06,977  INFO      ============================================================
+2026-12-11 13:14:07,978  INFO        Waiting for WT310 reading...
+2026-12-11 13:14:07,984  INFO        WT310 NO LOAD: Pi=0.207W
+2026-12-11 13:14:08,984  INFO      COMBO [2/5]: C2 9V/3.0A
+2026-12-11 13:14:08,985  INFO        C2 protocol='PD', checking BC...
+2026-12-11 13:14:12,111  INFO        C2 PD OK: 9.109V  PDO=1
+2026-12-11 13:14:13,113  INFO        C2 CH3 check #1: 9.113V (expect 7.7~10.3V)
+2026-12-11 13:14:13,114  INFO        LOAD 25%
+2026-12-11 13:14:14,213  INFO        CH3 load_on (25%)
+2026-12-11 13:14:15,216  INFO        Ramp done: 10 steps × 100ms
+2026-12-11 13:14:18,318  INFO        C2 CH3 25%: 9.033V / 0.750A
+2026-12-11 13:14:18,824  INFO        WT310 25%: Pi=8.600W  PF=0.3502
+2026-12-11 13:14:19,327  INFO        LOAD 50%
+2026-12-11 13:14:20,329  INFO        CH3 load_on (50%)
+2026-12-11 13:14:21,335  INFO        Ramp done: 10 steps × 100ms
+2026-12-11 13:14:24,436  INFO        C2 CH3 50%: 8.965V / 1.498A
+2026-12-11 13:14:24,942  INFO        WT310 50%: Pi=15.980W  PF=0.4085
+2026-12-11 13:14:25,444  INFO        LOAD 75%
+2026-12-11 13:14:26,445  INFO        CH3 load_on (75%)
+2026-12-11 13:14:27,449  INFO        Ramp done: 10 steps × 100ms
+2026-12-11 13:14:30,551  INFO        C2 CH3 75%: 8.898V / 2.248A
+2026-12-11 13:14:31,057  INFO        WT310 75%: Pi=23.640W  PF=0.4430
+2026-12-11 13:14:31,559  INFO        LOAD 100%
+2026-12-11 13:14:32,560  INFO        CH3 load_on (100%)
+2026-12-11 13:14:33,563  INFO        Ramp done: 10 steps × 100ms
+2026-12-11 13:14:36,665  WARNING     C2 CH3 Chroma reading anomaly: 0.003V (expected ~9V, got <50%), retrying...
+2026-12-11 13:14:39,267  INFO        C2 CH3 Chroma retry result: 0.003V / 2.996A
+2026-12-11 13:14:39,268  INFO        C2 CH3 100%: 0.003V / 2.996A
+2026-12-11 13:14:39,771  INFO        WT310 100%: Pi=nanW  PF=nan
+2026-12-11 13:14:40,273  INFO      ============================================================
+2026-12-11 13:14:40,273  INFO      NO LOAD TEST
+2026-12-11 13:14:40,274  INFO      ============================================================
+2026-12-11 13:14:41,274  INFO        Waiting for WT310 reading...
+2026-12-11 13:14:41,285  INFO        WT310 NO LOAD: Pi=0.229W
+2026-12-11 13:14:42,286  INFO      COMBO [3/5]: C2 12V/3.0A
+2026-12-11 13:14:42,287  INFO        C2 protocol='PD', checking BC...
+2026-12-11 13:14:45,415  INFO        C2 PD OK: 12.109V  PDO=2
+2026-12-11 13:14:46,417  INFO        C2 CH3 check #1: 12.117V (expect 10.2~13.8V)
+2026-12-11 13:14:46,418  INFO        LOAD 25%
+2026-12-11 13:14:47,518  INFO        CH3 load_on (25%)
+2026-12-11 13:14:48,520  INFO        Ramp done: 10 steps × 100ms
+2026-12-11 13:14:51,621  INFO        C2 CH3 25%: 12.035V / 0.750A
+2026-12-11 13:14:52,127  INFO        WT310 25%: Pi=11.005W  PF=0.3664
+2026-12-11 13:14:52,630  INFO        LOAD 50%
+2026-12-11 13:14:53,631  INFO        CH3 load_on (50%)
+2026-12-11 13:14:54,636  INFO        Ramp done: 10 steps × 100ms
+2026-12-11 13:14:57,738  INFO        C2 CH3 50%: 11.965V / 1.498A
+2026-12-11 13:14:58,244  INFO        WT310 50%: Pi=20.780W  PF=0.4353
+2026-12-11 13:14:58,745  INFO        LOAD 75%
+2026-12-11 13:14:59,745  INFO        CH3 load_on (75%)
+2026-12-11 13:15:00,748  INFO        Ramp done: 10 steps × 100ms
+2026-12-11 13:15:03,850  WARNING     C2 CH3 Chroma reading anomaly: 0.003V (expected ~12V, got <50%), retrying...
+2026-12-11 13:15:06,452  INFO        C2 CH3 Chroma retry result: 0.003V / 1.127A
+2026-12-11 13:15:06,453  INFO        C2 CH3 75%: 0.003V / 1.127A
+2026-12-11 13:15:06,956  INFO        WT310 75%: Pi=nanW  PF=nan
+2026-12-11 13:15:07,458  INFO        LOAD 100%
+2026-12-11 13:15:08,459  INFO        CH3 load_on (100%)
+2026-12-11 13:15:09,462  INFO        Ramp done: 10 steps × 100ms
+2026-12-11 13:15:12,565  WARNING     C2 CH3 Chroma reading anomaly: 3.625V (expected ~12V, got <50%), retrying...
+2026-12-11 13:15:15,166  INFO        C2 CH3 Chroma retry result: 0.000V / 1.500A
+2026-12-11 13:15:15,167  INFO        C2 CH3 100%: 0.000V / 1.500A
+2026-12-11 13:15:15,672  INFO        WT310 100%: Pi=11.510W  PF=0.3425
+2026-12-11 13:15:16,174  INFO      ============================================================
+2026-12-11 13:15:16,175  INFO      NO LOAD TEST
+2026-12-11 13:15:16,175  INFO      ============================================================
+2026-12-11 13:15:17,176  INFO        Waiting for WT310 reading...
+2026-12-11 13:15:17,179  INFO        WT310 NO LOAD: Pi=nanW
+2026-12-11 13:15:18,180  INFO      COMBO [4/5]: C2 15V/3.0A
+2026-12-11 13:15:18,181  INFO        C2 protocol='PD', checking BC...
+2026-12-11 13:15:19,753  WARNING     C2 15V attempt 1 failed: 15V Fixed PDO is not available, retrying...
+2026-12-11 13:15:21,811  WARNING     C2 15V attempt 2 failed: 15V Fixed PDO is not available, retrying...
+2026-12-11 13:15:25,273  WARNING     C2 15V attempt 3 failed: 15V Fixed PDO is not available, retrying...
+2026-12-11 13:15:28,782  ERROR       C2 PD ERROR 15V: all 4 attempts failed: 15V Fixed PDO is not available
+2026-12-11 13:15:28,783  INFO      COMBO [5/5]: C2 20V/3.25A
+2026-12-11 13:15:28,790  INFO        C2 protocol='PD', checking BC...
+2026-12-11 13:15:30,389  WARNING     C2 20V attempt 1 failed: 20V Fixed PDO is not available, retrying...
+2026-12-11 13:15:33,852  WARNING     C2 20V attempt 2 failed: 20V Fixed PDO is not available, retrying...
+2026-12-11 13:15:37,411  WARNING     C2 20V attempt 3 failed: 20V Fixed PDO is not available, retrying...
+2026-12-11 13:15:40,873  ERROR       C2 PD ERROR 20V: all 4 attempts failed: 20V Fixed PDO is not available
+2026-12-11 13:15:41,164  INFO      CHROMA DISCONNECTED /dev/ttyUSB1
+2026-12-11 13:15:42,183  INFO      CHROMA DISCONNECTED /dev/ttyUSB0
+2026-12-11 13:15:48,184  INFO      KT002 CLOSED KT002_A
+2026-12-11 13:15:55,185  INFO      KT002 CLOSED KT002_D
+2026-12-11 13:16:02,186  INFO      KT002 CLOSED KT002_C
+2026-12-11 13:16:09,187  INFO      KT002 CLOSED KT002_B
+2026-12-11 13:16:11,188  INFO      WT310 DISCONNECTED
+2026-12-11 13:16:11,189  INFO      EXECUTE END
+2026-12-11 13:16:11,198  INFO      CSV report: /home/pi/Documents/github/DoE6/reports/20261211_131611_C2_PD65.csv
+2026-12-11 13:16:11,567  INFO      Excel report: /home/pi/Documents/github/DoE6/reports/20261211_131611_C2_PD65.xlsx
+2026-12-11 13:34:00,553  INFO      execute_by_name: scenario=C2 allocation=PD20
+2026-12-11 13:34:00,555  INFO      ============================================================
+2026-12-11 13:34:00,555  INFO      EXECUTE START  allocation={'C2': 'PD20'}
+2026-12-11 13:34:00,556  INFO      ============================================================
+2026-12-11 13:34:00,557  INFO      Pre-cleanup: closing any existing connections...
+2026-12-11 13:34:00,558  INFO      CHROMA DISCONNECTED /dev/ttyUSB1
+2026-12-11 13:34:01,558  INFO      CHROMA DISCONNECTED /dev/ttyUSB0
+2026-12-11 13:34:03,559  INFO      WT310 DISCONNECTED
+2026-12-11 13:34:04,060  INFO      Waiting for serial ports to fully release (15s)...
+2026-12-11 13:34:19,060  INFO      Ports: ['C2'] | Combinations: 3
+2026-12-11 13:34:19,061  INFO      Building fresh controllers (after cleanup delay)...
+2026-12-11 13:34:21,061  INFO      Built 4 controllers
+2026-12-11 13:34:21,062  INFO      Extra cleanup delay for Lua state (15s)...
+2026-12-11 13:34:36,062  INFO      Waiting for device reset (5s)...
+2026-12-11 13:34:41,063  INFO      KT002 CONNECT KT002_A (1/4)
+2026-12-11 13:35:08,003  INFO      KT002 RESET KT002_A
+2026-12-11 13:35:13,905  INFO      KT002 DRAIN KT002_A
+2026-12-11 13:35:15,456  INFO      KT002 LUA REGISTERED KT002_A (timeout=3.0s, attempts=3)
+2026-12-11 13:35:15,457  INFO      KT002 CONNECTED KT002_A
+2026-12-11 13:35:15,458  INFO      KT002 CONNECT KT002_D (2/4)
+2026-12-11 13:35:40,094  INFO      KT002 RESET KT002_D
+2026-12-11 13:35:46,397  INFO      KT002 DRAIN KT002_D
+2026-12-11 13:35:47,948  INFO      KT002 LUA REGISTERED KT002_D (timeout=3.0s, attempts=3)
+2026-12-11 13:35:47,949  INFO      KT002 CONNECTED KT002_D
+2026-12-11 13:35:47,949  INFO      KT002 CONNECT KT002_C (3/4)
+2026-12-11 13:36:11,341  INFO      KT002 RESET KT002_C
+2026-12-11 13:36:20,794  INFO      KT002 DRAIN KT002_C
+2026-12-11 13:36:21,693  INFO      KT002 LUA REGISTERED KT002_C (timeout=3.0s, attempts=3)
+2026-12-11 13:36:21,693  INFO      KT002 CONNECTED KT002_C
+2026-12-11 13:36:21,694  INFO      KT002 CONNECT KT002_B (4/4)
+2026-12-11 13:36:21,694  INFO      Device KT002_B is #4, using extended delay (3s)
+2026-12-11 13:36:31,374  INFO      KT002 RESET KT002_B
+2026-12-11 13:36:33,630  INFO      KT002 DRAIN KT002_B
+2026-12-11 13:36:33,682  INFO      KT002 LUA REGISTERED KT002_B (timeout=5.0s, attempts=5)
+2026-12-11 13:36:33,683  INFO      KT002 CONNECTED KT002_B
+2026-12-11 13:36:34,684  INFO      CHROMA CONNECT /dev/ttyUSB1
+2026-12-11 13:36:34,691  INFO      CHROMA CONNECTED /dev/ttyUSB1
+2026-12-11 13:36:34,691  INFO      CHROMA CONNECT /dev/ttyUSB0
+2026-12-11 13:36:34,698  INFO      CHROMA CONNECTED /dev/ttyUSB0
+2026-12-11 13:36:34,699  INFO      COMBO [1/3]: C2 5V/3.0A
+2026-12-11 13:36:34,700  INFO        C2 protocol='PD', checking BC...
+2026-12-11 13:36:36,209  WARNING     C2 5V attempt 1 failed: Unable to open the KT002 fast-charge interface, retrying...
+2026-12-11 13:36:39,672  WARNING     C2 5V attempt 2 failed: Unable to open the KT002 fast-charge interface, retrying...
+2026-12-11 13:36:41,732  WARNING     C2 5V attempt 3 failed: Unable to open the KT002 fast-charge interface, retrying...
+2026-12-11 13:36:45,238  ERROR       C2 PD ERROR 5V: all 4 attempts failed: Unable to open the KT002 fast-charge interface
+2026-12-11 13:36:45,239  INFO      COMBO [2/3]: C2 9V/2.22A
+2026-12-11 13:36:45,241  INFO        C2 protocol='PD', checking BC...
+2026-12-11 13:36:46,793  WARNING     C2 9V attempt 1 failed: Unable to open the KT002 fast-charge interface, retrying...
+2026-12-11 13:36:48,853  WARNING     C2 9V attempt 2 failed: Unable to open the KT002 fast-charge interface, retrying...
+2026-12-11 13:36:50,959  WARNING     C2 9V attempt 3 failed: Unable to open the KT002 fast-charge interface, retrying...
+2026-12-11 13:36:54,466  ERROR       C2 PD ERROR 9V: all 4 attempts failed: Unable to open the KT002 fast-charge interface
+2026-12-11 13:36:54,467  INFO      COMBO [3/3]: C2 12V/1.67A
+2026-12-11 13:36:54,468  INFO        C2 protocol='PD', checking BC...
+2026-12-11 13:36:56,022  WARNING     C2 12V attempt 1 failed: Unable to open the KT002 fast-charge interface, retrying...
+2026-12-11 13:36:59,578  WARNING     C2 12V attempt 2 failed: Unable to open the KT002 fast-charge interface, retrying...
+2026-12-11 13:37:03,089  WARNING     C2 12V attempt 3 failed: Unable to open the KT002 fast-charge interface, retrying...
+2026-12-11 13:37:05,149  ERROR       C2 PD ERROR 12V: all 4 attempts failed: Unable to open the KT002 fast-charge interface
+2026-12-11 13:37:05,450  INFO      CHROMA DISCONNECTED /dev/ttyUSB1
+2026-12-11 13:37:06,476  INFO      CHROMA DISCONNECTED /dev/ttyUSB0
+2026-12-11 13:37:12,478  INFO      KT002 CLOSED KT002_A
+2026-12-11 13:37:19,479  INFO      KT002 CLOSED KT002_D
+2026-12-11 13:37:26,480  INFO      KT002 CLOSED KT002_C
+2026-12-11 13:37:33,481  INFO      KT002 CLOSED KT002_B
+2026-12-11 13:37:35,481  INFO      WT310 DISCONNECTED
+2026-12-11 13:37:35,482  INFO      EXECUTE END
+2026-12-11 13:37:35,483  INFO      CSV report: /home/pi/Documents/github/DoE6/reports/20261211_133735_C2_PD20.csv
+2026-12-11 13:37:35,715  INFO      Excel report: /home/pi/Documents/github/DoE6/reports/20261211_133735_C2_PD20.xlsx

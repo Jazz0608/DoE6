@@ -1,0 +1,81 @@
+2026-12-08 11:39:52,225  INFO      Log file: /home/pi/Documents/github/DoE6/logs/execution_20261208_113952.log
+2026-12-08 11:39:52,274  INFO      Loaded 18 power profiles
+2026-12-08 11:39:52,279  INFO      Using fallback port /dev/ttyUSB1 for CHROMA_1
+2026-12-08 11:39:52,280  INFO      Using fallback port /dev/ttyUSB0 for CHROMA_2
+2026-12-08 11:39:52,281  INFO      Chroma port map: ['C3', 'A1', 'C1', 'C2']
+2026-12-08 11:39:52,284  INFO      WT310 connected: /dev/usbtmc0
+2026-12-08 11:40:26,790  INFO      execute_by_name: scenario=C1+A1 allocation=PD45+BC12
+2026-12-08 11:40:26,794  INFO      ============================================================
+2026-12-08 11:40:26,795  INFO      EXECUTE START  allocation={'C1': 'PD45', 'A1': 'BC12'}
+2026-12-08 11:40:26,795  INFO      ============================================================
+2026-12-08 11:40:26,797  INFO      Pre-cleanup: closing any existing connections...
+2026-12-08 11:40:26,798  INFO      CHROMA DISCONNECTED /dev/ttyUSB1
+2026-12-08 11:40:27,799  INFO      CHROMA DISCONNECTED /dev/ttyUSB0
+2026-12-08 11:40:29,802  INFO      WT310 DISCONNECTED
+2026-12-08 11:40:30,304  INFO      Waiting for serial ports to fully release (15s)...
+2026-12-08 11:40:45,305  INFO      Ports: ['C1', 'A1'] | Combinations: 5
+2026-12-08 11:40:45,306  INFO      Building fresh controllers (after cleanup delay)...
+2026-12-08 11:40:47,308  INFO      Built 4 controllers
+2026-12-08 11:40:47,309  INFO      Extra cleanup delay for Lua state (15s)...
+2026-12-08 11:41:02,311  INFO      Waiting for device reset (5s)...
+2026-12-08 11:41:07,312  INFO      KT002 CONNECT KT002_A (1/4)
+2026-12-08 11:41:19,700  INFO      KT002 RESET KT002_A
+2026-12-08 11:41:21,955  INFO      KT002 DRAIN KT002_A
+2026-12-08 11:41:22,008  INFO      KT002 LUA REGISTERED KT002_A (timeout=3.0s, attempts=3)
+2026-12-08 11:41:22,010  INFO      KT002 CONNECTED KT002_A
+2026-12-08 11:41:22,011  INFO      KT002 CONNECT KT002_D (2/4)
+2026-12-08 11:41:34,394  INFO      KT002 RESET KT002_D
+2026-12-08 11:41:36,651  INFO      KT002 DRAIN KT002_D
+2026-12-08 11:41:36,706  INFO      KT002 LUA REGISTERED KT002_D (timeout=3.0s, attempts=3)
+2026-12-08 11:41:36,707  INFO      KT002 CONNECTED KT002_D
+2026-12-08 11:41:36,709  INFO      KT002 CONNECT KT002_C (3/4)
+2026-12-08 11:41:49,096  INFO      KT002 RESET KT002_C
+2026-12-08 11:41:51,352  INFO      KT002 DRAIN KT002_C
+2026-12-08 11:41:51,409  INFO      KT002 LUA REGISTERED KT002_C (timeout=3.0s, attempts=3)
+2026-12-08 11:41:51,414  INFO      KT002 CONNECTED KT002_C
+2026-12-08 11:41:51,417  INFO      KT002 CONNECT KT002_B (4/4)
+2026-12-08 11:41:51,419  INFO      Device KT002_B is #4, using extended delay (3s)
+2026-12-08 11:42:04,818  INFO      KT002 RESET KT002_B
+2026-12-08 11:42:07,075  INFO      KT002 DRAIN KT002_B
+2026-12-08 11:42:07,128  INFO      KT002 LUA REGISTERED KT002_B (timeout=5.0s, attempts=5)
+2026-12-08 11:42:07,129  INFO      KT002 CONNECTED KT002_B
+2026-12-08 11:42:08,131  INFO      CHROMA CONNECT /dev/ttyUSB1
+2026-12-08 11:42:08,143  INFO      CHROMA CONNECTED /dev/ttyUSB1
+2026-12-08 11:42:08,145  INFO      CHROMA CONNECT /dev/ttyUSB0
+2026-12-08 11:42:08,154  INFO      CHROMA CONNECTED /dev/ttyUSB0
+2026-12-08 11:42:08,156  INFO      COMBO [1/5]: C1 5V/3.0A + A1 5V/2.4A
+2026-12-08 11:42:08,157  INFO        C1 protocol='PD', checking BC...
+2026-12-08 11:42:58,216  WARNING     C1 5V attempt 1 failed: No accepted Lua MISO result for 'PD_5V' before timeout, retrying...
+2026-12-08 11:43:03,386  INFO        C1 PD OK: 5.145V  PDO=0 (retry 1)
+2026-12-08 11:43:03,389  INFO        A1 protocol='BC1.2', checking BC...
+2026-12-08 11:43:14,847  ERROR       A1 BC ERROR: No accepted Lua MISO result for 'PD_5V' before timeout
+2026-12-08 11:43:14,849  INFO      COMBO [2/5]: C1 9V/3.0A + A1 5V/2.4A
+2026-12-08 11:43:14,850  INFO        C1 protocol='PD', checking BC...
+2026-12-08 11:43:18,035  INFO        C1 PD OK: 9.150V  PDO=1
+2026-12-08 11:43:18,037  INFO        A1 protocol='BC1.2', checking BC...
+2026-12-08 11:43:19,458  ERROR       A1 BC ERROR: 0:/lua/user/onBoot_261118.lua:235: fastChgTrig is already open.
+2026-12-08 11:43:19,462  INFO      COMBO [3/5]: C1 12V/3.0A + A1 5V/2.4A
+2026-12-08 11:43:19,480  INFO        C1 protocol='PD', checking BC...
+2026-12-08 11:43:21,272  INFO        C1 PD OK: 12.159V  PDO=2
+2026-12-08 11:43:21,274  INFO        A1 protocol='BC1.2', checking BC...
+2026-12-08 11:43:22,783  ERROR       A1 BC ERROR: 0:/lua/user/onBoot_261118.lua:235: fastChgTrig is already open.
+2026-12-08 11:43:22,786  INFO      COMBO [4/5]: C1 15V/3.0A + A1 5V/2.4A
+2026-12-08 11:43:22,792  INFO        C1 protocol='PD', checking BC...
+2026-12-08 11:43:25,939  INFO        C1 PD OK: 15.162V  PDO=3
+2026-12-08 11:43:25,944  INFO        A1 protocol='BC1.2', checking BC...
+2026-12-08 11:43:27,462  ERROR       A1 BC ERROR: 0:/lua/user/onBoot_261118.lua:235: fastChgTrig is alrLUA ERROR: 0:/lua/user/onBoot_261118.lua:235: fastChgTrig is already open.
+2026-12-08 11:43:27,467  INFO      COMBO [5/5]: C1 20V/2.25A + A1 5V/2.4A
+2026-12-08 11:43:27,475  INFO        C1 protocol='PD', checking BC...
+2026-12-08 11:43:29,271  INFO        C1 PD OK: 20.159V  PDO=4
+2026-12-08 11:43:29,273  INFO        A1 protocol='BC1.2', checking BC...
+2026-12-08 11:43:29,338  ERROR       A1 BC ERROR: 0:/lua/user/onBoot_261118.lua:235: fastChgTrig is alrLUA ERROR: 0:/lua/user/onBoot_261118.lua:235: fastChgTrig is already open.
+2026-12-08 11:43:29,635  INFO      CHROMA DISCONNECTED /dev/ttyUSB1
+2026-12-08 11:43:30,662  INFO      CHROMA DISCONNECTED /dev/ttyUSB0
+2026-12-08 11:43:36,664  INFO      KT002 CLOSED KT002_A
+2026-12-08 11:43:43,667  INFO      KT002 CLOSED KT002_D
+2026-12-08 11:43:50,670  INFO      KT002 CLOSED KT002_C
+2026-12-08 11:43:57,672  INFO      KT002 CLOSED KT002_B
+2026-12-08 11:43:59,676  INFO      WT310 DISCONNECTED
+2026-12-08 11:43:59,678  INFO      EXECUTE END
+2026-12-08 11:43:59,683  INFO      CSV report: /home/pi/Documents/github/DoE6/reports/20261208_114359_C1_A1_PD45_BC12.csv
+2026-12-08 11:43:59,988  INFO      Excel report: /home/pi/Documents/github/DoE6/reports/20261208_114359_C1_A1_PD45_BC12.xlsx

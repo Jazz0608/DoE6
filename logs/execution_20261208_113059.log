@@ -1,0 +1,39 @@
+2026-12-08 11:30:59,757  INFO      Log file: /home/pi/Documents/github/DoE6/logs/execution_20261208_113059.log
+2026-12-08 11:30:59,802  INFO      Loaded 18 power profiles
+2026-12-08 11:30:59,806  INFO      Using fallback port /dev/ttyUSB1 for CHROMA_1
+2026-12-08 11:30:59,806  INFO      Using fallback port /dev/ttyUSB0 for CHROMA_2
+2026-12-08 11:30:59,806  INFO      Chroma port map: ['C3', 'A1', 'C1', 'C2']
+2026-12-08 11:30:59,809  INFO      WT310 connected: /dev/usbtmc0
+2026-12-08 11:30:59,809  INFO      ============================================================
+2026-12-08 11:30:59,809  INFO      EXECUTE START  allocation={'A1': 'BC12'}
+2026-12-08 11:30:59,810  INFO      ============================================================
+2026-12-08 11:30:59,810  INFO      Pre-cleanup: closing any existing connections...
+2026-12-08 11:30:59,810  INFO      CHROMA DISCONNECTED /dev/ttyUSB1
+2026-12-08 11:31:00,810  INFO      CHROMA DISCONNECTED /dev/ttyUSB0
+2026-12-08 11:31:02,811  INFO      WT310 DISCONNECTED
+2026-12-08 11:31:03,311  INFO      Waiting for serial ports to fully release (15s)...
+2026-12-08 11:31:18,312  INFO      Ports: ['A1'] | Combinations: 1
+2026-12-08 11:31:18,312  INFO      Building fresh controllers (after cleanup delay)...
+2026-12-08 11:31:20,313  INFO      Built 4 controllers
+2026-12-08 11:31:20,313  INFO      Extra cleanup delay for Lua state (15s)...
+2026-12-08 11:31:35,313  INFO      Waiting for device reset (5s)...
+2026-12-08 11:31:40,314  INFO      KT002 CONNECT KT002_A (1/4)
+2026-12-08 11:31:52,739  INFO      KT002 RESET KT002_A
+2026-12-08 11:31:54,992  INFO      KT002 DRAIN KT002_A
+2026-12-08 11:31:55,045  INFO      KT002 LUA REGISTERED KT002_A (timeout=3.0s, attempts=3)
+2026-12-08 11:31:55,045  INFO      KT002 CONNECTED KT002_A
+2026-12-08 11:31:55,045  INFO      KT002 CONNECT KT002_D (2/4)
+2026-12-08 11:32:07,434  INFO      KT002 RESET KT002_D
+2026-12-08 11:32:09,689  INFO      KT002 DRAIN KT002_D
+2026-12-08 11:32:09,743  INFO      KT002 LUA REGISTERED KT002_D (timeout=3.0s, attempts=3)
+2026-12-08 11:32:09,743  INFO      KT002 CONNECTED KT002_D
+2026-12-08 11:32:09,744  INFO      KT002 CONNECT KT002_C (3/4)
+2026-12-08 11:32:22,140  INFO      KT002 RESET KT002_C
+2026-12-08 11:32:22,866  INFO      CHROMA DISCONNECTED /dev/ttyUSB1
+2026-12-08 11:32:23,867  INFO      CHROMA DISCONNECTED /dev/ttyUSB0
+2026-12-08 11:32:29,868  INFO      KT002 CLOSED KT002_A
+2026-12-08 11:32:36,869  INFO      KT002 CLOSED KT002_D
+2026-12-08 11:32:43,870  INFO      KT002 CLOSED KT002_C
+2026-12-08 11:32:45,871  INFO      KT002 CLOSED KT002_B
+2026-12-08 11:32:47,871  INFO      WT310 DISCONNECTED
+2026-12-08 11:32:47,872  INFO      EXECUTE END

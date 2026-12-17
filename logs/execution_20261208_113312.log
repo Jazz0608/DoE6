@@ -1,0 +1,25 @@
+2026-12-08 11:33:12,349  INFO      Log file: /home/pi/Documents/github/DoE6/logs/execution_20261208_113312.log
+2026-12-08 11:33:12,395  INFO      Loaded 18 power profiles
+2026-12-08 11:33:12,399  INFO      Using fallback port /dev/ttyUSB1 for CHROMA_1
+2026-12-08 11:33:12,399  INFO      Using fallback port /dev/ttyUSB0 for CHROMA_2
+2026-12-08 11:33:12,400  INFO      Chroma port map: ['C3', 'A1', 'C1', 'C2']
+2026-12-08 11:33:12,402  INFO      WT310 connected: /dev/usbtmc0
+2026-12-08 11:33:12,403  INFO      ============================================================
+2026-12-08 11:33:12,403  INFO      EXECUTE START  allocation={'A1': 'BC12'}
+2026-12-08 11:33:12,403  INFO      ============================================================
+2026-12-08 11:33:12,404  INFO      Pre-cleanup: closing any existing connections...
+2026-12-08 11:33:12,404  INFO      CHROMA DISCONNECTED /dev/ttyUSB1
+2026-12-08 11:33:13,404  INFO      CHROMA DISCONNECTED /dev/ttyUSB0
+2026-12-08 11:33:15,405  INFO      WT310 DISCONNECTED
+2026-12-08 11:33:15,906  INFO      Waiting for serial ports to fully release (15s)...
+2026-12-08 11:33:30,907  INFO      Ports: ['A1'] | Combinations: 1
+2026-12-08 11:33:30,907  INFO      Building fresh controllers (after cleanup delay)...
+2026-12-08 11:33:32,908  INFO      Built 4 controllers
+2026-12-08 11:33:32,908  INFO      Extra cleanup delay for Lua state (15s)...
+2026-12-08 11:33:47,909  INFO      Waiting for device reset (5s)...
+2026-12-08 11:33:52,910  INFO      KT002 CONNECT KT002_A (1/4)
+2026-12-08 11:34:19,046  INFO      KT002 RESET KT002_A
+2026-12-08 11:34:28,499  INFO      KT002 DRAIN KT002_A
+2026-12-08 11:34:30,049  INFO      KT002 LUA REGISTERED KT002_A (timeout=3.0s, attempts=3)
+2026-12-08 11:34:30,050  INFO      KT002 CONNECTED KT002_A
+2026-12-08 11:34:30,050  INFO      KT002 CONNECT KT002_D (2/4)

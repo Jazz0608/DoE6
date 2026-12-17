@@ -1,0 +1,900 @@
+2026-12-15 09:15:48,854  INFO      Log file: /home/pi/Documents/github/DoE6/logs/execution_20261215_091548.log
+2026-12-15 09:15:48,902  INFO      Loaded 18 power profiles
+2026-12-15 09:15:48,907  INFO      Using fallback port /dev/ttyUSB1 for CHROMA_1
+2026-12-15 09:15:48,908  INFO      Using fallback port /dev/ttyUSB0 for CHROMA_2
+2026-12-15 09:15:48,908  INFO      Chroma port map: ['C3', 'A1', 'C1', 'C2']
+2026-12-15 09:15:48,942  INFO      WT310 connected: /dev/usbtmc0
+2026-12-15 09:21:29,304  INFO      execute_by_name: scenario=C1+C2+C3+A1 allocation=PD30+PD20+BC5v1.5A+BC5v1.5A
+2026-12-15 09:21:29,304  INFO      ============================================================
+2026-12-15 09:21:29,305  INFO      EXECUTE START  allocation={'C1': 'PD30', 'C2': 'PD20', 'C3': 'BC5v1.5A', 'A1': 'BC5v1.5A'}
+2026-12-15 09:21:29,305  INFO      ============================================================
+2026-12-15 09:21:29,306  INFO      Pre-cleanup: closing any existing connections...
+2026-12-15 09:21:29,306  INFO      CHROMA DISCONNECTED /dev/ttyUSB1
+2026-12-15 09:21:30,306  INFO      CHROMA DISCONNECTED /dev/ttyUSB0
+2026-12-15 09:21:32,308  INFO      WT310 DISCONNECTED
+2026-12-15 09:21:32,809  INFO      Waiting for serial ports to fully release (15s)...
+2026-12-15 09:21:47,810  INFO      Ports: ['C1', 'C2', 'C3', 'A1'] | Combinations: 15
+2026-12-15 09:21:47,811  INFO      Building fresh controllers (after cleanup delay)...
+2026-12-15 09:21:49,812  INFO      Built 4 controllers
+2026-12-15 09:21:49,812  INFO      Extra cleanup delay for Lua state (15s)...
+2026-12-15 09:22:04,812  INFO      Waiting for device reset (5s)...
+2026-12-15 09:22:09,813  INFO      KT002 CONNECT KT002_B (1/4)
+2026-12-15 09:22:18,488  INFO      KT002 RESET KT002_B
+2026-12-15 09:22:20,741  INFO      KT002 DRAIN KT002_B
+2026-12-15 09:22:20,794  INFO      KT002 LUA REGISTERED KT002_B (timeout=5.0s, attempts=3)
+2026-12-15 09:22:20,795  INFO      KT002 CONNECTED KT002_B
+2026-12-15 09:22:20,795  INFO      KT002 CONNECT KT002_D (2/4)
+2026-12-15 09:22:29,472  INFO      KT002 RESET KT002_D
+2026-12-15 09:22:31,726  INFO      KT002 DRAIN KT002_D
+2026-12-15 09:22:31,779  INFO      KT002 LUA REGISTERED KT002_D (timeout=5.0s, attempts=3)
+2026-12-15 09:22:31,780  INFO      KT002 CONNECTED KT002_D
+2026-12-15 09:22:31,780  INFO      KT002 CONNECT KT002_C (3/4)
+2026-12-15 09:22:40,469  INFO      KT002 RESET KT002_C
+2026-12-15 09:22:42,725  INFO      KT002 DRAIN KT002_C
+2026-12-15 09:22:42,779  INFO      KT002 LUA REGISTERED KT002_C (timeout=5.0s, attempts=3)
+2026-12-15 09:22:42,780  INFO      KT002 CONNECTED KT002_C
+2026-12-15 09:22:42,780  INFO      KT002 CONNECT KT002_A (4/4)
+2026-12-15 09:22:42,780  INFO      Device KT002_A is #4, using extended delay (3s)
+2026-12-15 09:22:52,462  INFO      KT002 RESET KT002_A
+2026-12-15 09:22:54,716  INFO      KT002 DRAIN KT002_A
+2026-12-15 09:22:54,771  INFO      KT002 LUA REGISTERED KT002_A (timeout=8.0s, attempts=5)
+2026-12-15 09:22:54,772  INFO      KT002 CONNECTED KT002_A
+2026-12-15 09:22:55,772  INFO      CHROMA CONNECT /dev/ttyUSB1
+2026-12-15 09:22:55,781  INFO      CHROMA CONNECTED /dev/ttyUSB1
+2026-12-15 09:22:55,782  INFO      CHROMA CONNECT /dev/ttyUSB0
+2026-12-15 09:22:55,792  INFO      CHROMA CONNECTED /dev/ttyUSB0
+2026-12-15 09:22:55,794  INFO      COMBO [1/15]: C1 5V/3.0A + C2 5V/3.0A + C3 5V/1.5A + A1 5V/1.5A
+2026-12-15 09:22:55,796  INFO        C1 protocol='PD', checking BC...
+2026-12-15 09:23:04,602  INFO        C1 PD OK: 5.125V  PDO=0
+2026-12-15 09:23:04,603  INFO        C2 protocol='PD', checking BC...
+2026-12-15 09:23:14,851  INFO        C2 PD OK: 5.114V  PDO=0
+2026-12-15 09:23:14,851  INFO        C3 protocol='BC1.2', checking BC...
+2026-12-15 09:23:15,852  INFO        C3 BC (5V fixed): 5.000V  PDO=0
+2026-12-15 09:23:15,852  INFO        A1 protocol='BC1.2', checking BC...
+2026-12-15 09:23:16,853  INFO        A1 BC (5V fixed): 5.000V  PDO=0
+2026-12-15 09:23:17,854  INFO        C1 CH1 check #1: 4.934V (expect 4.2~5.8V)
+2026-12-15 09:23:18,954  INFO        C2 CH3 check #1: 4.936V (expect 4.2~5.8V)
+2026-12-15 09:23:19,956  INFO        C3 CH1 check #1: 5.135V (expect 4.2~5.8V)
+2026-12-15 09:23:21,057  INFO        A1 CH3 check #1: 5.112V (expect 4.2~5.8V)
+2026-12-15 09:23:21,058  INFO        LOAD 25%
+2026-12-15 09:23:22,059  INFO        CH1 load_on (25%)
+2026-12-15 09:23:23,160  INFO        CH3 load_on (25%)
+2026-12-15 09:23:24,161  INFO        CH1 load_on (25%)
+2026-12-15 09:23:25,261  INFO        CH3 load_on (25%)
+2026-12-15 09:23:26,265  INFO        Ramp done: 10 steps × 100ms
+2026-12-15 09:23:29,366  INFO        C1 CH1 25%: 4.947V / 0.754A
+2026-12-15 09:23:31,567  INFO        C2 CH3 25%: 4.899V / 0.755A
+2026-12-15 09:23:33,668  INFO        C3 CH1 25%: 5.075V / 0.364A
+2026-12-15 09:23:35,870  INFO        A1 CH3 25%: 5.070V / 0.377A
+2026-12-15 09:23:36,371  WARNING     WT310 connection lost, attempting to reconnect...
+2026-12-15 09:23:36,375  INFO        WT310 reconnected: /dev/usbtmc0
+2026-12-15 09:23:36,380  INFO        WT310 25%: Pi=14.490W  PF=0.3968
+2026-12-15 09:23:36,887  INFO        LOAD 50%
+2026-12-15 09:23:37,888  INFO        CH1 load_on (50%)
+2026-12-15 09:23:38,989  INFO        CH3 load_on (50%)
+2026-12-15 09:23:39,989  INFO        CH1 load_on (50%)
+2026-12-15 09:23:41,090  INFO        CH3 load_on (50%)
+2026-12-15 09:23:42,094  INFO        Ramp done: 10 steps × 100ms
+2026-12-15 09:23:45,196  INFO        C1 CH1 50%: 4.923V / 1.505A
+2026-12-15 09:23:47,396  INFO        C2 CH3 50%: 4.804V / 1.506A
+2026-12-15 09:23:49,497  INFO        C3 CH1 50%: 5.032V / 0.739A
+2026-12-15 09:23:51,699  INFO        A1 CH3 50%: 5.032V / 0.752A
+2026-12-15 09:23:52,205  INFO        WT310 50%: Pi=28.470W  PF=0.4763
+2026-12-15 09:23:52,711  INFO        LOAD 75%
+2026-12-15 09:23:53,713  INFO        CH1 load_on (75%)
+2026-12-15 09:23:54,813  INFO        CH3 load_on (75%)
+2026-12-15 09:23:55,814  INFO        CH1 load_on (75%)
+2026-12-15 09:23:56,914  INFO        CH3 load_on (75%)
+2026-12-15 09:23:57,918  INFO        Ramp done: 10 steps × 100ms
+2026-12-15 09:24:01,020  INFO        C1 CH1 75%: 4.657V / 2.257A
+2026-12-15 09:24:03,221  INFO        C2 CH3 75%: 4.441V / 2.261A
+2026-12-15 09:24:05,322  INFO        C3 CH1 75%: 4.985V / 1.114A
+2026-12-15 09:24:07,524  INFO        A1 CH3 75%: 4.997V / 1.125A
+2026-12-15 09:24:08,030  INFO        WT310 75%: Pi=42.750W  PF=0.5195
+2026-12-15 09:24:08,538  INFO        LOAD 100%
+2026-12-15 09:24:09,539  INFO        CH1 load_on (100%)
+2026-12-15 09:24:10,640  INFO        CH3 load_on (100%)
+2026-12-15 09:24:11,640  INFO        CH1 load_on (100%)
+2026-12-15 09:24:12,741  INFO        CH3 load_on (100%)
+2026-12-15 09:24:13,745  INFO        Ramp done: 10 steps × 100ms
+2026-12-15 09:24:16,847  WARNING     C1 CH1 Chroma reading anomaly: 0.177V (expected ~5V, got <50%), retrying...
+2026-12-15 09:24:19,449  INFO        C1 CH1 Chroma retry result: 0.000V / 0.000A
+2026-12-15 09:24:19,449  INFO        C1 CH1 100%: 0.000V / 0.000A
+2026-12-15 09:24:21,650  INFO        C2 CH3 100%: 4.160V / 3.007A
+2026-12-15 09:24:23,752  INFO        C3 CH1 100%: 4.947V / 1.489A
+2026-12-15 09:24:25,953  INFO        A1 CH3 100%: 4.965V / 1.498A
+2026-12-15 09:24:26,459  INFO        WT310 100%: Pi=37.260W  PF=0.5024
+2026-12-15 09:24:27,963  INFO      COMBO [2/15]: C1 5V/3.0A + C2 9V/2.22A + C3 5V/1.5A + A1 5V/1.5A
+2026-12-15 09:24:27,964  INFO        C1 protocol='PD', checking BC...
+2026-12-15 09:24:29,686  INFO        C1 PD OK: 5.144V  PDO=0
+2026-12-15 09:24:29,687  INFO        C2 protocol='PD', checking BC...
+2026-12-15 09:24:31,408  INFO        C2 PD OK: 9.109V  PDO=1
+2026-12-15 09:24:31,408  INFO        C3 protocol='BC1.2', checking BC...
+2026-12-15 09:24:32,408  INFO        C3 BC (5V fixed): 5.000V  PDO=0
+2026-12-15 09:24:32,409  INFO        A1 protocol='BC1.2', checking BC...
+2026-12-15 09:24:33,409  INFO        A1 BC (5V fixed): 5.000V  PDO=0
+2026-12-15 09:24:34,410  INFO        C1 CH1 check #1: 4.933V (expect 4.2~5.8V)
+2026-12-15 09:24:35,511  INFO        C2 CH3 check #1: 4.936V (expect 7.7~10.3V)
+2026-12-15 09:24:36,812  INFO        C2 CH3 check #2: 4.940V (expect 7.7~10.3V)
+2026-12-15 09:24:38,113  INFO        C2 CH3 check #3: 4.935V (expect 7.7~10.3V)
+2026-12-15 09:24:39,414  INFO        C2 CH3 check #4: 4.939V (expect 7.7~10.3V)
+2026-12-15 09:24:40,715  INFO        C2 CH3 check #5: 4.938V (expect 7.7~10.3V)
+2026-12-15 09:24:42,017  INFO        C2 CH3 check #6: 4.935V (expect 7.7~10.3V)
+2026-12-15 09:24:43,319  INFO        C2 CH3 check #7: 4.936V (expect 7.7~10.3V)
+2026-12-15 09:24:44,620  INFO        C2 CH3 check #8: 4.936V (expect 7.7~10.3V)
+2026-12-15 09:24:45,921  INFO        C2 CH3 check #9: 4.936V (expect 7.7~10.3V)
+2026-12-15 09:24:47,222  INFO        C2 CH3 check #10: 4.934V (expect 7.7~10.3V)
+2026-12-15 09:24:47,522  WARNING     C2 CH3 voltage not stable, skip
+2026-12-15 09:24:48,523  INFO        C3 CH1 check #1: 5.135V (expect 4.2~5.8V)
+2026-12-15 09:24:49,624  INFO        A1 CH3 check #1: 9.115V (expect 4.2~5.8V)
+2026-12-15 09:24:50,926  INFO        A1 CH3 check #2: 9.115V (expect 4.2~5.8V)
+2026-12-15 09:24:52,227  INFO        A1 CH3 check #3: 9.115V (expect 4.2~5.8V)
+2026-12-15 09:24:53,528  INFO        A1 CH3 check #4: 9.115V (expect 4.2~5.8V)
+2026-12-15 09:24:54,829  INFO        A1 CH3 check #5: 9.115V (expect 4.2~5.8V)
+2026-12-15 09:24:56,130  INFO        A1 CH3 check #6: 9.115V (expect 4.2~5.8V)
+2026-12-15 09:24:57,431  INFO        A1 CH3 check #7: 9.115V (expect 4.2~5.8V)
+2026-12-15 09:24:58,732  INFO        A1 CH3 check #8: 9.115V (expect 4.2~5.8V)
+2026-12-15 09:25:00,034  INFO        A1 CH3 check #9: 9.117V (expect 4.2~5.8V)
+2026-12-15 09:25:01,335  INFO        A1 CH3 check #10: 9.115V (expect 4.2~5.8V)
+2026-12-15 09:25:01,635  WARNING     A1 CH3 voltage not stable, skip
+2026-12-15 09:25:01,635  INFO        LOAD 25%
+2026-12-15 09:25:02,636  INFO        CH1 load_on (25%)
+2026-12-15 09:25:03,637  INFO        CH1 load_on (25%)
+2026-12-15 09:25:04,642  INFO        Ramp done: 10 steps × 100ms
+2026-12-15 09:25:07,744  INFO        C1 CH1 25%: 4.662V / 0.754A
+2026-12-15 09:25:09,845  INFO        C3 CH1 25%: 5.090V / 0.364A
+2026-12-15 09:25:10,351  INFO        WT310 25%: Pi=7.305W  PF=0.3426
+2026-12-15 09:25:10,855  INFO        LOAD 50%
+2026-12-15 09:25:11,856  INFO        CH1 load_on (50%)
+2026-12-15 09:25:12,858  INFO        CH1 load_on (50%)
+2026-12-15 09:25:13,863  INFO        Ramp done: 10 steps × 100ms
+2026-12-15 09:25:16,965  INFO        C1 CH1 50%: 4.706V / 1.503A
+2026-12-15 09:25:19,066  INFO        C3 CH1 50%: 5.053V / 0.739A
+2026-12-15 09:25:19,572  INFO        WT310 50%: Pi=13.904W  PF=0.3918
+2026-12-15 09:25:20,080  INFO        LOAD 75%
+2026-12-15 09:25:21,082  INFO        CH1 load_on (75%)
+2026-12-15 09:25:22,084  INFO        CH1 load_on (75%)
+2026-12-15 09:25:23,087  INFO        Ramp done: 10 steps × 100ms
+2026-12-15 09:25:26,188  INFO        C1 CH1 75%: 4.575V / 2.254A
+2026-12-15 09:25:28,290  INFO        C3 CH1 75%: 5.015V / 1.114A
+2026-12-15 09:25:28,797  INFO        WT310 75%: Pi=20.800W  PF=0.4418
+2026-12-15 09:25:29,305  INFO        LOAD 100%
+2026-12-15 09:25:30,306  INFO        CH1 load_on (100%)
+2026-12-15 09:25:31,307  INFO        CH1 load_on (100%)
+2026-12-15 09:25:32,310  INFO        Ramp done: 10 steps × 100ms
+2026-12-15 09:25:35,411  INFO        C1 CH1 100%: 4.452V / 3.005A
+2026-12-15 09:25:37,512  INFO        C3 CH1 100%: 4.978V / 1.487A
+2026-12-15 09:25:38,018  INFO        WT310 100%: Pi=28.150W  PF=0.4737
+2026-12-15 09:25:39,524  INFO      COMBO [3/15]: C1 5V/3.0A + C2 12V/1.67A + C3 5V/1.5A + A1 5V/1.5A
+2026-12-15 09:25:39,526  INFO        C1 protocol='PD', checking BC...
+2026-12-15 09:25:42,705  INFO        C1 PD OK: 5.141V  PDO=0
+2026-12-15 09:25:42,705  INFO        C2 protocol='PD', checking BC...
+2026-12-15 09:25:44,425  INFO        C2 PD OK: 12.117V  PDO=2
+2026-12-15 09:25:44,425  INFO        C3 protocol='BC1.2', checking BC...
+2026-12-15 09:25:45,426  INFO        C3 BC (5V fixed): 5.000V  PDO=0
+2026-12-15 09:25:45,426  INFO        A1 protocol='BC1.2', checking BC...
+2026-12-15 09:25:46,427  INFO        A1 BC (5V fixed): 5.000V  PDO=0
+2026-12-15 09:25:47,428  INFO        C1 CH1 check #1: 4.935V (expect 4.2~5.8V)
+2026-12-15 09:25:48,529  INFO        C2 CH3 check #1: 4.934V (expect 10.2~13.8V)
+2026-12-15 09:25:49,830  INFO        C2 CH3 check #2: 4.933V (expect 10.2~13.8V)
+2026-12-15 09:25:51,131  INFO        C2 CH3 check #3: 4.935V (expect 10.2~13.8V)
+2026-12-15 09:25:52,432  INFO        C2 CH3 check #4: 4.936V (expect 10.2~13.8V)
+2026-12-15 09:25:53,732  INFO        C2 CH3 check #5: 4.935V (expect 10.2~13.8V)
+2026-12-15 09:25:55,034  INFO        C2 CH3 check #6: 4.936V (expect 10.2~13.8V)
+2026-12-15 09:25:56,335  INFO        C2 CH3 check #7: 4.936V (expect 10.2~13.8V)
+2026-12-15 09:25:57,636  INFO        C2 CH3 check #8: 4.934V (expect 10.2~13.8V)
+2026-12-15 09:25:58,937  INFO        C2 CH3 check #9: 4.936V (expect 10.2~13.8V)
+2026-12-15 09:26:00,238  INFO        C2 CH3 check #10: 4.934V (expect 10.2~13.8V)
+2026-12-15 09:26:00,539  WARNING     C2 CH3 voltage not stable, skip
+2026-12-15 09:26:01,539  INFO        C3 CH1 check #1: 5.130V (expect 4.2~5.8V)
+2026-12-15 09:26:02,640  INFO        A1 CH3 check #1: 12.117V (expect 4.2~5.8V)
+2026-12-15 09:26:03,942  INFO        A1 CH3 check #2: 12.120V (expect 4.2~5.8V)
+2026-12-15 09:26:05,243  INFO        A1 CH3 check #3: 12.115V (expect 4.2~5.8V)
+2026-12-15 09:26:06,544  INFO        A1 CH3 check #4: 12.117V (expect 4.2~5.8V)
+2026-12-15 09:26:07,845  INFO        A1 CH3 check #5: 12.117V (expect 4.2~5.8V)
+2026-12-15 09:26:09,145  INFO        A1 CH3 check #6: 12.115V (expect 4.2~5.8V)
+2026-12-15 09:26:10,447  INFO        A1 CH3 check #7: 12.117V (expect 4.2~5.8V)
+2026-12-15 09:26:11,748  INFO        A1 CH3 check #8: 12.115V (expect 4.2~5.8V)
+2026-12-15 09:26:13,050  INFO        A1 CH3 check #9: 12.115V (expect 4.2~5.8V)
+2026-12-15 09:26:14,350  INFO        A1 CH3 check #10: 12.117V (expect 4.2~5.8V)
+2026-12-15 09:26:14,651  WARNING     A1 CH3 voltage not stable, skip
+2026-12-15 09:26:14,651  INFO        LOAD 25%
+2026-12-15 09:26:15,652  INFO        CH1 load_on (25%)
+2026-12-15 09:26:16,653  INFO        CH1 load_on (25%)
+2026-12-15 09:26:17,656  INFO        Ramp done: 10 steps × 100ms
+2026-12-15 09:26:20,757  INFO        C1 CH1 25%: 4.665V / 0.753A
+2026-12-15 09:26:22,859  INFO        C3 CH1 25%: 5.090V / 0.364A
+2026-12-15 09:26:23,364  INFO        WT310 25%: Pi=7.252W  PF=0.3403
+2026-12-15 09:26:23,869  INFO        LOAD 50%
+2026-12-15 09:26:24,870  INFO        CH1 load_on (50%)
+2026-12-15 09:26:25,871  INFO        CH1 load_on (50%)
+2026-12-15 09:26:26,876  INFO        Ramp done: 10 steps × 100ms
+2026-12-15 09:26:29,978  INFO        C1 CH1 50%: 4.713V / 1.505A
+2026-12-15 09:26:32,079  INFO        C3 CH1 50%: 5.053V / 0.739A
+2026-12-15 09:26:32,585  INFO        WT310 50%: Pi=13.935W  PF=0.3914
+2026-12-15 09:26:33,090  INFO        LOAD 75%
+2026-12-15 09:26:34,091  INFO        CH1 load_on (75%)
+2026-12-15 09:26:35,093  INFO        CH1 load_on (75%)
+2026-12-15 09:26:36,099  INFO        Ramp done: 10 steps × 100ms
+2026-12-15 09:26:39,200  INFO        C1 CH1 75%: 4.584V / 2.255A
+2026-12-15 09:26:41,301  INFO        C3 CH1 75%: 5.015V / 1.114A
+2026-12-15 09:26:41,807  INFO        WT310 75%: Pi=20.850W  PF=0.4417
+2026-12-15 09:26:42,316  INFO        LOAD 100%
+2026-12-15 09:26:43,317  INFO        CH1 load_on (100%)
+2026-12-15 09:26:44,317  INFO        CH1 load_on (100%)
+2026-12-15 09:26:45,321  INFO        Ramp done: 10 steps × 100ms
+2026-12-15 09:26:48,423  INFO        C1 CH1 100%: 4.468V / 3.007A
+2026-12-15 09:26:50,524  INFO        C3 CH1 100%: 4.978V / 1.489A
+2026-12-15 09:26:51,030  INFO        WT310 100%: Pi=28.190W  PF=0.4685
+2026-12-15 09:26:52,537  INFO      COMBO [4/15]: C1 9V/3.0A + C2 5V/3.0A + C3 5V/1.5A + A1 5V/1.5A
+2026-12-15 09:26:52,538  INFO        C1 protocol='PD', checking BC...
+2026-12-15 09:26:55,707  INFO        C1 PD OK: 9.150V  PDO=1
+2026-12-15 09:26:55,708  INFO        C2 protocol='PD', checking BC...
+2026-12-15 09:26:58,828  INFO        C2 PD OK: 5.108V  PDO=0
+2026-12-15 09:26:58,829  INFO        C3 protocol='BC1.2', checking BC...
+2026-12-15 09:26:59,829  INFO        C3 BC (5V fixed): 5.000V  PDO=0
+2026-12-15 09:26:59,830  INFO        A1 protocol='BC1.2', checking BC...
+2026-12-15 09:27:00,830  INFO        A1 BC (5V fixed): 5.000V  PDO=0
+2026-12-15 09:27:01,831  INFO        C1 CH1 check #1: 4.933V (expect 7.7~10.3V)
+2026-12-15 09:27:03,132  INFO        C1 CH1 check #2: 4.936V (expect 7.7~10.3V)
+2026-12-15 09:27:04,433  INFO        C1 CH1 check #3: 4.936V (expect 7.7~10.3V)
+2026-12-15 09:27:05,735  INFO        C1 CH1 check #4: 4.931V (expect 7.7~10.3V)
+2026-12-15 09:27:07,036  INFO        C1 CH1 check #5: 4.934V (expect 7.7~10.3V)
+2026-12-15 09:27:08,337  INFO        C1 CH1 check #6: 4.935V (expect 7.7~10.3V)
+2026-12-15 09:27:09,638  INFO        C1 CH1 check #7: 4.934V (expect 7.7~10.3V)
+2026-12-15 09:27:10,939  INFO        C1 CH1 check #8: 4.934V (expect 7.7~10.3V)
+2026-12-15 09:27:12,240  INFO        C1 CH1 check #9: 4.936V (expect 7.7~10.3V)
+2026-12-15 09:27:13,542  INFO        C1 CH1 check #10: 4.936V (expect 7.7~10.3V)
+2026-12-15 09:27:13,843  WARNING     C1 CH1 voltage not stable, skip
+2026-12-15 09:27:14,844  INFO        C2 CH3 check #1: 4.935V (expect 4.2~5.8V)
+2026-12-15 09:27:15,845  INFO        C3 CH1 check #1: 9.140V (expect 4.2~5.8V)
+2026-12-15 09:27:17,146  INFO        C3 CH1 check #2: 9.140V (expect 4.2~5.8V)
+2026-12-15 09:27:18,447  INFO        C3 CH1 check #3: 9.140V (expect 4.2~5.8V)
+2026-12-15 09:27:19,748  INFO        C3 CH1 check #4: 9.140V (expect 4.2~5.8V)
+2026-12-15 09:27:21,049  INFO        C3 CH1 check #5: 9.140V (expect 4.2~5.8V)
+2026-12-15 09:27:22,350  INFO        C3 CH1 check #6: 9.140V (expect 4.2~5.8V)
+2026-12-15 09:27:23,652  INFO        C3 CH1 check #7: 9.143V (expect 4.2~5.8V)
+2026-12-15 09:27:24,952  INFO        C3 CH1 check #8: 9.140V (expect 4.2~5.8V)
+2026-12-15 09:27:26,253  INFO        C3 CH1 check #9: 9.140V (expect 4.2~5.8V)
+2026-12-15 09:27:27,554  INFO        C3 CH1 check #10: 9.137V (expect 4.2~5.8V)
+2026-12-15 09:27:27,855  WARNING     C3 CH1 voltage not stable, skip
+2026-12-15 09:27:28,856  INFO        A1 CH3 check #1: 5.105V (expect 4.2~5.8V)
+2026-12-15 09:27:28,857  INFO        LOAD 25%
+2026-12-15 09:27:29,859  INFO        CH3 load_on (25%)
+2026-12-15 09:27:30,863  INFO        CH3 load_on (25%)
+2026-12-15 09:27:31,866  INFO        Ramp done: 10 steps × 100ms
+2026-12-15 09:27:34,968  INFO        C2 CH3 25%: 4.600V / 0.754A
+2026-12-15 09:27:37,069  INFO        A1 CH3 25%: 5.067V / 0.377A
+2026-12-15 09:27:37,579  INFO        WT310 25%: Pi=7.181W  PF=0.3402
+2026-12-15 09:27:38,090  INFO        LOAD 50%
+2026-12-15 09:27:39,091  INFO        CH3 load_on (50%)
+2026-12-15 09:27:40,092  INFO        CH3 load_on (50%)
+2026-12-15 09:27:41,095  INFO        Ramp done: 10 steps × 100ms
+2026-12-15 09:27:44,197  INFO        C2 CH3 50%: 4.593V / 1.505A
+2026-12-15 09:27:46,299  INFO        A1 CH3 50%: 5.035V / 0.750A
+2026-12-15 09:27:46,805  INFO        WT310 50%: Pi=13.940W  PF=0.3851
+2026-12-15 09:27:47,312  INFO        LOAD 75%
+2026-12-15 09:27:48,313  INFO        CH3 load_on (75%)
+2026-12-15 09:27:49,314  INFO        CH3 load_on (75%)
+2026-12-15 09:27:50,318  INFO        Ramp done: 10 steps × 100ms
+2026-12-15 09:27:53,420  INFO        C2 CH3 75%: 4.393V / 2.257A
+2026-12-15 09:27:55,521  INFO        A1 CH3 75%: 5.003V / 1.125A
+2026-12-15 09:27:56,027  INFO        WT310 75%: Pi=20.780W  PF=0.4402
+2026-12-15 09:27:56,535  INFO        LOAD 100%
+2026-12-15 09:27:57,536  INFO        CH3 load_on (100%)
+2026-12-15 09:27:58,537  INFO        CH3 load_on (100%)
+2026-12-15 09:27:59,543  INFO        Ramp done: 10 steps × 100ms
+2026-12-15 09:28:02,645  INFO        C2 CH3 100%: 4.189V / 3.008A
+2026-12-15 09:28:04,746  INFO        A1 CH3 100%: 4.965V / 1.500A
+2026-12-15 09:28:05,252  INFO        WT310 100%: Pi=28.090W  PF=0.4690
+2026-12-15 09:28:06,754  INFO      COMBO [5/15]: C1 9V/3.0A + C2 9V/2.22A + C3 5V/1.5A + A1 5V/1.5A
+2026-12-15 09:28:06,754  INFO        C1 protocol='PD', checking BC...
+2026-12-15 09:28:08,484  INFO        C1 PD OK: 9.153V  PDO=1
+2026-12-15 09:28:08,485  INFO        C2 protocol='PD', checking BC...
+2026-12-15 09:28:11,657  INFO        C2 PD OK: 9.116V  PDO=1
+2026-12-15 09:28:11,657  INFO        C3 protocol='BC1.2', checking BC...
+2026-12-15 09:28:12,658  INFO        C3 BC (5V fixed): 5.000V  PDO=0
+2026-12-15 09:28:12,658  INFO        A1 protocol='BC1.2', checking BC...
+2026-12-15 09:28:13,659  INFO        A1 BC (5V fixed): 5.000V  PDO=0
+2026-12-15 09:28:14,660  INFO        C1 CH1 check #1: 4.933V (expect 7.7~10.3V)
+2026-12-15 09:28:15,961  INFO        C1 CH1 check #2: 4.936V (expect 7.7~10.3V)
+2026-12-15 09:28:17,263  INFO        C1 CH1 check #3: 4.935V (expect 7.7~10.3V)
+2026-12-15 09:28:18,564  INFO        C1 CH1 check #4: 4.934V (expect 7.7~10.3V)
+2026-12-15 09:28:19,864  INFO        C1 CH1 check #5: 4.933V (expect 7.7~10.3V)
+2026-12-15 09:28:21,165  INFO        C1 CH1 check #6: 4.931V (expect 7.7~10.3V)
+2026-12-15 09:28:22,466  INFO        C1 CH1 check #7: 4.934V (expect 7.7~10.3V)
+2026-12-15 09:28:23,768  INFO        C1 CH1 check #8: 4.934V (expect 7.7~10.3V)
+2026-12-15 09:28:25,069  INFO        C1 CH1 check #9: 4.935V (expect 7.7~10.3V)
+2026-12-15 09:28:26,370  INFO        C1 CH1 check #10: 4.935V (expect 7.7~10.3V)
+2026-12-15 09:28:26,670  WARNING     C1 CH1 voltage not stable, skip
+2026-12-15 09:28:27,671  INFO        C2 CH3 check #1: 4.939V (expect 7.7~10.3V)
+2026-12-15 09:28:28,972  INFO        C2 CH3 check #2: 4.935V (expect 7.7~10.3V)
+2026-12-15 09:28:30,273  INFO        C2 CH3 check #3: 4.936V (expect 7.7~10.3V)
+2026-12-15 09:28:31,575  INFO        C2 CH3 check #4: 4.935V (expect 7.7~10.3V)
+2026-12-15 09:28:32,876  INFO        C2 CH3 check #5: 4.939V (expect 7.7~10.3V)
+2026-12-15 09:28:34,177  INFO        C2 CH3 check #6: 4.935V (expect 7.7~10.3V)
+2026-12-15 09:28:35,478  INFO        C2 CH3 check #7: 4.936V (expect 7.7~10.3V)
+2026-12-15 09:28:36,779  INFO        C2 CH3 check #8: 4.935V (expect 7.7~10.3V)
+2026-12-15 09:28:38,080  INFO        C2 CH3 check #9: 4.934V (expect 7.7~10.3V)
+2026-12-15 09:28:39,381  INFO        C2 CH3 check #10: 4.938V (expect 7.7~10.3V)
+2026-12-15 09:28:39,682  WARNING     C2 CH3 voltage not stable, skip
+2026-12-15 09:28:40,684  INFO        C3 CH1 check #1: 9.140V (expect 4.2~5.8V)
+2026-12-15 09:28:41,986  INFO        C3 CH1 check #2: 9.143V (expect 4.2~5.8V)
+2026-12-15 09:28:43,288  INFO        C3 CH1 check #3: 9.140V (expect 4.2~5.8V)
+2026-12-15 09:28:44,589  INFO        C3 CH1 check #4: 9.143V (expect 4.2~5.8V)
+2026-12-15 09:28:45,890  INFO        C3 CH1 check #5: 9.143V (expect 4.2~5.8V)
+2026-12-15 09:28:47,190  INFO        C3 CH1 check #6: 9.143V (expect 4.2~5.8V)
+2026-12-15 09:28:48,491  INFO        C3 CH1 check #7: 9.140V (expect 4.2~5.8V)
+2026-12-15 09:28:49,792  INFO        C3 CH1 check #8: 9.140V (expect 4.2~5.8V)
+2026-12-15 09:28:51,094  INFO        C3 CH1 check #9: 9.143V (expect 4.2~5.8V)
+2026-12-15 09:28:52,395  INFO        C3 CH1 check #10: 9.143V (expect 4.2~5.8V)
+2026-12-15 09:28:52,696  WARNING     C3 CH1 voltage not stable, skip
+2026-12-15 09:28:53,697  INFO        A1 CH3 check #1: 9.115V (expect 4.2~5.8V)
+2026-12-15 09:28:54,998  INFO        A1 CH3 check #2: 9.113V (expect 4.2~5.8V)
+2026-12-15 09:28:56,299  INFO        A1 CH3 check #3: 9.115V (expect 4.2~5.8V)
+2026-12-15 09:28:57,600  INFO        A1 CH3 check #4: 9.115V (expect 4.2~5.8V)
+2026-12-15 09:28:58,901  INFO        A1 CH3 check #5: 9.115V (expect 4.2~5.8V)
+2026-12-15 09:29:00,203  INFO        A1 CH3 check #6: 9.115V (expect 4.2~5.8V)
+2026-12-15 09:29:01,504  INFO        A1 CH3 check #7: 9.115V (expect 4.2~5.8V)
+2026-12-15 09:29:02,804  INFO        A1 CH3 check #8: 9.115V (expect 4.2~5.8V)
+2026-12-15 09:29:04,105  INFO        A1 CH3 check #9: 9.115V (expect 4.2~5.8V)
+2026-12-15 09:29:05,406  INFO        A1 CH3 check #10: 9.113V (expect 4.2~5.8V)
+2026-12-15 09:29:05,707  WARNING     A1 CH3 voltage not stable, skip
+2026-12-15 09:29:05,708  INFO        LOAD 25%
+2026-12-15 09:29:06,710  INFO        Ramp done: 10 steps × 100ms
+2026-12-15 09:29:08,216  INFO        WT310 25%: Pi=0.225W  PF=0.0931
+2026-12-15 09:29:08,721  INFO        LOAD 50%
+2026-12-15 09:29:09,722  INFO        Ramp done: 10 steps × 100ms
+2026-12-15 09:29:11,228  INFO        WT310 50%: Pi=0.221W  PF=0.0921
+2026-12-15 09:29:11,736  INFO        LOAD 75%
+2026-12-15 09:29:12,737  INFO        Ramp done: 10 steps × 100ms
+2026-12-15 09:29:14,244  INFO        WT310 75%: Pi=0.239W  PF=0.0977
+2026-12-15 09:29:14,754  INFO        LOAD 100%
+2026-12-15 09:29:15,757  INFO        Ramp done: 10 steps × 100ms
+2026-12-15 09:29:17,263  INFO        WT310 100%: Pi=0.234W  PF=0.0960
+2026-12-15 09:29:18,767  INFO      COMBO [6/15]: C1 9V/3.0A + C2 12V/1.67A + C3 5V/1.5A + A1 5V/1.5A
+2026-12-15 09:29:18,768  INFO        C1 protocol='PD', checking BC...
+2026-12-15 09:29:21,941  INFO        C1 PD OK: 9.135V  PDO=1
+2026-12-15 09:29:21,942  INFO        C2 protocol='PD', checking BC...
+2026-12-15 09:29:25,062  INFO        C2 PD OK: 12.119V  PDO=2
+2026-12-15 09:29:25,063  INFO        C3 protocol='BC1.2', checking BC...
+2026-12-15 09:29:26,063  INFO        C3 BC (5V fixed): 5.000V  PDO=0
+2026-12-15 09:29:26,064  INFO        A1 protocol='BC1.2', checking BC...
+2026-12-15 09:29:27,064  INFO        A1 BC (5V fixed): 5.000V  PDO=0
+2026-12-15 09:29:28,066  INFO        C1 CH1 check #1: 4.934V (expect 7.7~10.3V)
+2026-12-15 09:29:29,367  INFO        C1 CH1 check #2: 4.936V (expect 7.7~10.3V)
+2026-12-15 09:29:30,669  INFO        C1 CH1 check #3: 4.936V (expect 7.7~10.3V)
+2026-12-15 09:29:31,970  INFO        C1 CH1 check #4: 4.935V (expect 7.7~10.3V)
+2026-12-15 09:29:33,271  INFO        C1 CH1 check #5: 4.935V (expect 7.7~10.3V)
+2026-12-15 09:29:34,572  INFO        C1 CH1 check #6: 4.935V (expect 7.7~10.3V)
+2026-12-15 09:29:35,873  INFO        C1 CH1 check #7: 4.935V (expect 7.7~10.3V)
+2026-12-15 09:29:37,174  INFO        C1 CH1 check #8: 4.933V (expect 7.7~10.3V)
+2026-12-15 09:29:38,476  INFO        C1 CH1 check #9: 4.934V (expect 7.7~10.3V)
+2026-12-15 09:29:39,777  INFO        C1 CH1 check #10: 4.935V (expect 7.7~10.3V)
+2026-12-15 09:29:40,077  WARNING     C1 CH1 voltage not stable, skip
+2026-12-15 09:29:41,078  INFO        C2 CH3 check #1: 4.938V (expect 10.2~13.8V)
+2026-12-15 09:29:42,379  INFO        C2 CH3 check #2: 4.941V (expect 10.2~13.8V)
+2026-12-15 09:29:43,680  INFO        C2 CH3 check #3: 4.936V (expect 10.2~13.8V)
+2026-12-15 09:29:44,982  INFO        C2 CH3 check #4: 4.936V (expect 10.2~13.8V)
+2026-12-15 09:29:46,284  INFO        C2 CH3 check #5: 4.935V (expect 10.2~13.8V)
+2026-12-15 09:29:47,585  INFO        C2 CH3 check #6: 4.938V (expect 10.2~13.8V)
+2026-12-15 09:29:48,886  INFO        C2 CH3 check #7: 4.936V (expect 10.2~13.8V)
+2026-12-15 09:29:50,187  INFO        C2 CH3 check #8: 4.935V (expect 10.2~13.8V)
+2026-12-15 09:29:51,488  INFO        C2 CH3 check #9: 4.938V (expect 10.2~13.8V)
+2026-12-15 09:29:52,790  INFO        C2 CH3 check #10: 4.935V (expect 10.2~13.8V)
+2026-12-15 09:29:53,091  WARNING     C2 CH3 voltage not stable, skip
+2026-12-15 09:29:54,093  INFO        C3 CH1 check #1: 9.140V (expect 4.2~5.8V)
+2026-12-15 09:29:55,394  INFO        C3 CH1 check #2: 9.140V (expect 4.2~5.8V)
+2026-12-15 09:29:56,695  INFO        C3 CH1 check #3: 9.143V (expect 4.2~5.8V)
+2026-12-15 09:29:57,996  INFO        C3 CH1 check #4: 9.140V (expect 4.2~5.8V)
+2026-12-15 09:29:59,297  INFO        C3 CH1 check #5: 9.143V (expect 4.2~5.8V)
+2026-12-15 09:30:00,599  INFO        C3 CH1 check #6: 9.140V (expect 4.2~5.8V)
+2026-12-15 09:30:01,900  INFO        C3 CH1 check #7: 9.145V (expect 4.2~5.8V)
+2026-12-15 09:30:03,202  INFO        C3 CH1 check #8: 9.143V (expect 4.2~5.8V)
+2026-12-15 09:30:04,503  INFO        C3 CH1 check #9: 9.143V (expect 4.2~5.8V)
+2026-12-15 09:30:05,804  INFO        C3 CH1 check #10: 9.140V (expect 4.2~5.8V)
+2026-12-15 09:30:06,104  WARNING     C3 CH1 voltage not stable, skip
+2026-12-15 09:30:07,105  INFO        A1 CH3 check #1: 12.117V (expect 4.2~5.8V)
+2026-12-15 09:30:08,407  INFO        A1 CH3 check #2: 12.115V (expect 4.2~5.8V)
+2026-12-15 09:30:09,709  INFO        A1 CH3 check #3: 12.117V (expect 4.2~5.8V)
+2026-12-15 09:30:11,010  INFO        A1 CH3 check #4: 12.117V (expect 4.2~5.8V)
+2026-12-15 09:30:12,311  INFO        A1 CH3 check #5: 12.117V (expect 4.2~5.8V)
+2026-12-15 09:30:13,611  INFO        A1 CH3 check #6: 12.115V (expect 4.2~5.8V)
+2026-12-15 09:30:14,913  INFO        A1 CH3 check #7: 12.115V (expect 4.2~5.8V)
+2026-12-15 09:30:16,214  INFO        A1 CH3 check #8: 12.117V (expect 4.2~5.8V)
+2026-12-15 09:30:17,516  INFO        A1 CH3 check #9: 12.117V (expect 4.2~5.8V)
+2026-12-15 09:30:18,817  INFO        A1 CH3 check #10: 12.115V (expect 4.2~5.8V)
+2026-12-15 09:30:19,118  WARNING     A1 CH3 voltage not stable, skip
+2026-12-15 09:30:19,118  INFO        LOAD 25%
+2026-12-15 09:30:20,119  INFO        Ramp done: 10 steps × 100ms
+2026-12-15 09:30:21,625  INFO        WT310 25%: Pi=0.227W  PF=0.0940
+2026-12-15 09:30:22,128  INFO        LOAD 50%
+2026-12-15 09:30:23,130  INFO        Ramp done: 10 steps × 100ms
+2026-12-15 09:30:24,636  INFO        WT310 50%: Pi=0.238W  PF=0.0973
+2026-12-15 09:30:25,145  INFO        LOAD 75%
+2026-12-15 09:30:26,146  INFO        Ramp done: 10 steps × 100ms
+2026-12-15 09:30:27,653  INFO        WT310 75%: Pi=0.244W  PF=0.0993
+2026-12-15 09:30:28,153  INFO        LOAD 100%
+2026-12-15 09:30:29,155  INFO        Ramp done: 10 steps × 100ms
+2026-12-15 09:30:30,661  INFO        WT310 100%: Pi=0.236W  PF=0.0972
+2026-12-15 09:30:32,169  INFO      COMBO [7/15]: C1 12V/2.5A + C2 5V/3.0A + C3 5V/1.5A + A1 5V/1.5A
+2026-12-15 09:30:32,170  INFO        C1 protocol='PD', checking BC...
+2026-12-15 09:30:35,350  INFO        C1 PD OK: 12.142V  PDO=2
+2026-12-15 09:30:35,350  INFO        C2 protocol='PD', checking BC...
+2026-12-15 09:30:38,471  INFO        C2 PD OK: 5.111V  PDO=0
+2026-12-15 09:30:38,472  INFO        C3 protocol='BC1.2', checking BC...
+2026-12-15 09:30:39,473  INFO        C3 BC (5V fixed): 5.000V  PDO=0
+2026-12-15 09:30:39,474  INFO        A1 protocol='BC1.2', checking BC...
+2026-12-15 09:30:40,474  INFO        A1 BC (5V fixed): 5.000V  PDO=0
+2026-12-15 09:30:41,476  INFO        C1 CH1 check #1: 4.935V (expect 10.2~13.8V)
+2026-12-15 09:30:42,777  INFO        C1 CH1 check #2: 4.934V (expect 10.2~13.8V)
+2026-12-15 09:30:44,078  INFO        C1 CH1 check #3: 4.934V (expect 10.2~13.8V)
+2026-12-15 09:30:45,379  INFO        C1 CH1 check #4: 4.933V (expect 10.2~13.8V)
+2026-12-15 09:30:46,680  INFO        C1 CH1 check #5: 4.931V (expect 10.2~13.8V)
+2026-12-15 09:30:47,981  INFO        C1 CH1 check #6: 4.935V (expect 10.2~13.8V)
+2026-12-15 09:30:49,283  INFO        C1 CH1 check #7: 4.935V (expect 10.2~13.8V)
+2026-12-15 09:30:50,584  INFO        C1 CH1 check #8: 4.936V (expect 10.2~13.8V)
+2026-12-15 09:30:51,885  INFO        C1 CH1 check #9: 4.936V (expect 10.2~13.8V)
+2026-12-15 09:30:53,185  INFO        C1 CH1 check #10: 4.936V (expect 10.2~13.8V)
+2026-12-15 09:30:53,486  WARNING     C1 CH1 voltage not stable, skip
+2026-12-15 09:30:54,487  INFO        C2 CH3 check #1: 4.939V (expect 4.2~5.8V)
+2026-12-15 09:30:55,489  INFO        C3 CH1 check #1: 12.145V (expect 4.2~5.8V)
+2026-12-15 09:30:56,791  INFO        C3 CH1 check #2: 12.145V (expect 4.2~5.8V)
+2026-12-15 09:30:58,091  INFO        C3 CH1 check #3: 12.143V (expect 4.2~5.8V)
+2026-12-15 09:30:59,392  INFO        C3 CH1 check #4: 12.143V (expect 4.2~5.8V)
+2026-12-15 09:31:00,693  INFO        C3 CH1 check #5: 12.145V (expect 4.2~5.8V)
+2026-12-15 09:31:01,994  INFO        C3 CH1 check #6: 12.143V (expect 4.2~5.8V)
+2026-12-15 09:31:03,296  INFO        C3 CH1 check #7: 12.143V (expect 4.2~5.8V)
+2026-12-15 09:31:04,598  INFO        C3 CH1 check #8: 12.145V (expect 4.2~5.8V)
+2026-12-15 09:31:05,898  INFO        C3 CH1 check #9: 12.143V (expect 4.2~5.8V)
+2026-12-15 09:31:07,199  INFO        C3 CH1 check #10: 12.143V (expect 4.2~5.8V)
+2026-12-15 09:31:07,500  WARNING     C3 CH1 voltage not stable, skip
+2026-12-15 09:31:08,501  INFO        A1 CH3 check #1: 5.112V (expect 4.2~5.8V)
+2026-12-15 09:31:08,501  INFO        LOAD 25%
+2026-12-15 09:31:09,502  INFO        CH3 load_on (25%)
+2026-12-15 09:31:10,504  INFO        CH3 load_on (25%)
+2026-12-15 09:31:11,510  INFO        Ramp done: 10 steps × 100ms
+2026-12-15 09:31:14,611  INFO        C2 CH3 25%: 4.601V / 0.754A
+2026-12-15 09:31:16,713  INFO        A1 CH3 25%: 5.067V / 0.377A
+2026-12-15 09:31:17,219  INFO        WT310 25%: Pi=7.239W  PF=0.3392
+2026-12-15 09:31:17,723  INFO        LOAD 50%
+2026-12-15 09:31:18,725  INFO        CH3 load_on (50%)
+2026-12-15 09:31:19,726  INFO        CH3 load_on (50%)
+2026-12-15 09:31:20,731  INFO        Ramp done: 10 steps × 100ms
+2026-12-15 09:31:23,832  INFO        C2 CH3 50%: 4.595V / 1.506A
+2026-12-15 09:31:25,934  INFO        A1 CH3 50%: 5.035V / 0.750A
+2026-12-15 09:31:26,461  INFO        WT310 50%: Pi=13.880W  PF=0.3948
+2026-12-15 09:31:26,968  INFO        LOAD 75%
+2026-12-15 09:31:27,970  INFO        CH3 load_on (75%)
+2026-12-15 09:31:28,971  INFO        CH3 load_on (75%)
+2026-12-15 09:31:29,974  INFO        Ramp done: 10 steps × 100ms
+2026-12-15 09:31:33,075  INFO        C2 CH3 75%: 4.394V / 2.258A
+2026-12-15 09:31:35,178  INFO        A1 CH3 75%: 5.000V / 1.125A
+2026-12-15 09:31:35,690  INFO        WT310 75%: Pi=20.780W  PF=0.4428
+2026-12-15 09:31:36,194  INFO        LOAD 100%
+2026-12-15 09:31:37,195  INFO        CH3 load_on (100%)
+2026-12-15 09:31:38,196  INFO        CH3 load_on (100%)
+2026-12-15 09:31:39,199  INFO        Ramp done: 10 steps × 100ms
+2026-12-15 09:31:42,301  INFO        C2 CH3 100%: 4.204V / 3.010A
+2026-12-15 09:31:44,403  INFO        A1 CH3 100%: 4.968V / 1.498A
+2026-12-15 09:31:44,920  INFO        WT310 100%: Pi=28.100W  PF=0.4693
+2026-12-15 09:31:46,428  INFO      COMBO [8/15]: C1 12V/2.5A + C2 9V/2.22A + C3 5V/1.5A + A1 5V/1.5A
+2026-12-15 09:31:46,428  INFO        C1 protocol='PD', checking BC...
+2026-12-15 09:31:49,554  INFO        C1 PD OK: 12.145V  PDO=2
+2026-12-15 09:31:49,555  INFO        C2 protocol='PD', checking BC...
+2026-12-15 09:31:52,674  INFO        C2 PD OK: 9.109V  PDO=1
+2026-12-15 09:31:52,675  INFO        C3 protocol='BC1.2', checking BC...
+2026-12-15 09:31:53,675  INFO        C3 BC (5V fixed): 5.000V  PDO=0
+2026-12-15 09:31:53,676  INFO        A1 protocol='BC1.2', checking BC...
+2026-12-15 09:31:54,676  INFO        A1 BC (5V fixed): 5.000V  PDO=0
+2026-12-15 09:31:55,677  INFO        C1 CH1 check #1: 4.934V (expect 10.2~13.8V)
+2026-12-15 09:31:56,978  INFO        C1 CH1 check #2: 4.934V (expect 10.2~13.8V)
+2026-12-15 09:31:58,280  INFO        C1 CH1 check #3: 4.931V (expect 10.2~13.8V)
+2026-12-15 09:31:59,581  INFO        C1 CH1 check #4: 4.934V (expect 10.2~13.8V)
+2026-12-15 09:32:00,882  INFO        C1 CH1 check #5: 4.934V (expect 10.2~13.8V)
+2026-12-15 09:32:02,183  INFO        C1 CH1 check #6: 4.933V (expect 10.2~13.8V)
+2026-12-15 09:32:03,484  INFO        C1 CH1 check #7: 4.933V (expect 10.2~13.8V)
+2026-12-15 09:32:04,785  INFO        C1 CH1 check #8: 4.936V (expect 10.2~13.8V)
+2026-12-15 09:32:06,086  INFO        C1 CH1 check #9: 4.931V (expect 10.2~13.8V)
+2026-12-15 09:32:07,388  INFO        C1 CH1 check #10: 4.936V (expect 10.2~13.8V)
+2026-12-15 09:32:07,688  WARNING     C1 CH1 voltage not stable, skip
+2026-12-15 09:32:08,689  INFO        C2 CH3 check #1: 4.939V (expect 7.7~10.3V)
+2026-12-15 09:32:09,990  INFO        C2 CH3 check #2: 4.939V (expect 7.7~10.3V)
+2026-12-15 09:32:11,291  INFO        C2 CH3 check #3: 4.938V (expect 7.7~10.3V)
+2026-12-15 09:32:12,592  INFO        C2 CH3 check #4: 4.939V (expect 7.7~10.3V)
+2026-12-15 09:32:13,893  INFO        C2 CH3 check #5: 4.935V (expect 7.7~10.3V)
+2026-12-15 09:32:15,195  INFO        C2 CH3 check #6: 4.939V (expect 7.7~10.3V)
+2026-12-15 09:32:16,496  INFO        C2 CH3 check #7: 4.940V (expect 7.7~10.3V)
+2026-12-15 09:32:17,796  INFO        C2 CH3 check #8: 4.936V (expect 7.7~10.3V)
+2026-12-15 09:32:19,097  INFO        C2 CH3 check #9: 4.935V (expect 7.7~10.3V)
+2026-12-15 09:32:20,398  INFO        C2 CH3 check #10: 4.938V (expect 7.7~10.3V)
+2026-12-15 09:32:20,699  WARNING     C2 CH3 voltage not stable, skip
+2026-12-15 09:32:21,701  INFO        C3 CH1 check #1: 12.145V (expect 4.2~5.8V)
+2026-12-15 09:32:23,003  INFO        C3 CH1 check #2: 12.143V (expect 4.2~5.8V)
+2026-12-15 09:32:24,303  INFO        C3 CH1 check #3: 12.145V (expect 4.2~5.8V)
+2026-12-15 09:32:25,604  INFO        C3 CH1 check #4: 12.145V (expect 4.2~5.8V)
+2026-12-15 09:32:26,905  INFO        C3 CH1 check #5: 12.143V (expect 4.2~5.8V)
+2026-12-15 09:32:28,206  INFO        C3 CH1 check #6: 12.148V (expect 4.2~5.8V)
+2026-12-15 09:32:29,508  INFO        C3 CH1 check #7: 12.145V (expect 4.2~5.8V)
+2026-12-15 09:32:30,809  INFO        C3 CH1 check #8: 12.145V (expect 4.2~5.8V)
+2026-12-15 09:32:32,110  INFO        C3 CH1 check #9: 12.145V (expect 4.2~5.8V)
+2026-12-15 09:32:33,411  INFO        C3 CH1 check #10: 12.145V (expect 4.2~5.8V)
+2026-12-15 09:32:33,711  WARNING     C3 CH1 voltage not stable, skip
+2026-12-15 09:32:34,712  INFO        A1 CH3 check #1: 9.115V (expect 4.2~5.8V)
+2026-12-15 09:32:36,013  INFO        A1 CH3 check #2: 9.115V (expect 4.2~5.8V)
+2026-12-15 09:32:37,315  INFO        A1 CH3 check #3: 9.115V (expect 4.2~5.8V)
+2026-12-15 09:32:38,617  INFO        A1 CH3 check #4: 9.115V (expect 4.2~5.8V)
+2026-12-15 09:32:39,917  INFO        A1 CH3 check #5: 9.115V (expect 4.2~5.8V)
+2026-12-15 09:32:41,218  INFO        A1 CH3 check #6: 9.117V (expect 4.2~5.8V)
+2026-12-15 09:32:42,520  INFO        A1 CH3 check #7: 9.115V (expect 4.2~5.8V)
+2026-12-15 09:32:43,821  INFO        A1 CH3 check #8: 9.117V (expect 4.2~5.8V)
+2026-12-15 09:32:45,122  INFO        A1 CH3 check #9: 9.115V (expect 4.2~5.8V)
+2026-12-15 09:32:46,424  INFO        A1 CH3 check #10: 9.115V (expect 4.2~5.8V)
+2026-12-15 09:32:46,724  WARNING     A1 CH3 voltage not stable, skip
+2026-12-15 09:32:46,724  INFO        LOAD 25%
+2026-12-15 09:32:47,726  INFO        Ramp done: 10 steps × 100ms
+2026-12-15 09:32:49,231  INFO        WT310 25%: Pi=0.246W  PF=0.1004
+2026-12-15 09:32:49,736  INFO        LOAD 50%
+2026-12-15 09:32:50,737  INFO        Ramp done: 10 steps × 100ms
+2026-12-15 09:32:52,243  INFO        WT310 50%: Pi=0.238W  PF=0.0975
+2026-12-15 09:32:52,752  INFO        LOAD 75%
+2026-12-15 09:32:53,754  INFO        Ramp done: 10 steps × 100ms
+2026-12-15 09:32:55,260  INFO        WT310 75%: Pi=0.233W  PF=0.0956
+2026-12-15 09:32:55,768  INFO        LOAD 100%
+2026-12-15 09:32:56,769  INFO        Ramp done: 10 steps × 100ms
+2026-12-15 09:32:58,275  INFO        WT310 100%: Pi=0.233W  PF=0.0957
+2026-12-15 09:32:59,777  INFO      COMBO [9/15]: C1 12V/2.5A + C2 12V/1.67A + C3 5V/1.5A + A1 5V/1.5A
+2026-12-15 09:32:59,778  INFO        C1 protocol='PD', checking BC...
+2026-12-15 09:33:01,512  INFO        C1 PD OK: 12.134V  PDO=2
+2026-12-15 09:33:01,513  INFO        C2 protocol='PD', checking BC...
+2026-12-15 09:33:51,576  WARNING     C2 12V attempt 1 failed: No accepted Lua MISO result for 'PD_12V' before timeout, retrying...
+2026-12-15 09:33:56,697  INFO        C2 PD OK: 12.108V  PDO=2 (retry 1)
+2026-12-15 09:33:56,697  INFO        C3 protocol='BC1.2', checking BC...
+2026-12-15 09:33:57,698  INFO        C3 BC (5V fixed): 5.000V  PDO=0
+2026-12-15 09:33:57,698  INFO        A1 protocol='BC1.2', checking BC...
+2026-12-15 09:33:58,698  INFO        A1 BC (5V fixed): 5.000V  PDO=0
+2026-12-15 09:33:59,699  INFO        C1 CH1 check #1: 4.938V (expect 10.2~13.8V)
+2026-12-15 09:34:01,000  INFO        C1 CH1 check #2: 4.933V (expect 10.2~13.8V)
+2026-12-15 09:34:02,301  INFO        C1 CH1 check #3: 4.935V (expect 10.2~13.8V)
+2026-12-15 09:34:03,603  INFO        C1 CH1 check #4: 4.936V (expect 10.2~13.8V)
+2026-12-15 09:34:04,904  INFO        C1 CH1 check #5: 4.934V (expect 10.2~13.8V)
+2026-12-15 09:34:06,205  INFO        C1 CH1 check #6: 4.934V (expect 10.2~13.8V)
+2026-12-15 09:34:07,506  INFO        C1 CH1 check #7: 4.933V (expect 10.2~13.8V)
+2026-12-15 09:34:08,807  INFO        C1 CH1 check #8: 4.934V (expect 10.2~13.8V)
+2026-12-15 09:34:10,108  INFO        C1 CH1 check #9: 4.934V (expect 10.2~13.8V)
+2026-12-15 09:34:11,410  INFO        C1 CH1 check #10: 4.935V (expect 10.2~13.8V)
+2026-12-15 09:34:11,710  WARNING     C1 CH1 voltage not stable, skip
+2026-12-15 09:34:12,712  INFO        C2 CH3 check #1: 4.938V (expect 10.2~13.8V)
+2026-12-15 09:34:14,013  INFO        C2 CH3 check #2: 4.939V (expect 10.2~13.8V)
+2026-12-15 09:34:15,314  INFO        C2 CH3 check #3: 4.935V (expect 10.2~13.8V)
+2026-12-15 09:34:16,614  INFO        C2 CH3 check #4: 4.941V (expect 10.2~13.8V)
+2026-12-15 09:34:17,915  INFO        C2 CH3 check #5: 4.936V (expect 10.2~13.8V)
+2026-12-15 09:34:19,217  INFO        C2 CH3 check #6: 4.939V (expect 10.2~13.8V)
+2026-12-15 09:34:20,519  INFO        C2 CH3 check #7: 4.939V (expect 10.2~13.8V)
+2026-12-15 09:34:21,821  INFO        C2 CH3 check #8: 4.936V (expect 10.2~13.8V)
+2026-12-15 09:34:23,122  INFO        C2 CH3 check #9: 4.935V (expect 10.2~13.8V)
+2026-12-15 09:34:24,424  INFO        C2 CH3 check #10: 4.941V (expect 10.2~13.8V)
+2026-12-15 09:34:24,724  WARNING     C2 CH3 voltage not stable, skip
+2026-12-15 09:34:25,725  INFO        C3 CH1 check #1: 12.143V (expect 4.2~5.8V)
+2026-12-15 09:34:27,026  INFO        C3 CH1 check #2: 12.145V (expect 4.2~5.8V)
+2026-12-15 09:34:28,327  INFO        C3 CH1 check #3: 12.145V (expect 4.2~5.8V)
+2026-12-15 09:34:29,628  INFO        C3 CH1 check #4: 12.145V (expect 4.2~5.8V)
+2026-12-15 09:34:30,930  INFO        C3 CH1 check #5: 12.145V (expect 4.2~5.8V)
+2026-12-15 09:34:32,231  INFO        C3 CH1 check #6: 12.145V (expect 4.2~5.8V)
+2026-12-15 09:34:33,532  INFO        C3 CH1 check #7: 12.145V (expect 4.2~5.8V)
+2026-12-15 09:34:34,833  INFO        C3 CH1 check #8: 12.143V (expect 4.2~5.8V)
+2026-12-15 09:34:36,134  INFO        C3 CH1 check #9: 12.145V (expect 4.2~5.8V)
+2026-12-15 09:34:37,435  INFO        C3 CH1 check #10: 12.148V (expect 4.2~5.8V)
+2026-12-15 09:34:37,736  WARNING     C3 CH1 voltage not stable, skip
+2026-12-15 09:34:38,738  INFO        A1 CH3 check #1: 12.117V (expect 4.2~5.8V)
+2026-12-15 09:34:40,040  INFO        A1 CH3 check #2: 12.115V (expect 4.2~5.8V)
+2026-12-15 09:34:41,341  INFO        A1 CH3 check #3: 12.115V (expect 4.2~5.8V)
+2026-12-15 09:34:42,641  INFO        A1 CH3 check #4: 12.115V (expect 4.2~5.8V)
+2026-12-15 09:34:43,942  INFO        A1 CH3 check #5: 12.115V (expect 4.2~5.8V)
+2026-12-15 09:34:45,243  INFO        A1 CH3 check #6: 12.115V (expect 4.2~5.8V)
+2026-12-15 09:34:46,545  INFO        A1 CH3 check #7: 12.115V (expect 4.2~5.8V)
+2026-12-15 09:34:47,847  INFO        A1 CH3 check #8: 12.117V (expect 4.2~5.8V)
+2026-12-15 09:34:49,147  INFO        A1 CH3 check #9: 12.117V (expect 4.2~5.8V)
+2026-12-15 09:34:50,448  INFO        A1 CH3 check #10: 12.115V (expect 4.2~5.8V)
+2026-12-15 09:34:50,749  WARNING     A1 CH3 voltage not stable, skip
+2026-12-15 09:34:50,749  INFO        LOAD 25%
+2026-12-15 09:34:51,750  INFO        Ramp done: 10 steps × 100ms
+2026-12-15 09:34:53,257  INFO        WT310 25%: Pi=0.248W  PF=0.1012
+2026-12-15 09:34:53,758  INFO        LOAD 50%
+2026-12-15 09:34:54,760  INFO        Ramp done: 10 steps × 100ms
+2026-12-15 09:34:56,266  INFO        WT310 50%: Pi=0.271W  PF=0.1087
+2026-12-15 09:34:56,767  INFO        LOAD 75%
+2026-12-15 09:34:57,768  INFO        Ramp done: 10 steps × 100ms
+2026-12-15 09:34:59,274  INFO        WT310 75%: Pi=0.247W  PF=0.1006
+2026-12-15 09:34:59,778  INFO        LOAD 100%
+2026-12-15 09:35:00,779  INFO        Ramp done: 10 steps × 100ms
+2026-12-15 09:35:02,285  INFO        WT310 100%: Pi=0.266W  PF=0.1078
+2026-12-15 09:35:03,789  INFO      COMBO [10/15]: C1 15V/2.0A + C2 5V/3.0A + C3 5V/1.5A + A1 5V/1.5A
+2026-12-15 09:35:03,790  INFO        C1 protocol='PD', checking BC...
+2026-12-15 09:35:06,966  INFO        C1 PD OK: 15.148V  PDO=3
+2026-12-15 09:35:06,966  INFO        C2 protocol='PD', checking BC...
+2026-12-15 09:35:10,134  INFO        C2 PD OK: 5.115V  PDO=0
+2026-12-15 09:35:10,135  INFO        C3 protocol='BC1.2', checking BC...
+2026-12-15 09:35:11,135  INFO        C3 BC (5V fixed): 5.000V  PDO=0
+2026-12-15 09:35:11,136  INFO        A1 protocol='BC1.2', checking BC...
+2026-12-15 09:35:12,136  INFO        A1 BC (5V fixed): 5.000V  PDO=0
+2026-12-15 09:35:13,138  INFO        C1 CH1 check #1: 4.933V (expect 12.8~17.2V)
+2026-12-15 09:35:14,440  INFO        C1 CH1 check #2: 4.936V (expect 12.8~17.2V)
+2026-12-15 09:35:15,741  INFO        C1 CH1 check #3: 4.934V (expect 12.8~17.2V)
+2026-12-15 09:35:17,042  INFO        C1 CH1 check #4: 4.935V (expect 12.8~17.2V)
+2026-12-15 09:35:18,343  INFO        C1 CH1 check #5: 4.934V (expect 12.8~17.2V)
+2026-12-15 09:35:19,644  INFO        C1 CH1 check #6: 4.933V (expect 12.8~17.2V)
+2026-12-15 09:35:20,945  INFO        C1 CH1 check #7: 4.935V (expect 12.8~17.2V)
+2026-12-15 09:35:22,247  INFO        C1 CH1 check #8: 4.936V (expect 12.8~17.2V)
+2026-12-15 09:35:23,549  INFO        C1 CH1 check #9: 4.933V (expect 12.8~17.2V)
+2026-12-15 09:35:24,849  INFO        C1 CH1 check #10: 4.936V (expect 12.8~17.2V)
+2026-12-15 09:35:25,150  WARNING     C1 CH1 voltage not stable, skip
+2026-12-15 09:35:26,151  INFO        C2 CH3 check #1: 4.936V (expect 4.2~5.8V)
+2026-12-15 09:35:27,152  INFO        C3 CH1 check #1: 15.148V (expect 4.2~5.8V)
+2026-12-15 09:35:28,453  INFO        C3 CH1 check #2: 15.148V (expect 4.2~5.8V)
+2026-12-15 09:35:29,755  INFO        C3 CH1 check #3: 15.150V (expect 4.2~5.8V)
+2026-12-15 09:35:31,056  INFO        C3 CH1 check #4: 15.148V (expect 4.2~5.8V)
+2026-12-15 09:35:32,357  INFO        C3 CH1 check #5: 15.145V (expect 4.2~5.8V)
+2026-12-15 09:35:33,658  INFO        C3 CH1 check #6: 15.145V (expect 4.2~5.8V)
+2026-12-15 09:35:34,959  INFO        C3 CH1 check #7: 15.148V (expect 4.2~5.8V)
+2026-12-15 09:35:36,260  INFO        C3 CH1 check #8: 15.148V (expect 4.2~5.8V)
+2026-12-15 09:35:37,561  INFO        C3 CH1 check #9: 15.148V (expect 4.2~5.8V)
+2026-12-15 09:35:38,863  INFO        C3 CH1 check #10: 15.148V (expect 4.2~5.8V)
+2026-12-15 09:35:39,163  WARNING     C3 CH1 voltage not stable, skip
+2026-12-15 09:35:40,164  INFO        A1 CH3 check #1: 5.112V (expect 4.2~5.8V)
+2026-12-15 09:35:40,164  INFO        LOAD 25%
+2026-12-15 09:35:41,165  INFO        CH3 load_on (25%)
+2026-12-15 09:35:42,166  INFO        CH3 load_on (25%)
+2026-12-15 09:35:43,170  INFO        Ramp done: 10 steps × 100ms
+2026-12-15 09:35:46,272  INFO        C2 CH3 25%: 4.607V / 0.753A
+2026-12-15 09:35:48,373  INFO        A1 CH3 25%: 5.067V / 0.375A
+2026-12-15 09:35:48,879  INFO        WT310 25%: Pi=7.280W  PF=0.3394
+2026-12-15 09:35:49,383  INFO        LOAD 50%
+2026-12-15 09:35:50,384  INFO        CH3 load_on (50%)
+2026-12-15 09:35:51,385  INFO        CH3 load_on (50%)
+2026-12-15 09:35:52,391  INFO        Ramp done: 10 steps × 100ms
+2026-12-15 09:35:55,493  INFO        C2 CH3 50%: 4.601V / 1.506A
+2026-12-15 09:35:57,594  INFO        A1 CH3 50%: 5.035V / 0.750A
+2026-12-15 09:35:58,100  INFO        WT310 50%: Pi=13.911W  PF=0.3895
+2026-12-15 09:35:58,605  INFO        LOAD 75%
+2026-12-15 09:35:59,606  INFO        CH3 load_on (75%)
+2026-12-15 09:36:00,608  INFO        CH3 load_on (75%)
+2026-12-15 09:36:01,614  INFO        Ramp done: 10 steps × 100ms
+2026-12-15 09:36:04,716  INFO        C2 CH3 75%: 4.405V / 2.257A
+2026-12-15 09:36:06,817  INFO        A1 CH3 75%: 5.000V / 1.125A
+2026-12-15 09:36:07,324  INFO        WT310 75%: Pi=20.820W  PF=0.4341
+2026-12-15 09:36:07,839  INFO        LOAD 100%
+2026-12-15 09:36:08,841  INFO        CH3 load_on (100%)
+2026-12-15 09:36:09,842  INFO        CH3 load_on (100%)
+2026-12-15 09:36:10,845  INFO        Ramp done: 10 steps × 100ms
+2026-12-15 09:36:13,946  INFO        C2 CH3 100%: 4.213V / 3.008A
+2026-12-15 09:36:16,048  INFO        A1 CH3 100%: 4.968V / 1.498A
+2026-12-15 09:36:16,554  INFO        WT310 100%: Pi=28.100W  PF=0.4626
+2026-12-15 09:36:18,069  INFO      COMBO [11/15]: C1 15V/2.0A + C2 9V/2.22A + C3 5V/1.5A + A1 5V/1.5A
+2026-12-15 09:36:18,070  INFO        C1 protocol='PD', checking BC...
+2026-12-15 09:36:21,195  INFO        C1 PD OK: 15.146V  PDO=3
+2026-12-15 09:36:21,195  INFO        C2 protocol='PD', checking BC...
+2026-12-15 09:37:12,699  WARNING     C2 9V attempt 1 failed: No accepted Lua MISO result for 'PD_9V' before timeout, retrying...
+2026-12-15 09:38:06,153  WARNING     C2 9V attempt 2 failed: No accepted Lua MISO result for 'PD_9V' before timeout, retrying...
+2026-12-15 09:38:09,874  INFO        C2 PD OK: 9.110V  PDO=1 (retry 2)
+2026-12-15 09:38:09,875  INFO        C3 protocol='BC1.2', checking BC...
+2026-12-15 09:38:10,876  INFO        C3 BC (5V fixed): 5.000V  PDO=0
+2026-12-15 09:38:10,876  INFO        A1 protocol='BC1.2', checking BC...
+2026-12-15 09:38:11,876  INFO        A1 BC (5V fixed): 5.000V  PDO=0
+2026-12-15 09:38:12,877  INFO        C1 CH1 check #1: 4.935V (expect 12.8~17.2V)
+2026-12-15 09:38:14,178  INFO        C1 CH1 check #2: 4.936V (expect 12.8~17.2V)
+2026-12-15 09:38:15,479  INFO        C1 CH1 check #3: 4.935V (expect 12.8~17.2V)
+2026-12-15 09:38:16,780  INFO        C1 CH1 check #4: 4.934V (expect 12.8~17.2V)
+2026-12-15 09:38:18,082  INFO        C1 CH1 check #5: 4.935V (expect 12.8~17.2V)
+2026-12-15 09:38:19,383  INFO        C1 CH1 check #6: 4.936V (expect 12.8~17.2V)
+2026-12-15 09:38:20,684  INFO        C1 CH1 check #7: 4.935V (expect 12.8~17.2V)
+2026-12-15 09:38:21,985  INFO        C1 CH1 check #8: 4.935V (expect 12.8~17.2V)
+2026-12-15 09:38:23,286  INFO        C1 CH1 check #9: 4.935V (expect 12.8~17.2V)
+2026-12-15 09:38:24,587  INFO        C1 CH1 check #10: 4.935V (expect 12.8~17.2V)
+2026-12-15 09:38:24,888  WARNING     C1 CH1 voltage not stable, skip
+2026-12-15 09:38:25,890  INFO        C2 CH3 check #1: 4.936V (expect 7.7~10.3V)
+2026-12-15 09:38:27,191  INFO        C2 CH3 check #2: 4.936V (expect 7.7~10.3V)
+2026-12-15 09:38:28,492  INFO        C2 CH3 check #3: 4.938V (expect 7.7~10.3V)
+2026-12-15 09:38:29,793  INFO        C2 CH3 check #4: 4.939V (expect 7.7~10.3V)
+2026-12-15 09:38:31,094  INFO        C2 CH3 check #5: 4.938V (expect 7.7~10.3V)
+2026-12-15 09:38:32,395  INFO        C2 CH3 check #6: 4.936V (expect 7.7~10.3V)
+2026-12-15 09:38:33,697  INFO        C2 CH3 check #7: 4.935V (expect 7.7~10.3V)
+2026-12-15 09:38:34,998  INFO        C2 CH3 check #8: 4.938V (expect 7.7~10.3V)
+2026-12-15 09:38:36,299  INFO        C2 CH3 check #9: 4.938V (expect 7.7~10.3V)
+2026-12-15 09:38:37,600  INFO        C2 CH3 check #10: 4.936V (expect 7.7~10.3V)
+2026-12-15 09:38:37,900  WARNING     C2 CH3 voltage not stable, skip
+2026-12-15 09:38:38,901  INFO        C3 CH1 check #1: 15.143V (expect 4.2~5.8V)
+2026-12-15 09:38:40,202  INFO        C3 CH1 check #2: 15.145V (expect 4.2~5.8V)
+2026-12-15 09:38:41,504  INFO        C3 CH1 check #3: 15.145V (expect 4.2~5.8V)
+2026-12-15 09:38:42,805  INFO        C3 CH1 check #4: 15.145V (expect 4.2~5.8V)
+2026-12-15 09:38:44,106  INFO        C3 CH1 check #5: 15.145V (expect 4.2~5.8V)
+2026-12-15 09:38:45,407  INFO        C3 CH1 check #6: 15.145V (expect 4.2~5.8V)
+2026-12-15 09:38:46,708  INFO        C3 CH1 check #7: 15.143V (expect 4.2~5.8V)
+2026-12-15 09:38:48,009  INFO        C3 CH1 check #8: 15.145V (expect 4.2~5.8V)
+2026-12-15 09:38:49,311  INFO        C3 CH1 check #9: 15.145V (expect 4.2~5.8V)
+2026-12-15 09:38:50,612  INFO        C3 CH1 check #10: 15.145V (expect 4.2~5.8V)
+2026-12-15 09:38:50,913  WARNING     C3 CH1 voltage not stable, skip
+2026-12-15 09:38:51,914  INFO        A1 CH3 check #1: 9.113V (expect 4.2~5.8V)
+2026-12-15 09:38:53,214  INFO        A1 CH3 check #2: 9.115V (expect 4.2~5.8V)
+2026-12-15 09:38:54,515  INFO        A1 CH3 check #3: 9.115V (expect 4.2~5.8V)
+2026-12-15 09:38:55,817  INFO        A1 CH3 check #4: 9.115V (expect 4.2~5.8V)
+2026-12-15 09:38:57,118  INFO        A1 CH3 check #5: 9.115V (expect 4.2~5.8V)
+2026-12-15 09:38:58,420  INFO        A1 CH3 check #6: 9.113V (expect 4.2~5.8V)
+2026-12-15 09:38:59,720  INFO        A1 CH3 check #7: 9.115V (expect 4.2~5.8V)
+2026-12-15 09:39:01,021  INFO        A1 CH3 check #8: 9.115V (expect 4.2~5.8V)
+2026-12-15 09:39:02,322  INFO        A1 CH3 check #9: 9.115V (expect 4.2~5.8V)
+2026-12-15 09:39:03,623  INFO        A1 CH3 check #10: 9.117V (expect 4.2~5.8V)
+2026-12-15 09:39:03,924  WARNING     A1 CH3 voltage not stable, skip
+2026-12-15 09:39:03,925  INFO        LOAD 25%
+2026-12-15 09:39:04,927  INFO        Ramp done: 10 steps × 100ms
+2026-12-15 09:39:06,434  INFO        WT310 25%: Pi=0.256W  PF=0.1039
+2026-12-15 09:39:06,938  INFO        LOAD 50%
+2026-12-15 09:39:07,939  INFO        Ramp done: 10 steps × 100ms
+2026-12-15 09:39:09,445  INFO        WT310 50%: Pi=0.244W  PF=0.0999
+2026-12-15 09:39:09,946  INFO        LOAD 75%
+2026-12-15 09:39:10,948  INFO        Ramp done: 10 steps × 100ms
+2026-12-15 09:39:12,454  INFO        WT310 75%: Pi=0.287W  PF=0.1142
+2026-12-15 09:39:12,956  INFO        LOAD 100%
+2026-12-15 09:39:13,958  INFO        Ramp done: 10 steps × 100ms
+2026-12-15 09:39:15,464  INFO        WT310 100%: Pi=0.238W  PF=0.0978
+2026-12-15 09:39:16,972  INFO      COMBO [12/15]: C1 15V/2.0A + C2 12V/1.67A + C3 5V/1.5A + A1 5V/1.5A
+2026-12-15 09:39:16,972  INFO        C1 protocol='PD', checking BC...
+2026-12-15 09:40:07,030  WARNING     C1 15V attempt 1 failed: No accepted Lua MISO result for 'PD_15V' before timeout, retrying...
+2026-12-15 09:40:12,201  INFO        C1 PD OK: 15.136V  PDO=3 (retry 1)
+2026-12-15 09:40:12,201  INFO        C2 protocol='PD', checking BC...
+2026-12-15 09:40:13,924  INFO        C2 PD OK: 12.111V  PDO=2
+2026-12-15 09:40:13,925  INFO        C3 protocol='BC1.2', checking BC...
+2026-12-15 09:40:14,926  INFO        C3 BC (5V fixed): 5.000V  PDO=0
+2026-12-15 09:40:14,926  INFO        A1 protocol='BC1.2', checking BC...
+2026-12-15 09:40:15,927  INFO        A1 BC (5V fixed): 5.000V  PDO=0
+2026-12-15 09:40:16,929  INFO        C1 CH1 check #1: 4.936V (expect 12.8~17.2V)
+2026-12-15 09:40:18,230  INFO        C1 CH1 check #2: 4.935V (expect 12.8~17.2V)
+2026-12-15 09:40:19,531  INFO        C1 CH1 check #3: 4.935V (expect 12.8~17.2V)
+2026-12-15 09:40:20,832  INFO        C1 CH1 check #4: 4.935V (expect 12.8~17.2V)
+2026-12-15 09:40:22,133  INFO        C1 CH1 check #5: 4.933V (expect 12.8~17.2V)
+2026-12-15 09:40:23,435  INFO        C1 CH1 check #6: 4.936V (expect 12.8~17.2V)
+2026-12-15 09:40:24,737  INFO        C1 CH1 check #7: 4.936V (expect 12.8~17.2V)
+2026-12-15 09:40:26,037  INFO        C1 CH1 check #8: 4.935V (expect 12.8~17.2V)
+2026-12-15 09:40:27,338  INFO        C1 CH1 check #9: 4.933V (expect 12.8~17.2V)
+2026-12-15 09:40:28,639  INFO        C1 CH1 check #10: 4.938V (expect 12.8~17.2V)
+2026-12-15 09:40:28,940  WARNING     C1 CH1 voltage not stable, skip
+2026-12-15 09:40:29,941  INFO        C2 CH3 check #1: 4.940V (expect 10.2~13.8V)
+2026-12-15 09:40:31,242  INFO        C2 CH3 check #2: 4.936V (expect 10.2~13.8V)
+2026-12-15 09:40:32,544  INFO        C2 CH3 check #3: 4.935V (expect 10.2~13.8V)
+2026-12-15 09:40:33,845  INFO        C2 CH3 check #4: 4.938V (expect 10.2~13.8V)
+2026-12-15 09:40:35,146  INFO        C2 CH3 check #5: 4.941V (expect 10.2~13.8V)
+2026-12-15 09:40:36,447  INFO        C2 CH3 check #6: 4.940V (expect 10.2~13.8V)
+2026-12-15 09:40:37,748  INFO        C2 CH3 check #7: 4.939V (expect 10.2~13.8V)
+2026-12-15 09:40:39,049  INFO        C2 CH3 check #8: 4.938V (expect 10.2~13.8V)
+2026-12-15 09:40:40,351  INFO        C2 CH3 check #9: 4.939V (expect 10.2~13.8V)
+2026-12-15 09:40:41,652  INFO        C2 CH3 check #10: 4.940V (expect 10.2~13.8V)
+2026-12-15 09:40:41,952  WARNING     C2 CH3 voltage not stable, skip
+2026-12-15 09:40:42,953  INFO        C3 CH1 check #1: 15.143V (expect 4.2~5.8V)
+2026-12-15 09:40:44,254  INFO        C3 CH1 check #2: 15.143V (expect 4.2~5.8V)
+2026-12-15 09:40:45,555  INFO        C3 CH1 check #3: 15.145V (expect 4.2~5.8V)
+2026-12-15 09:40:46,857  INFO        C3 CH1 check #4: 15.140V (expect 4.2~5.8V)
+2026-12-15 09:40:48,159  INFO        C3 CH1 check #5: 15.145V (expect 4.2~5.8V)
+2026-12-15 09:40:49,459  INFO        C3 CH1 check #6: 15.143V (expect 4.2~5.8V)
+2026-12-15 09:40:50,760  INFO        C3 CH1 check #7: 15.143V (expect 4.2~5.8V)
+2026-12-15 09:40:52,061  INFO        C3 CH1 check #8: 15.145V (expect 4.2~5.8V)
+2026-12-15 09:40:53,362  INFO        C3 CH1 check #9: 15.145V (expect 4.2~5.8V)
+2026-12-15 09:40:54,664  INFO        C3 CH1 check #10: 15.143V (expect 4.2~5.8V)
+2026-12-15 09:40:54,965  WARNING     C3 CH1 voltage not stable, skip
+2026-12-15 09:40:55,966  INFO        A1 CH3 check #1: 12.117V (expect 4.2~5.8V)
+2026-12-15 09:40:57,267  INFO        A1 CH3 check #2: 12.113V (expect 4.2~5.8V)
+2026-12-15 09:40:58,568  INFO        A1 CH3 check #3: 12.115V (expect 4.2~5.8V)
+2026-12-15 09:40:59,869  INFO        A1 CH3 check #4: 12.113V (expect 4.2~5.8V)
+2026-12-15 09:41:01,170  INFO        A1 CH3 check #5: 12.113V (expect 4.2~5.8V)
+2026-12-15 09:41:02,472  INFO        A1 CH3 check #6: 12.113V (expect 4.2~5.8V)
+2026-12-15 09:41:03,773  INFO        A1 CH3 check #7: 12.113V (expect 4.2~5.8V)
+2026-12-15 09:41:05,074  INFO        A1 CH3 check #8: 12.115V (expect 4.2~5.8V)
+2026-12-15 09:41:06,375  INFO        A1 CH3 check #9: 12.115V (expect 4.2~5.8V)
+2026-12-15 09:41:07,676  INFO        A1 CH3 check #10: 12.115V (expect 4.2~5.8V)
+2026-12-15 09:41:07,976  WARNING     A1 CH3 voltage not stable, skip
+2026-12-15 09:41:07,976  INFO        LOAD 25%
+2026-12-15 09:41:08,978  INFO        Ramp done: 10 steps × 100ms
+2026-12-15 09:41:10,485  INFO        WT310 25%: Pi=0.258W  PF=0.1044
+2026-12-15 09:41:10,986  INFO        LOAD 50%
+2026-12-15 09:41:11,988  INFO        Ramp done: 10 steps × 100ms
+2026-12-15 09:41:13,494  INFO        WT310 50%: Pi=0.288W  PF=0.1148
+2026-12-15 09:41:13,998  INFO        LOAD 75%
+2026-12-15 09:41:14,999  INFO        Ramp done: 10 steps × 100ms
+2026-12-15 09:41:16,505  INFO        WT310 75%: Pi=0.242W  PF=0.0995
+2026-12-15 09:41:17,021  INFO        LOAD 100%
+2026-12-15 09:41:18,023  INFO        Ramp done: 10 steps × 100ms
+2026-12-15 09:41:19,530  INFO        WT310 100%: Pi=0.260W  PF=0.1052
+2026-12-15 09:41:21,034  INFO      COMBO [13/15]: C1 20V/1.5A + C2 5V/3.0A + C3 5V/1.5A + A1 5V/1.5A
+2026-12-15 09:41:21,034  INFO        C1 protocol='PD', checking BC...
+2026-12-15 09:41:24,212  INFO        C1 PD OK: 20.126V  PDO=4
+2026-12-15 09:41:24,213  INFO        C2 protocol='PD', checking BC...
+2026-12-15 09:41:27,383  INFO        C2 PD OK: 5.097V  PDO=0
+2026-12-15 09:41:27,384  INFO        C3 protocol='BC1.2', checking BC...
+2026-12-15 09:41:28,384  INFO        C3 BC (5V fixed): 5.000V  PDO=0
+2026-12-15 09:41:28,384  INFO        A1 protocol='BC1.2', checking BC...
+2026-12-15 09:41:29,385  INFO        A1 BC (5V fixed): 5.000V  PDO=0
+2026-12-15 09:41:30,386  INFO        C1 CH1 check #1: 4.933V (expect 17.0~23.0V)
+2026-12-15 09:41:31,687  INFO        C1 CH1 check #2: 4.934V (expect 17.0~23.0V)
+2026-12-15 09:41:32,988  INFO        C1 CH1 check #3: 4.936V (expect 17.0~23.0V)
+2026-12-15 09:41:34,290  INFO        C1 CH1 check #4: 4.935V (expect 17.0~23.0V)
+2026-12-15 09:41:35,591  INFO        C1 CH1 check #5: 4.934V (expect 17.0~23.0V)
+2026-12-15 09:41:36,892  INFO        C1 CH1 check #6: 4.935V (expect 17.0~23.0V)
+2026-12-15 09:41:38,193  INFO        C1 CH1 check #7: 4.935V (expect 17.0~23.0V)
+2026-12-15 09:41:39,494  INFO        C1 CH1 check #8: 4.935V (expect 17.0~23.0V)
+2026-12-15 09:41:40,795  INFO        C1 CH1 check #9: 4.933V (expect 17.0~23.0V)
+2026-12-15 09:41:42,097  INFO        C1 CH1 check #10: 4.933V (expect 17.0~23.0V)
+2026-12-15 09:41:42,397  WARNING     C1 CH1 voltage not stable, skip
+2026-12-15 09:41:43,398  INFO        C2 CH3 check #1: 4.939V (expect 4.2~5.8V)
+2026-12-15 09:41:44,399  INFO        C3 CH1 check #1: 20.140V (expect 4.2~5.8V)
+2026-12-15 09:41:45,700  INFO        C3 CH1 check #2: 20.140V (expect 4.2~5.8V)
+2026-12-15 09:41:47,000  INFO        C3 CH1 check #3: 20.140V (expect 4.2~5.8V)
+2026-12-15 09:41:48,301  INFO        C3 CH1 check #4: 20.142V (expect 4.2~5.8V)
+2026-12-15 09:41:49,602  INFO        C3 CH1 check #5: 20.140V (expect 4.2~5.8V)
+2026-12-15 09:41:50,903  INFO        C3 CH1 check #6: 20.142V (expect 4.2~5.8V)
+2026-12-15 09:41:52,204  INFO        C3 CH1 check #7: 20.142V (expect 4.2~5.8V)
+2026-12-15 09:41:53,506  INFO        C3 CH1 check #8: 20.137V (expect 4.2~5.8V)
+2026-12-15 09:41:54,807  INFO        C3 CH1 check #9: 20.142V (expect 4.2~5.8V)
+2026-12-15 09:41:56,108  INFO        C3 CH1 check #10: 20.142V (expect 4.2~5.8V)
+2026-12-15 09:41:56,408  WARNING     C3 CH1 voltage not stable, skip
+2026-12-15 09:41:57,409  INFO        A1 CH3 check #1: 5.105V (expect 4.2~5.8V)
+2026-12-15 09:41:57,410  INFO        LOAD 25%
+2026-12-15 09:41:58,418  INFO        CH3 load_on (25%)
+2026-12-15 09:41:59,419  INFO        CH3 load_on (25%)
+2026-12-15 09:42:00,425  INFO        Ramp done: 10 steps × 100ms
+2026-12-15 09:42:03,527  INFO        C2 CH3 25%: 4.611V / 0.755A
+2026-12-15 09:42:05,628  INFO        A1 CH3 25%: 5.067V / 0.375A
+2026-12-15 09:42:06,149  INFO        WT310 25%: Pi=7.265W  PF=0.3386
+2026-12-15 09:42:06,653  INFO        LOAD 50%
+2026-12-15 09:42:07,654  INFO        CH3 load_on (50%)
+2026-12-15 09:42:08,656  INFO        CH3 load_on (50%)
+2026-12-15 09:42:09,662  INFO        Ramp done: 10 steps × 100ms
+2026-12-15 09:42:12,763  INFO        C2 CH3 50%: 4.605V / 1.506A
+2026-12-15 09:42:14,865  INFO        A1 CH3 50%: 5.035V / 0.750A
+2026-12-15 09:42:15,379  INFO        WT310 50%: Pi=13.920W  PF=0.3876
+2026-12-15 09:42:15,892  INFO        LOAD 75%
+2026-12-15 09:42:16,894  INFO        CH3 load_on (75%)
+2026-12-15 09:42:17,896  INFO        CH3 load_on (75%)
+2026-12-15 09:42:18,899  INFO        Ramp done: 10 steps × 100ms
+2026-12-15 09:42:22,000  INFO        C2 CH3 75%: 4.415V / 2.258A
+2026-12-15 09:42:24,102  INFO        A1 CH3 75%: 5.000V / 1.125A
+2026-12-15 09:42:24,608  INFO        WT310 75%: Pi=20.840W  PF=0.4346
+2026-12-15 09:42:25,117  INFO        LOAD 100%
+2026-12-15 09:42:26,119  INFO        CH3 load_on (100%)
+2026-12-15 09:42:27,119  INFO        CH3 load_on (100%)
+2026-12-15 09:42:28,122  INFO        Ramp done: 10 steps × 100ms
+2026-12-15 09:42:31,224  INFO        C2 CH3 100%: 4.224V / 3.009A
+2026-12-15 09:42:33,326  INFO        A1 CH3 100%: 4.965V / 1.498A
+2026-12-15 09:42:33,832  INFO        WT310 100%: Pi=28.130W  PF=0.4668
+2026-12-15 09:42:35,338  INFO      COMBO [14/15]: C1 20V/1.5A + C2 9V/2.22A + C3 5V/1.5A + A1 5V/1.5A
+2026-12-15 09:42:35,339  INFO        C1 protocol='PD', checking BC...
+2026-12-15 09:42:35,454  WARNING     C1 20V attempt 1 failed: 20V Fixed PDO is not available, retrying...
+2026-12-15 09:42:38,967  WARNING     C1 20V attempt 2 failed: 20V Fixed PDO is not available, retrying...
+2026-12-15 09:42:42,487  WARNING     C1 20V attempt 3 failed: 20V Fixed PDO is not available, retrying...
+2026-12-15 09:42:44,547  ERROR       C1 PD ERROR 20V: all 4 attempts failed: 20V Fixed PDO is not available
+2026-12-15 09:42:44,548  INFO        C2 protocol='PD', checking BC...
+2026-12-15 09:42:47,670  INFO        C2 PD OK: 9.114V  PDO=1
+2026-12-15 09:42:47,671  INFO        C3 protocol='BC1.2', checking BC...
+2026-12-15 09:42:48,672  INFO        C3 BC (5V fixed): 5.000V  PDO=0
+2026-12-15 09:42:48,673  INFO        A1 protocol='BC1.2', checking BC...
+2026-12-15 09:42:49,673  INFO        A1 BC (5V fixed): 5.000V  PDO=0
+2026-12-15 09:42:49,674  INFO      COMBO [15/15]: C1 20V/1.5A + C2 12V/1.67A + C3 5V/1.5A + A1 5V/1.5A
+2026-12-15 09:42:49,678  INFO        C1 protocol='PD', checking BC...
+2026-12-15 09:42:50,935  WARNING     C1 20V attempt 1 failed: 20V Fixed PDO is not available, retrying...
+2026-12-15 09:42:54,442  WARNING     C1 20V attempt 2 failed: 20V Fixed PDO is not available, retrying...
+2026-12-15 09:42:57,953  WARNING     C1 20V attempt 3 failed: 20V Fixed PDO is not available, retrying...
+2026-12-15 09:43:00,015  ERROR       C1 PD ERROR 20V: all 4 attempts failed: 20V Fixed PDO is not available
+2026-12-15 09:43:00,016  INFO        C2 protocol='PD', checking BC...
+2026-12-15 09:43:03,187  INFO        C2 PD OK: 12.114V  PDO=2
+2026-12-15 09:43:03,188  INFO        C3 protocol='BC1.2', checking BC...
+2026-12-15 09:43:04,196  INFO        C3 BC (5V fixed): 5.000V  PDO=0
+2026-12-15 09:43:04,197  INFO        A1 protocol='BC1.2', checking BC...
+2026-12-15 09:43:05,198  INFO        A1 BC (5V fixed): 5.000V  PDO=0
+2026-12-15 09:43:05,225  INFO      CHROMA DISCONNECTED /dev/ttyUSB1
+2026-12-15 09:43:06,524  INFO      CHROMA DISCONNECTED /dev/ttyUSB0
+2026-12-15 09:43:12,525  INFO      KT002 CLOSED KT002_B
+2026-12-15 09:43:19,526  INFO      KT002 CLOSED KT002_D
+2026-12-15 09:43:26,527  INFO      KT002 CLOSED KT002_C
+2026-12-15 09:43:33,529  INFO      KT002 CLOSED KT002_A
+2026-12-15 09:43:35,529  INFO      WT310 DISCONNECTED
+2026-12-15 09:43:35,530  INFO      EXECUTE END
+2026-12-15 09:43:35,549  INFO      CSV report: /home/pi/Documents/github/DoE6/reports/20261215_094335_C1_C2_C3_A1_PD30_PD20_BC5v1.5A_BC5v1.5A.csv
+2026-12-15 09:43:36,402  INFO      Excel report: /home/pi/Documents/github/DoE6/reports/20261215_094335_C1_C2_C3_A1_PD30_PD20_BC5v1.5A_BC5v1.5A.xlsx

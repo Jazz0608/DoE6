@@ -1,0 +1,71 @@
+2026-11-26 15:01:04,954  INFO      Log file: /home/pi/Documents/github/DoE6/logs/execution_20261126_150104.log
+2026-11-26 15:01:05,002  INFO      Loaded 20 power profiles
+2026-11-26 15:01:05,007  INFO      Chroma port map: ['A1', 'A2', 'C1', 'C2']
+2026-11-26 15:01:40,958  INFO      execute_by_name: scenario=C1+C2 allocation=20+45
+2026-11-26 15:01:40,959  INFO      ============================================================
+2026-11-26 15:01:40,960  INFO      EXECUTE START  allocation={'C1': 20, 'C2': 45}
+2026-11-26 15:01:40,961  INFO      ============================================================
+2026-11-26 15:01:40,961  INFO      Ports: ['C1', 'C2'] | Combinations: 16
+2026-11-26 15:01:40,962  INFO      KT002 CONNECT KT002_A
+2026-11-26 15:01:41,181  INFO      KT002 CONNECTED KT002_A
+2026-11-26 15:01:41,181  INFO      KT002 CONNECT KT002_D
+2026-11-26 15:01:41,301  INFO      KT002 CONNECTED KT002_D
+2026-11-26 15:01:41,302  INFO      KT002 CONNECT KT002_C
+2026-11-26 15:01:41,429  INFO      KT002 CONNECTED KT002_C
+2026-11-26 15:01:41,429  INFO      KT002 CONNECT KT002_B
+2026-11-26 15:01:41,562  INFO      KT002 CONNECTED KT002_B
+2026-11-26 15:01:41,562  INFO      CHROMA CONNECT /dev/ttyUSB0
+2026-11-26 15:01:41,574  INFO      CHROMA CONNECTED /dev/ttyUSB0
+2026-11-26 15:01:41,575  INFO      CHROMA CONNECT /dev/ttyUSB1
+2026-11-26 15:01:41,581  INFO      CHROMA CONNECTED /dev/ttyUSB1
+2026-11-26 15:01:41,582  INFO      COMBO [1/16]: C1 5V/3.0A + C2 5V/3.0A
+2026-11-26 15:01:49,946  INFO        C1 KT002 OK: 5.094V  PDO=0
+2026-11-26 15:01:52,338  INFO        C2 KT002 OK: 5.106V  PDO=0
+2026-11-26 15:01:52,639  INFO        C1 CH1 check #1: 5.088V (expect 4.2~5.8V)
+2026-11-26 15:01:52,941  INFO        C2 CH3 check #1: 5.110V (expect 4.2~5.8V)
+2026-11-26 15:01:52,942  INFO        CH1 load_on
+2026-11-26 15:01:53,442  INFO        CH3 load_on
+2026-11-26 15:01:55,044  INFO        C1 CH1: 4.790V / 2.991A
+2026-11-26 15:01:55,646  INFO        C2 CH3: 4.753V / 2.996A
+2026-11-26 15:01:55,648  INFO        CH1 load_off
+2026-11-26 15:01:55,648  INFO        CH3 load_off
+2026-11-26 15:01:56,649  INFO      COMBO [2/16]: C1 5V/3.0A + C2 9V/3.0A
+2026-11-26 15:02:28,105  WARNING     C1 5V attempt 1 failed: No accepted Lua MISO result for 'PD_5V' before timeout, retrying...
+2026-11-26 15:02:31,324  INFO        C1 KT002 OK: 5.099V  PDO=0 (retry 1)
+2026-11-26 15:02:33,934  INFO        C2 KT002 OK: 8.900V  PDO=1
+2026-11-26 15:02:34,234  INFO        C1 CH1 check #1: 5.085V (expect 4.2~5.8V)
+2026-11-26 15:02:34,535  INFO        C2 CH3 check #1: 8.912V (expect 7.7~10.3V)
+2026-11-26 15:02:34,536  INFO        CH1 load_on
+2026-11-26 15:02:35,036  INFO        CH3 load_on
+2026-11-26 15:02:36,638  INFO        C1 CH1: 4.747V / 2.991A
+2026-11-26 15:02:37,242  INFO        C2 CH3: 8.555V / 2.996A
+2026-11-26 15:02:37,246  INFO        CH1 load_off
+2026-11-26 15:02:37,247  INFO        CH3 load_off
+2026-11-26 15:02:38,248  INFO      COMBO [3/16]: C1 5V/3.0A + C2 12V/3.0A
+2026-11-26 15:02:40,917  INFO        C1 KT002 OK: 5.089V  PDO=0
+2026-11-26 15:02:43,519  INFO        C2 KT002 OK: 11.889V  PDO=2
+2026-11-26 15:02:43,820  INFO        C1 CH1 check #1: 5.085V (expect 4.2~5.8V)
+2026-11-26 15:02:44,122  INFO        C2 CH3 check #1: 11.905V (expect 10.2~13.8V)
+2026-11-26 15:02:44,122  INFO        CH1 load_on
+2026-11-26 15:02:44,623  INFO        CH3 load_on
+2026-11-26 15:02:46,225  INFO        C1 CH1: 4.747V / 2.991A
+2026-11-26 15:02:46,828  INFO        C2 CH3: 11.547V / 2.996A
+2026-11-26 15:02:46,830  INFO        CH1 load_off
+2026-11-26 15:02:46,831  INFO        CH3 load_off
+2026-11-26 15:02:47,831  INFO      COMBO [4/16]: C1 5V/3.0A + C2 20V/3.25A
+2026-11-26 15:02:49,101  INFO        C1 KT002 OK: 5.090V  PDO=0
+2026-11-26 15:03:05,245  INFO      execute_by_name: scenario=C1+C2 allocation=20+45
+2026-11-26 15:03:05,246  INFO      ============================================================
+2026-11-26 15:03:05,246  INFO      EXECUTE START  allocation={'C1': 20, 'C2': 45}
+2026-11-26 15:03:05,246  INFO      ============================================================
+2026-11-26 15:03:05,247  INFO      Ports: ['C1', 'C2'] | Combinations: 16
+2026-11-26 15:03:05,247  INFO      KT002 CONNECT KT002_A
+2026-11-26 15:03:10,257  ERROR     KT002 CONNECT FAILED KT002_A: Unable to claim KT002 interface 1: [Errno 16] Resource busy
+2026-11-26 15:03:10,540  INFO      CHROMA DISCONNECTED /dev/ttyUSB0
+2026-11-26 15:03:10,565  INFO      CHROMA DISCONNECTED /dev/ttyUSB1
+2026-11-26 15:03:10,565  INFO      KT002 CLOSED KT002_A
+2026-11-26 15:03:10,565  INFO      KT002 CLOSED KT002_D
+2026-11-26 15:03:10,565  INFO      KT002 CLOSED KT002_C
+2026-11-26 15:03:10,565  INFO      KT002 CLOSED KT002_B
+2026-11-26 15:03:10,566  INFO      EXECUTE END
+2026-11-26 15:03:19,048  WARNING     C2 20V attempt 1 failed: KT002 USB read failed: [Errno 19] No such device (it may have been disconnected), retrying...

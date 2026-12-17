@@ -1,0 +1,17 @@
+instruments:
+- name: CHROMA_1
+  type: chroma6312
+  port: /dev/ttyUSB1
+  channels:
+  - ch: 1
+    port: C3
+  - ch: 3
+    port: A1
+- name: CHROMA_2
+  type: chroma6312
+  port: /dev/ttyUSB0
+  channels:
+  - ch: 1
+    port: C1
+  - ch: 3
+    port: C2

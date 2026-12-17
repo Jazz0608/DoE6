@@ -1,0 +1,92 @@
+2026-12-15 11:38:31,639  INFO      Log file: /home/pi/Documents/github/DoE6/logs/execution_20261215_113831.log
+2026-12-15 11:38:31,640  INFO      devices.yaml not found, using default load_mode: independent
+2026-12-15 11:38:31,692  INFO      Loaded 17 power profiles
+2026-12-15 11:38:31,697  INFO      Using fallback port /dev/ttyUSB1 for CHROMA_1
+2026-12-15 11:38:31,698  INFO      Using fallback port /dev/ttyUSB0 for CHROMA_2
+2026-12-15 11:38:31,698  INFO      Chroma port map: ['C1', 'C2', 'C3', 'A1']
+2026-12-15 11:38:31,701  INFO      WT310 connected: /dev/usbtmc0
+2026-12-15 11:39:04,185  INFO      Using load mode: independent
+2026-12-15 11:39:04,293  INFO      execute_by_name: scenario=C1+C2+C3+A1 allocation=PD30+PD20+BC5v1.5A+BC5v1.5A
+2026-12-15 11:39:04,294  INFO      ============================================================
+2026-12-15 11:39:04,294  INFO      EXECUTE START  allocation={'C1': 'PD30', 'C2': 'PD20', 'C3': 'BC5v1.5A', 'A1': 'BC5v1.5A'}
+2026-12-15 11:39:04,294  INFO      (LOAD_MODE: independent)
+2026-12-15 11:39:04,294  INFO      ============================================================
+2026-12-15 11:39:04,295  INFO      Pre-cleanup: closing any existing connections...
+2026-12-15 11:39:04,295  INFO      CHROMA DISCONNECTED /dev/ttyUSB1
+2026-12-15 11:39:05,296  INFO      CHROMA DISCONNECTED /dev/ttyUSB0
+2026-12-15 11:39:07,296  INFO      WT310 DISCONNECTED
+2026-12-15 11:39:07,797  INFO      Waiting for serial ports to fully release (15s)...
+2026-12-15 11:39:22,798  INFO      Ports: ['C1', 'C2', 'C3', 'A1'] | Combinations: 15
+2026-12-15 11:39:22,798  INFO      Building fresh controllers (after cleanup delay)...
+2026-12-15 11:39:24,800  INFO      Built 0 controllers
+2026-12-15 11:39:24,801  INFO      Extra cleanup delay for Lua state (15s)...
+2026-12-15 11:39:39,801  INFO      Waiting for device reset (5s)...
+2026-12-15 11:39:45,802  INFO      CHROMA CONNECT /dev/ttyUSB1
+2026-12-15 11:39:45,810  INFO      CHROMA CONNECTED /dev/ttyUSB1
+2026-12-15 11:39:45,811  INFO      CHROMA CONNECT /dev/ttyUSB0
+2026-12-15 11:39:45,820  INFO      CHROMA CONNECTED /dev/ttyUSB0
+2026-12-15 11:39:45,820  INFO      COMBO [1/15]: C1 5V/3.0A + C2 5V/3.0A + C3 5V/1.5A + A1 5V/1.5A
+2026-12-15 11:39:45,821  INFO        C1 protocol='PD', checking BC...
+2026-12-15 11:39:45,827  WARNING     C1 5V attempt 1 failed: 'NoneType' object has no attribute 'set_voltage_result', retrying...
+2026-12-15 11:39:47,829  WARNING     C1 5V attempt 2 failed: 'NoneType' object has no attribute 'set_voltage_result', retrying...
+2026-12-15 11:39:49,830  WARNING     C1 5V attempt 3 failed: 'NoneType' object has no attribute 'set_voltage_result', retrying...
+2026-12-15 11:39:51,856  INFO      CHROMA DISCONNECTED /dev/ttyUSB1
+2026-12-15 11:39:53,148  INFO      CHROMA DISCONNECTED /dev/ttyUSB0
+2026-12-15 11:39:54,148  INFO      WT310 DISCONNECTED
+2026-12-15 11:39:54,149  INFO      EXECUTE END
+2026-12-15 11:39:56,149  INFO      execute_by_name: scenario=C1+C2+C3+A1 allocation=PD30+PD20+BC5v1.5A+BC5v1.5A
+2026-12-15 11:39:56,150  INFO      ============================================================
+2026-12-15 11:39:56,151  INFO      EXECUTE START  allocation={'C1': 'PD30', 'C2': 'PD20', 'C3': 'BC5v1.5A', 'A1': 'BC5v1.5A'}
+2026-12-15 11:39:56,152  INFO      (LOAD_MODE: independent)
+2026-12-15 11:39:56,152  INFO      ============================================================
+2026-12-15 11:39:56,153  INFO      Pre-cleanup: closing any existing connections...
+2026-12-15 11:39:56,153  INFO      CHROMA DISCONNECTED /dev/ttyUSB1
+2026-12-15 11:39:57,154  INFO      CHROMA DISCONNECTED /dev/ttyUSB0
+2026-12-15 11:39:59,154  INFO      WT310 DISCONNECTED
+2026-12-15 11:39:59,655  INFO      Waiting for serial ports to fully release (15s)...
+2026-12-15 11:40:14,656  INFO      Ports: ['C1', 'C2', 'C3', 'A1'] | Combinations: 15
+2026-12-15 11:40:14,657  INFO      Building fresh controllers (after cleanup delay)...
+2026-12-15 11:40:16,657  INFO      Built 0 controllers
+2026-12-15 11:40:16,658  INFO      Extra cleanup delay for Lua state (15s)...
+2026-12-15 11:40:31,658  INFO      Waiting for device reset (5s)...
+2026-12-15 11:40:37,659  INFO      CHROMA CONNECT /dev/ttyUSB1
+2026-12-15 11:40:37,668  INFO      CHROMA CONNECTED /dev/ttyUSB1
+2026-12-15 11:40:37,668  INFO      CHROMA CONNECT /dev/ttyUSB0
+2026-12-15 11:40:37,679  INFO      CHROMA CONNECTED /dev/ttyUSB0
+2026-12-15 11:40:37,680  INFO      COMBO [1/15]: C1 5V/3.0A + C2 5V/3.0A + C3 5V/1.5A + A1 5V/1.5A
+2026-12-15 11:40:37,680  INFO        C1 protocol='PD', checking BC...
+2026-12-15 11:40:37,683  WARNING     C1 5V attempt 1 failed: 'NoneType' object has no attribute 'set_voltage_result', retrying...
+2026-12-15 11:40:39,684  WARNING     C1 5V attempt 2 failed: 'NoneType' object has no attribute 'set_voltage_result', retrying...
+2026-12-15 11:40:41,685  WARNING     C1 5V attempt 3 failed: 'NoneType' object has no attribute 'set_voltage_result', retrying...
+2026-12-15 11:40:43,711  INFO      CHROMA DISCONNECTED /dev/ttyUSB1
+2026-12-15 11:40:44,987  INFO      CHROMA DISCONNECTED /dev/ttyUSB0
+2026-12-15 11:40:45,988  INFO      WT310 DISCONNECTED
+2026-12-15 11:40:45,989  INFO      EXECUTE END
+2026-12-15 11:40:47,990  INFO      execute_by_name: scenario=C1+C2+C3+A1 allocation=PD30+PD20+BC5v1.5A+BC5v1.5A
+2026-12-15 11:40:47,991  INFO      ============================================================
+2026-12-15 11:40:47,992  INFO      EXECUTE START  allocation={'C1': 'PD30', 'C2': 'PD20', 'C3': 'BC5v1.5A', 'A1': 'BC5v1.5A'}
+2026-12-15 11:40:47,992  INFO      (LOAD_MODE: independent)
+2026-12-15 11:40:47,993  INFO      ============================================================
+2026-12-15 11:40:47,993  INFO      Pre-cleanup: closing any existing connections...
+2026-12-15 11:40:47,994  INFO      CHROMA DISCONNECTED /dev/ttyUSB1
+2026-12-15 11:40:48,994  INFO      CHROMA DISCONNECTED /dev/ttyUSB0
+2026-12-15 11:40:50,995  INFO      WT310 DISCONNECTED
+2026-12-15 11:40:51,495  INFO      Waiting for serial ports to fully release (15s)...
+2026-12-15 11:41:06,496  INFO      Ports: ['C1', 'C2', 'C3', 'A1'] | Combinations: 15
+2026-12-15 11:41:06,497  INFO      Building fresh controllers (after cleanup delay)...
+2026-12-15 11:41:08,498  INFO      Built 0 controllers
+2026-12-15 11:41:08,498  INFO      Extra cleanup delay for Lua state (15s)...
+2026-12-15 11:41:23,499  INFO      Waiting for device reset (5s)...
+2026-12-15 11:41:29,500  INFO      CHROMA CONNECT /dev/ttyUSB1
+2026-12-15 11:41:29,505  INFO      CHROMA CONNECTED /dev/ttyUSB1
+2026-12-15 11:41:29,505  INFO      CHROMA CONNECT /dev/ttyUSB0
+2026-12-15 11:41:29,514  INFO      CHROMA CONNECTED /dev/ttyUSB0
+2026-12-15 11:41:29,515  INFO      COMBO [1/15]: C1 5V/3.0A + C2 5V/3.0A + C3 5V/1.5A + A1 5V/1.5A
+2026-12-15 11:41:29,515  INFO        C1 protocol='PD', checking BC...
+2026-12-15 11:41:29,518  WARNING     C1 5V attempt 1 failed: 'NoneType' object has no attribute 'set_voltage_result', retrying...
+2026-12-15 11:41:31,518  WARNING     C1 5V attempt 2 failed: 'NoneType' object has no attribute 'set_voltage_result', retrying...
+2026-12-15 11:41:33,520  WARNING     C1 5V attempt 3 failed: 'NoneType' object has no attribute 'set_voltage_result', retrying...
+2026-12-15 11:41:35,545  INFO      CHROMA DISCONNECTED /dev/ttyUSB1
+2026-12-15 11:41:36,826  INFO      CHROMA DISCONNECTED /dev/ttyUSB0
+2026-12-15 11:41:37,826  INFO      WT310 DISCONNECTED
+2026-12-15 11:41:37,827  INFO      EXECUTE END

@@ -1,0 +1,69 @@
+{
+  "timestamp": "2026-12-17T14:04:46.504954",
+  "tests": {
+    "usb_health": {
+      "test_name": "USB Hub Health",
+      "checks": {
+        "lsusb": {
+          "kt002_devices": 0,
+          "hubs": 5,
+          "status": "WARNING"
+        },
+        "i2c": {
+          "detected": false,
+          "status": "WARNING"
+        }
+      },
+      "status": "PASSED"
+    },
+    "log_analysis": {
+      "test_name": "Log Analysis",
+      "statistics": {
+        "logs_analyzed": 10,
+        "kt002_failures": 21,
+        "chroma_anomalies": 8,
+        "wt310_errors": 0
+      },
+      "main_issue": "KT002 Lua State Machine",
+      "status": "ANALYZED"
+    },
+    "system_status": {
+      "test_name": "System Status",
+      "checks": {
+        "disk": {
+          "used_percent": 13,
+          "status": "OK"
+        },
+        "memory": {
+          "used": "1.2Gi",
+          "status": "OK"
+        }
+      },
+      "status": "CHECKED"
+    }
+  },
+  "summary": {
+    "timestamp": "2026-12-17T14:04:46.504954",
+    "primary_issue": "KT002 Lua State Machine",
+    "statistics": {
+      "logs_analyzed": 10,
+      "kt002_failures": 21,
+      "chroma_anomalies": 8,
+      "wt310_errors": 0
+    },
+    "confidence": 75,
+    "recommendations": [
+      "1. Increase KT002 timeout: 5s → 8s",
+      "2. Implement periodic Lua state reset",
+      "3. Optimize Lua command execution sequence",
+      "1. Check Chroma_1 CH1 USB connection",
+      "2. Verify I2C connection line integrity",
+      "3. Consider replacing connection cables"
+    ],
+    "improvements": [
+      "KT002 stability: 50% → 85-90%",
+      "Chroma_1 CH1 accuracy: 60% → 95%+",
+      "Run All success rate: 50% → 95%+"
+    ]
+  }
+}

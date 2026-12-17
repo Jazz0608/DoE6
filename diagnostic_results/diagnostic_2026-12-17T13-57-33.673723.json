@@ -1,0 +1,46 @@
+{
+  "timestamp": "2026-12-17T13:57:33.673723",
+  "tests": {
+    "usb_health": {
+      "test_name": "USB Hub Health",
+      "checks": {
+        "usb_devices": {
+          "kt002_devices": 0,
+          "chroma_devices": 0,
+          "hubs": 5,
+          "status": "WARNING"
+        },
+        "i2c_devices": {
+          "chroma_on_i2c": false,
+          "status": "WARNING"
+        }
+      },
+      "status": "WARNING"
+    },
+    "lua_timeout": {
+      "test_name": "KT002 Lua Timeout",
+      "status": "ERROR",
+      "error": "No module named 'usb'"
+    },
+    "chroma_accuracy": {
+      "test_name": "Chroma_1 CH1 Accuracy",
+      "status": "ERROR",
+      "error": "No module named 'drivers.chroma6312_driver'"
+    }
+  },
+  "summary": {
+    "primary_issue": "Multiple Issues Detected",
+    "secondary_issues": [],
+    "confidence": 70,
+    "recommendations": [
+      "Address both software and hardware issues",
+      "Implement software improvements first (faster)",
+      "Then verify with hardware checks"
+    ],
+    "expected_improvements": [
+      "Run All success rate: 50% → 95%+",
+      "Continuous operation time: unlimited",
+      "Estimated improvement: 2-3 hours (combined)"
+    ]
+  }
+}

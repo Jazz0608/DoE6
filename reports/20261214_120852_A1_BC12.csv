@@ -1,0 +1,5 @@
+timestamp,scenario,allocation,port,device,profile,pdo_voltage,pdo_current,load_pct,kt002_voltage,chroma_voltage,chroma_current,chroma_power,wt310_power,wt310_pf,error
+2026-12-14 12:08:52,A1,BC12,A1,KT002_D,BC12,5,2.4,0.25,5.0,4.72125,0.60375,2.85,3.787,0.298,
+2026-12-14 12:08:52,A1,BC12,A1,KT002_D,BC12,5,2.4,0.5,5.0,4.6875,1.2075,5.66,7.4,0.3379,
+2026-12-14 12:08:52,A1,BC12,A1,KT002_D,BC12,5,2.4,0.75,5.0,4.515,1.8065625,8.157,11.059,0.3675,
+2026-12-14 12:08:52,A1,BC12,A1,KT002_D,BC12,5,2.4,1.0,5.0,4.36125,2.4084375,10.504,14.95,0.3979,

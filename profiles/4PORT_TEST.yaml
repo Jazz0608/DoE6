@@ -1,0 +1,63 @@
+product_name: 4PORT_TEST
+total_power: 100
+ports:
+- port_name: C1
+  protocol: PD
+  max_power: 100
+  profile: PD100
+  device: KT002_A
+- port_name: C2
+  protocol: PD
+  max_power: 100
+  profile: PD100
+  device: KT002_B
+- port_name: A1
+  protocol: BC1.2
+  max_power: 12
+  profile: BC12
+  device: KT002_C
+- port_name: A2
+  protocol: BC1.2
+  max_power: 12
+  profile: BC12
+  device: KT002_D
+scenarios:
+- C1
+- C2
+- A1
+- A2
+- C1+C2
+- C1+A1
+- C1+A2
+- C2+A1
+- C2+A2
+- A1+A2
+- C1+C2+A1
+- C1+C2+A2
+- C1+A1+A2
+- C2+A1+A2
+- C1+C2+A1+A2
+allocations:
+  C1+A1+A2+A3:
+  - name: 60+12+12+12
+    ports:
+      C1: 60
+      A1: 12
+      A2: 12
+      A3: 12
+  C1:
+  - name: '65'
+    ports:
+      C1: 65
+  C2:
+  - name: '65'
+    ports:
+      C2: 65
+  A1:
+  - name: '12'
+    ports:
+      A1: 12
+  A2:
+  - name: '12'
+    ports:
+      A2: 12

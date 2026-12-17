@@ -1,0 +1,24 @@
+2026-12-07 15:17:23,759  INFO      Log file: /home/pi/Documents/github/DoE6/logs/execution_20261207_151723.log
+2026-12-07 15:17:23,803  INFO      Loaded 18 power profiles
+2026-12-07 15:17:23,807  INFO      Chroma port map: ['C3', 'A1', 'C1', 'C2']
+2026-12-07 15:17:24,313  WARNING   WT310 not found or failed to connect, Pi/PF will be empty: WT310 not found. Checked USB TMC: none, RS-232: ['/dev/ttyUSB0', '/dev/ttyUSB1']
+2026-12-07 15:17:24,314  DEBUG     WT310 error details: RuntimeError
+2026-12-07 15:17:24,314  INFO      ============================================================
+2026-12-07 15:17:24,314  INFO      EXECUTE START  allocation={'A1': 'BC12'}
+2026-12-07 15:17:24,314  INFO      ============================================================
+2026-12-07 15:17:24,315  INFO      Pre-cleanup: closing any existing connections...
+2026-12-07 15:17:24,315  INFO      CHROMA DISCONNECTED /dev/ttyUSB0
+2026-12-07 15:17:25,315  INFO      CHROMA DISCONNECTED /dev/ttyUSB1
+2026-12-07 15:17:27,816  INFO      Waiting for serial ports to fully release (15s)...
+2026-12-07 15:17:42,816  INFO      Ports: ['A1'] | Combinations: 1
+2026-12-07 15:17:42,817  INFO      Building fresh controllers (after cleanup delay)...
+2026-12-07 15:17:44,818  INFO      Built 4 controllers
+2026-12-07 15:17:44,818  INFO      Extra cleanup delay for Lua state (15s)...
+2026-12-07 15:17:59,818  INFO      Waiting for device reset (5s)...
+2026-12-07 15:18:04,819  INFO      KT002 CONNECT KT002_D
+2026-12-07 15:18:12,143  INFO      KT002 RESET KT002_D
+2026-12-07 15:18:14,396  INFO      KT002 DRAIN KT002_D
+2026-12-07 15:18:14,449  INFO      KT002 LUA REGISTERED KT002_D
+2026-12-07 15:18:14,450  INFO      KT002 CONNECTED KT002_D
+2026-12-07 15:18:14,450  INFO      KT002 CONNECT KT002_A
+2026-12-07 15:18:21,721  INFO      KT002 RESET KT002_A

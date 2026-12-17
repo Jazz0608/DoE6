@@ -1,0 +1,4 @@
+timestamp,scenario,allocation,port,device,profile,pdo_voltage,pdo_current,load_pct,kt002_voltage,chroma_voltage,chroma_current,chroma_power,wt310_power,wt310_pf,error
+2026-12-11 13:37:35,C2,PD20,C2,KT002_B,PD20,5,3.0,1.0,,,,,,,Unable to open the KT002 fast-charge interface
+2026-12-11 13:37:35,C2,PD20,C2,KT002_B,PD20,9,2.22,1.0,,,,,,,Unable to open the KT002 fast-charge interface
+2026-12-11 13:37:35,C2,PD20,C2,KT002_B,PD20,12,1.67,1.0,,,,,,,Unable to open the KT002 fast-charge interface

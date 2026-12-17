@@ -1,0 +1,35 @@
+2026-12-04 16:49:39,639  INFO      Log file: /home/pi/Documents/github/DoE6/logs/execution_20261204_164939.log
+2026-12-04 16:49:39,682  INFO      Loaded 18 power profiles
+2026-12-04 16:49:39,686  INFO      Chroma port map: ['C3', 'A1', 'C1', 'C2']
+2026-12-04 16:49:40,186  WARNING   WT310 not found or failed to connect, Pi/PF will be empty: WT310 not found. Checked USB TMC: ['/dev/usbtmc0'], RS-232: ['/dev/ttyUSB0', '/dev/ttyUSB2']
+2026-12-04 16:49:40,186  DEBUG     WT310 error details: RuntimeError
+2026-12-04 16:49:40,186  INFO      ============================================================
+2026-12-04 16:49:40,186  INFO      EXECUTE START  allocation={'A1': 'PD45'}
+2026-12-04 16:49:40,186  INFO      ============================================================
+2026-12-04 16:49:40,187  INFO      Pre-cleanup: closing any existing connections...
+2026-12-04 16:49:40,187  INFO      CHROMA DISCONNECTED /dev/ttyUSB0
+2026-12-04 16:49:41,187  INFO      CHROMA DISCONNECTED /dev/ttyUSB2
+2026-12-04 16:49:44,688  INFO      Waiting for serial ports to fully release...
+2026-12-04 16:49:47,689  INFO      Ports: ['A1'] | Combinations: 5
+2026-12-04 16:49:47,689  INFO      Building fresh controllers (after cleanup delay)...
+2026-12-04 16:49:49,690  INFO      Built 4 controllers
+2026-12-04 16:49:49,690  INFO      Extra cleanup delay for Lua state...
+2026-12-04 16:49:59,690  INFO      Waiting for device reset...
+2026-12-04 16:50:02,691  INFO      KT002 CONNECT KT002_A
+2026-12-04 16:50:10,085  INFO      KT002 RESET KT002_A
+2026-12-04 16:50:11,136  INFO      KT002 DRAIN KT002_A
+2026-12-04 16:50:14,188  WARNING   KT002 RESET attempt 1/3 failed: expected KT002 acknowledgement 0x80000009 was not received before timeout
+2026-12-04 16:50:29,465  INFO      KT002 RESET KT002_A
+2026-12-04 16:50:30,517  INFO      KT002 DRAIN KT002_A
+2026-12-04 16:50:33,570  WARNING   KT002 RESET attempt 2/3 failed: expected KT002 acknowledgement 0x80000009 was not received before timeout
+2026-12-04 16:50:48,839  INFO      KT002 RESET KT002_A
+2026-12-04 16:50:49,891  INFO      KT002 DRAIN KT002_A
+2026-12-04 16:50:52,944  WARNING   KT002 RESET attempt 3/3 failed: expected KT002 acknowledgement 0x80000009 was not received before timeout
+2026-12-04 16:50:57,944  ERROR     KT002 CONNECT FAILED KT002_A: expected KT002 acknowledgement 0x80000009 was not received before timeout
+2026-12-04 16:50:57,945  INFO      CHROMA DISCONNECTED /dev/ttyUSB0
+2026-12-04 16:50:58,945  INFO      CHROMA DISCONNECTED /dev/ttyUSB2
+2026-12-04 16:50:59,946  INFO      KT002 CLOSED KT002_A
+2026-12-04 16:51:01,946  INFO      KT002 CLOSED KT002_D
+2026-12-04 16:51:03,947  INFO      KT002 CLOSED KT002_C
+2026-12-04 16:51:05,947  INFO      KT002 CLOSED KT002_B
+2026-12-04 16:51:07,948  INFO      EXECUTE END

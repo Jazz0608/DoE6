@@ -1,0 +1,83 @@
+2026-12-08 11:01:34,062  INFO      Log file: /home/pi/Documents/github/DoE6/logs/execution_20261208_110134.log
+2026-12-08 11:01:34,109  INFO      Loaded 18 power profiles
+2026-12-08 11:01:34,114  INFO      Using fallback port /dev/ttyUSB1 for CHROMA_1
+2026-12-08 11:01:34,115  INFO      Using fallback port /dev/ttyUSB0 for CHROMA_2
+2026-12-08 11:01:34,115  INFO      Chroma port map: ['C3', 'A1', 'C1', 'C2']
+2026-12-08 11:01:34,119  INFO      WT310 connected: /dev/usbtmc0
+2026-12-08 11:02:14,131  INFO      execute_by_name: scenario=C1+A1 allocation=PD45+BC12
+2026-12-08 11:02:14,134  INFO      ============================================================
+2026-12-08 11:02:14,135  INFO      EXECUTE START  allocation={'C1': 'PD45', 'A1': 'BC12'}
+2026-12-08 11:02:14,136  INFO      ============================================================
+2026-12-08 11:02:14,137  INFO      Pre-cleanup: closing any existing connections...
+2026-12-08 11:02:14,137  INFO      CHROMA DISCONNECTED /dev/ttyUSB1
+2026-12-08 11:02:15,139  INFO      CHROMA DISCONNECTED /dev/ttyUSB0
+2026-12-08 11:02:17,142  INFO      WT310 DISCONNECTED
+2026-12-08 11:02:17,644  INFO      Waiting for serial ports to fully release (15s)...
+2026-12-08 11:02:32,645  INFO      Ports: ['C1', 'A1'] | Combinations: 5
+2026-12-08 11:02:32,647  INFO      Building fresh controllers (after cleanup delay)...
+2026-12-08 11:02:34,648  INFO      Built 4 controllers
+2026-12-08 11:02:34,649  INFO      Extra cleanup delay for Lua state (15s)...
+2026-12-08 11:02:49,651  INFO      Waiting for device reset (5s)...
+2026-12-08 11:02:54,652  INFO      KT002 CONNECT KT002_A (1/4)
+2026-12-08 11:03:18,088  INFO      KT002 RESET KT002_A
+2026-12-08 11:03:23,592  INFO      KT002 DRAIN KT002_A
+2026-12-08 11:03:25,143  INFO      KT002 LUA REGISTERED KT002_A (timeout=3.0s, attempts=3)
+2026-12-08 11:03:25,144  INFO      KT002 CONNECTED KT002_A
+2026-12-08 11:03:25,145  INFO      KT002 CONNECT KT002_D (2/4)
+2026-12-08 11:03:37,524  INFO      KT002 RESET KT002_D
+2026-12-08 11:03:39,781  INFO      KT002 DRAIN KT002_D
+2026-12-08 11:03:39,837  INFO      KT002 LUA REGISTERED KT002_D (timeout=3.0s, attempts=3)
+2026-12-08 11:03:39,840  INFO      KT002 CONNECTED KT002_D
+2026-12-08 11:03:39,842  INFO      KT002 CONNECT KT002_C (3/4)
+2026-12-08 11:04:04,082  INFO      KT002 RESET KT002_C
+2026-12-08 11:04:09,487  INFO      KT002 DRAIN KT002_C
+2026-12-08 11:04:11,037  INFO      KT002 LUA REGISTERED KT002_C (timeout=3.0s, attempts=3)
+2026-12-08 11:04:11,038  INFO      KT002 CONNECTED KT002_C
+2026-12-08 11:04:11,040  INFO      KT002 CONNECT KT002_B (4/4)
+2026-12-08 11:04:11,041  INFO      Device KT002_B is #4, using extended delay (3s)
+2026-12-08 11:04:40,191  INFO      KT002 RESET KT002_B
+2026-12-08 11:04:46,293  INFO      KT002 DRAIN KT002_B
+2026-12-08 11:04:47,844  INFO      KT002 LUA REGISTERED KT002_B (timeout=5.0s, attempts=5)
+2026-12-08 11:04:47,845  INFO      KT002 CONNECTED KT002_B
+2026-12-08 11:04:48,848  INFO      CHROMA CONNECT /dev/ttyUSB1
+2026-12-08 11:04:48,859  INFO      CHROMA CONNECTED /dev/ttyUSB1
+2026-12-08 11:04:48,861  INFO      CHROMA CONNECT /dev/ttyUSB0
+2026-12-08 11:04:48,872  INFO      CHROMA CONNECTED /dev/ttyUSB0
+2026-12-08 11:04:48,875  INFO      COMBO [1/5]: C1 5V/3.0A + A1 5V/2.4A
+2026-12-08 11:04:59,008  INFO        C1 PD OK: 5.145V  PDO=0
+2026-12-08 11:05:10,563  WARNING     A1 5V attempt 1 failed: Timed out waiting for Source Capabilities, retrying...
+2026-12-08 11:05:14,022  WARNING     A1 5V attempt 2 failed: 0:/lua/user/onBoot_261118.lua:235: fastChgTrig is already open., retrying...
+2026-12-08 11:05:17,530  WARNING     A1 5V attempt 3 failed: 0:/lua/user/onBoot_261118.lua:235: fastChgTrig is already open., retrying...
+2026-12-08 11:05:19,688  ERROR       A1 PD ERROR 5V: all 4 attempts failed: 0:/lua/user/onBoot_261118.lua:235: fastChgTrig is already open.
+2026-12-08 11:05:19,690  INFO      COMBO [2/5]: C1 9V/3.0A + A1 5V/2.4A
+2026-12-08 11:05:22,319  INFO        C1 PD OK: 9.141V  PDO=1
+2026-12-08 11:05:23,827  WARNING     A1 5V attempt 1 failed: 0:/lua/user/onBoot_261118.lua:235: fastChgTrig is already open., retrying...
+2026-12-08 11:05:27,037  WARNING     A1 5V attempt 2 failed: 0:/lua/user/onBoot_261118.lua:235: fastChgTrig is already open., retrying...
+2026-12-08 11:05:30,544  WARNING     A1 5V attempt 3 failed: 0:/lua/user/onBoot_261118.lua:235: fastChgTrig is already open., retrying...
+2026-12-08 11:05:34,059  ERROR       A1 PD ERROR 5V: all 4 attempts failed: 0:/lua/user/onBoot_261118.lua:235: fastChgTrig is already open.
+2026-12-08 11:05:34,073  INFO      COMBO [3/5]: C1 12V/3.0A + A1 5V/2.4A
+2026-12-08 11:05:37,208  INFO        C1 PD OK: 12.159V  PDO=2
+2026-12-08 11:05:38,721  WARNING     A1 5V attempt 1 failed: 0:/lua/user/onBoot_261118.lua:235: fastChgTrig is alrLUA ERROR: 0:/lua/user/onBoot_261118.lua:235: fastChgTrig is already open., retrying...
+2026-12-08 11:05:40,788  WARNING     A1 5V attempt 2 failed: 0:/lua/user/onBoot_261118.lua:235: fastChgTrig is alrpd_initialized = false, retrying...
+2026-12-08 11:05:42,904  WARNING     A1 5V attempt 3 failed: 0:/lua/user/onBoot_261118.lua:235: fastChgTrig is already open., retrying...
+2026-12-08 11:05:46,416  ERROR       A1 PD ERROR 5V: all 4 attempts failed: 0:/lua/user/onBoot_261118.lua:235: fastChgTrig is alrLUA ERROR: 0:/lua/user/onBoot_261118.lua:235: fastChgTrig is already open.
+2026-12-08 11:05:46,422  INFO      COMBO [4/5]: C1 15V/3.0A + A1 5V/2.4A
+2026-12-08 11:05:49,591  INFO        C1 PD OK: 15.157V  PDO=3
+2026-12-08 11:05:49,659  WARNING     A1 5V attempt 1 failed: 0:/lua/user/onBoot_261118.lua:235: fastChgTrig is alrLUA ERROR: 0:/lua/user/onBoot_261118.lua:235: fastChgTrig is already open., retrying...
+2026-12-08 11:05:51,725  WARNING     A1 5V attempt 2 failed: 0:/lua/user/onBoot_261118.lua:235: fastCERROR:LUA:0:/lua/user/onBoot_261118.lua:235: fastChgTrig is alrhgTrig is already open., retrying...
+2026-12-08 11:05:53,787  WARNING     A1 5V attempt 3 failed: 0:/lua/user/onBoot_261118.lua:235: fastChgTrig is already open., retrying...
+2026-12-08 11:05:57,298  ERROR       A1 PD ERROR 5V: all 4 attempts failed: 0:/lua/user/onBoot_261118.lua:235: fastChgTrig is already open.
+2026-12-08 11:05:57,304  INFO      COMBO [5/5]: C1 20V/2.25A + A1 5V/2.4A
+2026-12-08 11:06:00,516  INFO        C1 PD OK: 20.155V  PDO=4
+2026-12-08 11:06:02,024  WARNING     A1 5V attempt 1 failed: 0:/lua/user/onBoot_261118.lua:235: fastChgTrig is already open., retrying...
+2026-12-08 11:06:05,539  WARNING     A1 5V attempt 2 failed: 0:/lua/user/onBoot_261118.lua:235: fastChgTrig is alrLUA ERROR: 0:/lua/user/onBoot_261118.lua:235: fastChgTrig is already open., retrying...
+2026-12-08 11:06:09,005  WARNING     A1 5V attempt 3 failed: 0:/lua/user/onBoot_261118.lua:235: fastChgTrig is alERROR:LUA:0:/lua/user/onBoot_261118.lua:235: fastChgTrig is alrready open., retrying...
+2026-12-08 11:06:12,518  ERROR       A1 PD ERROR 5V: all 4 attempts failed: 0:/lua/user/onBoot_261118.lua:235: fastChgTrig is already open.
+2026-12-08 11:06:12,802  INFO      CHROMA DISCONNECTED /dev/ttyUSB1
+2026-12-08 11:06:13,823  INFO      CHROMA DISCONNECTED /dev/ttyUSB0
+2026-12-08 11:06:19,825  INFO      KT002 CLOSED KT002_A
+2026-12-08 11:06:26,831  INFO      KT002 CLOSED KT002_D
+2026-12-08 11:06:33,835  INFO      KT002 CLOSED KT002_C
+2026-12-08 11:06:40,838  INFO      KT002 CLOSED KT002_B
+2026-12-08 11:06:42,840  INFO      WT310 DISCONNECTED
+2026-12-08 11:06:42,844  INFO      EXECUTE END

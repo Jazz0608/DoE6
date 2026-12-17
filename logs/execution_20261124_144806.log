@@ -1,0 +1,267 @@
+2026-11-24 14:48:06,280  INFO      Log file: /home/pi/Documents/github/DoE6/logs/execution_20261124_144806.log
+2026-11-24 14:48:06,328  INFO      Loaded 20 power profiles
+2026-11-24 14:48:06,333  INFO      Chroma port map: ['A1', 'A2', 'C1', 'C2']
+2026-11-24 14:48:44,340  INFO      execute_by_name: scenario=C1 allocation=65
+2026-11-24 14:48:44,341  INFO      ============================================================
+2026-11-24 14:48:44,341  INFO      EXECUTE START  allocation={'C1': 65}
+2026-11-24 14:48:44,341  INFO      ============================================================
+2026-11-24 14:48:44,341  INFO      KT002 CONNECT KT002_A
+2026-11-24 14:48:44,556  INFO      KT002 CONNECTED KT002_A
+2026-11-24 14:48:44,557  INFO      KT002 CONNECT KT002_D
+2026-11-24 14:48:44,676  INFO      KT002 CONNECTED KT002_D
+2026-11-24 14:48:44,676  INFO      KT002 CONNECT KT002_C
+2026-11-24 14:48:44,799  INFO      KT002 CONNECTED KT002_C
+2026-11-24 14:48:44,799  INFO      KT002 CONNECT KT002_B
+2026-11-24 14:48:44,928  INFO      KT002 CONNECTED KT002_B
+2026-11-24 14:48:44,929  INFO      CHROMA CONNECT /dev/ttyUSB0
+2026-11-24 14:48:44,938  INFO      CHROMA CONNECTED /dev/ttyUSB0
+2026-11-24 14:48:44,939  INFO      CHROMA CONNECT /dev/ttyUSB1
+2026-11-24 14:48:44,947  INFO      CHROMA CONNECTED /dev/ttyUSB1
+2026-11-24 14:48:44,948  INFO      PORT C1 | device=KT002_A | profile=PD65 | PDOs=4
+2026-11-24 14:48:44,948  INFO        PDO 5V / 3.0A
+2026-11-24 14:48:53,280  INFO        KT002 OK: 5.100V  PDO=0
+2026-11-24 14:48:53,581  INFO        Chroma CH1 input check #1: 5.100V (expect 4.2~5.8V)
+2026-11-24 14:48:55,683  INFO        Chroma CH1: 4.395V / 2.989A
+2026-11-24 14:48:55,683  INFO        PDO 9V / 3.0A
+2026-11-24 14:48:56,903  INFO        KT002 OK: 9.091V  PDO=1
+2026-11-24 14:48:57,205  INFO        Chroma CH1 input check #1: 5.098V (expect 7.7~10.3V)
+2026-11-24 14:48:57,806  INFO        Chroma CH1 input check #2: 5.103V (expect 7.7~10.3V)
+2026-11-24 14:48:58,407  INFO        Chroma CH1 input check #3: 5.098V (expect 7.7~10.3V)
+2026-11-24 14:48:59,008  INFO        Chroma CH1 input check #4: 5.098V (expect 7.7~10.3V)
+2026-11-24 14:48:59,608  INFO        Chroma CH1 input check #5: 5.098V (expect 7.7~10.3V)
+2026-11-24 14:49:00,209  INFO        Chroma CH1 input check #6: 5.098V (expect 7.7~10.3V)
+2026-11-24 14:49:00,810  INFO        Chroma CH1 input check #7: 5.100V (expect 7.7~10.3V)
+2026-11-24 14:49:01,411  INFO        Chroma CH1 input check #8: 5.100V (expect 7.7~10.3V)
+2026-11-24 14:49:02,011  INFO        Chroma CH1 input check #9: 5.098V (expect 7.7~10.3V)
+2026-11-24 14:49:02,612  INFO        Chroma CH1 input check #10: 5.098V (expect 7.7~10.3V)
+2026-11-24 14:49:03,214  WARNING     Chroma CH1 voltage not stable after 10 checks: 5.098V, skip load
+2026-11-24 14:49:03,214  INFO        PDO 12V / 3.0A
+2026-11-24 14:49:05,884  INFO        KT002 OK: 12.075V  PDO=2
+2026-11-24 14:49:06,185  INFO        Chroma CH1 input check #1: 5.100V (expect 10.2~13.8V)
+2026-11-24 14:49:06,785  INFO        Chroma CH1 input check #2: 5.098V (expect 10.2~13.8V)
+2026-11-24 14:49:07,386  INFO        Chroma CH1 input check #3: 5.103V (expect 10.2~13.8V)
+2026-11-24 14:49:07,987  INFO        Chroma CH1 input check #4: 5.100V (expect 10.2~13.8V)
+2026-11-24 14:49:08,588  INFO        Chroma CH1 input check #5: 5.100V (expect 10.2~13.8V)
+2026-11-24 14:49:09,189  INFO        Chroma CH1 input check #6: 5.098V (expect 10.2~13.8V)
+2026-11-24 14:49:09,790  INFO        Chroma CH1 input check #7: 5.098V (expect 10.2~13.8V)
+2026-11-24 14:49:10,391  INFO        Chroma CH1 input check #8: 5.098V (expect 10.2~13.8V)
+2026-11-24 14:49:10,993  INFO        Chroma CH1 input check #9: 5.098V (expect 10.2~13.8V)
+2026-11-24 14:49:11,594  INFO        Chroma CH1 input check #10: 5.100V (expect 10.2~13.8V)
+2026-11-24 14:49:12,194  WARNING     Chroma CH1 voltage not stable after 10 checks: 5.100V, skip load
+2026-11-24 14:49:12,195  INFO        PDO 20V / 3.25A
+2026-11-24 14:49:13,415  INFO        KT002 OK: 20.050V  PDO=4
+2026-11-24 14:49:13,715  INFO        Chroma CH1 input check #1: 5.100V (expect 17.0~23.0V)
+2026-11-24 14:49:14,316  INFO        Chroma CH1 input check #2: 5.098V (expect 17.0~23.0V)
+2026-11-24 14:49:14,917  INFO        Chroma CH1 input check #3: 5.100V (expect 17.0~23.0V)
+2026-11-24 14:49:15,518  INFO        Chroma CH1 input check #4: 5.098V (expect 17.0~23.0V)
+2026-11-24 14:49:16,119  INFO        Chroma CH1 input check #5: 5.100V (expect 17.0~23.0V)
+2026-11-24 14:49:16,720  INFO        Chroma CH1 input check #6: 5.100V (expect 17.0~23.0V)
+2026-11-24 14:49:17,322  INFO        Chroma CH1 input check #7: 5.098V (expect 17.0~23.0V)
+2026-11-24 14:49:17,923  INFO        Chroma CH1 input check #8: 5.098V (expect 17.0~23.0V)
+2026-11-24 14:49:18,524  INFO        Chroma CH1 input check #9: 5.100V (expect 17.0~23.0V)
+2026-11-24 14:49:19,124  INFO        Chroma CH1 input check #10: 5.098V (expect 17.0~23.0V)
+2026-11-24 14:49:19,725  WARNING     Chroma CH1 voltage not stable after 10 checks: 5.098V, skip load
+2026-11-24 14:49:20,009  INFO      CHROMA DISCONNECTED /dev/ttyUSB0
+2026-11-24 14:49:20,034  INFO      CHROMA DISCONNECTED /dev/ttyUSB1
+2026-11-24 14:49:25,035  INFO      KT002 CLOSED KT002_A
+2026-11-24 14:49:30,036  INFO      KT002 CLOSED KT002_D
+2026-11-24 14:49:35,037  INFO      KT002 CLOSED KT002_C
+2026-11-24 14:49:40,038  INFO      KT002 CLOSED KT002_B
+2026-11-24 14:49:40,038  INFO      EXECUTE END
+2026-11-24 14:52:23,632  INFO      execute_by_name: scenario=C1 allocation=65
+2026-11-24 14:52:23,633  INFO      ============================================================
+2026-11-24 14:52:23,633  INFO      EXECUTE START  allocation={'C1': 65}
+2026-11-24 14:52:23,633  INFO      ============================================================
+2026-11-24 14:52:23,633  INFO      KT002 CONNECT KT002_A
+2026-11-24 14:52:26,699  INFO      KT002 CONNECTED KT002_A
+2026-11-24 14:52:26,700  INFO      KT002 CONNECT KT002_D
+2026-11-24 14:52:26,825  INFO      KT002 CONNECTED KT002_D
+2026-11-24 14:52:26,825  INFO      KT002 CONNECT KT002_C
+2026-11-24 14:52:26,954  INFO      KT002 CONNECTED KT002_C
+2026-11-24 14:52:26,955  INFO      KT002 CONNECT KT002_B
+2026-11-24 14:52:27,088  INFO      KT002 CONNECTED KT002_B
+2026-11-24 14:52:27,089  INFO      CHROMA CONNECT /dev/ttyUSB0
+2026-11-24 14:52:27,097  INFO      CHROMA CONNECTED /dev/ttyUSB0
+2026-11-24 14:52:27,098  INFO      CHROMA CONNECT /dev/ttyUSB1
+2026-11-24 14:52:27,105  INFO      CHROMA CONNECTED /dev/ttyUSB1
+2026-11-24 14:52:27,106  INFO      PORT C1 | device=KT002_A | profile=PD65 | PDOs=4
+2026-11-24 14:52:27,106  INFO        PDO 5V / 3.0A
+2026-11-24 14:52:31,418  INFO        KT002 OK: 5.085V  PDO=0
+2026-11-24 14:52:31,718  INFO        Chroma CH1 input check #1: 5.098V (expect 4.2~5.8V)
+2026-11-24 14:52:33,820  INFO        Chroma CH1: 4.400V / 2.989A
+2026-11-24 14:52:33,821  INFO        PDO 9V / 3.0A
+2026-11-24 14:52:36,442  INFO        KT002 OK: 9.095V  PDO=1
+2026-11-24 14:52:36,743  INFO        Chroma CH1 input check #1: 5.103V (expect 7.7~10.3V)
+2026-11-24 14:52:37,344  INFO        Chroma CH1 input check #2: 5.103V (expect 7.7~10.3V)
+2026-11-24 14:52:37,945  INFO        Chroma CH1 input check #3: 5.103V (expect 7.7~10.3V)
+2026-11-24 14:52:38,545  INFO        Chroma CH1 input check #4: 5.100V (expect 7.7~10.3V)
+2026-11-24 14:52:39,146  INFO        Chroma CH1 input check #5: 5.103V (expect 7.7~10.3V)
+2026-11-24 14:52:39,747  INFO        Chroma CH1 input check #6: 5.100V (expect 7.7~10.3V)
+2026-11-24 14:52:40,349  INFO        Chroma CH1 input check #7: 5.100V (expect 7.7~10.3V)
+2026-11-24 14:52:40,950  INFO        Chroma CH1 input check #8: 5.100V (expect 7.7~10.3V)
+2026-11-24 14:52:41,551  INFO        Chroma CH1 input check #9: 5.100V (expect 7.7~10.3V)
+2026-11-24 14:52:42,152  INFO        Chroma CH1 input check #10: 5.098V (expect 7.7~10.3V)
+2026-11-24 14:52:42,753  WARNING     Chroma CH1 voltage not stable after 10 checks: 5.098V, skip load
+2026-11-24 14:52:42,753  INFO        PDO 12V / 3.0A
+2026-11-24 14:52:45,377  INFO        KT002 OK: 12.072V  PDO=2
+2026-11-24 14:52:45,678  INFO        Chroma CH1 input check #1: 5.103V (expect 10.2~13.8V)
+2026-11-24 14:52:46,279  INFO        Chroma CH1 input check #2: 5.100V (expect 10.2~13.8V)
+2026-11-24 14:52:46,880  INFO        Chroma CH1 input check #3: 5.098V (expect 10.2~13.8V)
+2026-11-24 14:52:47,481  INFO        Chroma CH1 input check #4: 5.098V (expect 10.2~13.8V)
+2026-11-24 14:52:48,083  INFO        Chroma CH1 input check #5: 5.100V (expect 10.2~13.8V)
+2026-11-24 14:52:48,683  INFO        Chroma CH1 input check #6: 5.098V (expect 10.2~13.8V)
+2026-11-24 14:52:49,284  INFO        Chroma CH1 input check #7: 5.100V (expect 10.2~13.8V)
+2026-11-24 14:52:49,885  INFO        Chroma CH1 input check #8: 5.100V (expect 10.2~13.8V)
+2026-11-24 14:52:50,485  INFO        Chroma CH1 input check #9: 5.098V (expect 10.2~13.8V)
+2026-11-24 14:52:51,086  INFO        Chroma CH1 input check #10: 5.100V (expect 10.2~13.8V)
+2026-11-24 14:52:51,687  WARNING     Chroma CH1 voltage not stable after 10 checks: 5.103V, skip load
+2026-11-24 14:52:51,687  INFO        PDO 20V / 3.25A
+2026-11-24 14:52:54,311  INFO        KT002 OK: 20.051V  PDO=4
+2026-11-24 14:52:54,612  INFO        Chroma CH1 input check #1: 5.100V (expect 17.0~23.0V)
+2026-11-24 14:52:55,213  INFO        Chroma CH1 input check #2: 5.103V (expect 17.0~23.0V)
+2026-11-24 14:52:55,814  INFO        Chroma CH1 input check #3: 5.098V (expect 17.0~23.0V)
+2026-11-24 14:52:56,415  INFO        Chroma CH1 input check #4: 5.100V (expect 17.0~23.0V)
+2026-11-24 14:52:57,016  INFO        Chroma CH1 input check #5: 5.100V (expect 17.0~23.0V)
+2026-11-24 14:52:57,616  INFO        Chroma CH1 input check #6: 5.100V (expect 17.0~23.0V)
+2026-11-24 14:52:58,217  INFO        Chroma CH1 input check #7: 5.098V (expect 17.0~23.0V)
+2026-11-24 14:52:58,818  INFO        Chroma CH1 input check #8: 5.100V (expect 17.0~23.0V)
+2026-11-24 14:52:59,419  INFO        Chroma CH1 input check #9: 5.100V (expect 17.0~23.0V)
+2026-11-24 14:53:00,020  INFO        Chroma CH1 input check #10: 5.100V (expect 17.0~23.0V)
+2026-11-24 14:53:00,621  WARNING     Chroma CH1 voltage not stable after 10 checks: 5.100V, skip load
+2026-11-24 14:53:00,906  INFO      CHROMA DISCONNECTED /dev/ttyUSB0
+2026-11-24 14:53:00,932  INFO      CHROMA DISCONNECTED /dev/ttyUSB1
+2026-11-24 14:53:05,933  INFO      KT002 CLOSED KT002_A
+2026-11-24 14:53:10,934  INFO      KT002 CLOSED KT002_D
+2026-11-24 14:53:15,934  INFO      KT002 CLOSED KT002_C
+2026-11-24 14:53:20,935  INFO      KT002 CLOSED KT002_B
+2026-11-24 14:53:20,936  INFO      EXECUTE END
+2026-11-24 14:53:50,320  INFO      execute_by_name: scenario=C1 allocation=65
+2026-11-24 14:53:50,320  INFO      ============================================================
+2026-11-24 14:53:50,321  INFO      EXECUTE START  allocation={'C1': 65}
+2026-11-24 14:53:50,321  INFO      ============================================================
+2026-11-24 14:53:50,321  INFO      KT002 CONNECT KT002_A
+2026-11-24 14:53:50,438  INFO      KT002 CONNECTED KT002_A
+2026-11-24 14:53:50,438  INFO      KT002 CONNECT KT002_D
+2026-11-24 14:53:50,559  INFO      KT002 CONNECTED KT002_D
+2026-11-24 14:53:50,559  INFO      KT002 CONNECT KT002_C
+2026-11-24 14:53:50,684  INFO      KT002 CONNECTED KT002_C
+2026-11-24 14:53:50,684  INFO      KT002 CONNECT KT002_B
+2026-11-24 14:53:50,816  INFO      KT002 CONNECTED KT002_B
+2026-11-24 14:53:50,816  INFO      CHROMA CONNECT /dev/ttyUSB0
+2026-11-24 14:53:50,825  INFO      CHROMA CONNECTED /dev/ttyUSB0
+2026-11-24 14:53:50,825  INFO      CHROMA CONNECT /dev/ttyUSB1
+2026-11-24 14:53:50,833  INFO      CHROMA CONNECTED /dev/ttyUSB1
+2026-11-24 14:53:50,833  INFO      PORT C1 | device=KT002_A | profile=PD65 | PDOs=4
+2026-11-24 14:53:50,834  INFO        PDO 5V / 3.0A
+2026-11-24 14:54:20,939  ERROR       KT002 ERROR C1 5V: No accepted Lua MISO result for 'PD_5V' before timeout
+2026-11-24 14:54:20,939  INFO        PDO 9V / 3.0A
+2026-11-24 14:54:23,659  INFO        KT002 OK: 9.092V  PDO=1
+2026-11-24 14:54:23,960  INFO        Chroma CH1 input check #1: 5.095V (expect 7.7~10.3V)
+2026-11-24 14:54:24,561  INFO        Chroma CH1 input check #2: 5.100V (expect 7.7~10.3V)
+2026-11-24 14:54:25,161  INFO        Chroma CH1 input check #3: 5.100V (expect 7.7~10.3V)
+2026-11-24 14:54:25,762  INFO        Chroma CH1 input check #4: 5.103V (expect 7.7~10.3V)
+2026-11-24 14:54:26,363  INFO        Chroma CH1 input check #5: 5.098V (expect 7.7~10.3V)
+2026-11-24 14:54:26,964  INFO        Chroma CH1 input check #6: 5.100V (expect 7.7~10.3V)
+2026-11-24 14:54:27,565  INFO        Chroma CH1 input check #7: 5.100V (expect 7.7~10.3V)
+2026-11-24 14:54:28,166  INFO        Chroma CH1 input check #8: 5.100V (expect 7.7~10.3V)
+2026-11-24 14:54:28,767  INFO        Chroma CH1 input check #9: 5.100V (expect 7.7~10.3V)
+2026-11-24 14:54:29,368  INFO        Chroma CH1 input check #10: 5.100V (expect 7.7~10.3V)
+2026-11-24 14:54:29,969  WARNING     Chroma CH1 voltage not stable after 10 checks: 5.098V, skip load
+2026-11-24 14:54:29,969  INFO        PDO 12V / 3.0A
+2026-11-24 14:54:32,590  INFO        KT002 OK: 12.085V  PDO=2
+2026-11-24 14:54:32,891  INFO        Chroma CH1 input check #1: 5.100V (expect 10.2~13.8V)
+2026-11-24 14:54:33,492  INFO        Chroma CH1 input check #2: 5.100V (expect 10.2~13.8V)
+2026-11-24 14:54:34,093  INFO        Chroma CH1 input check #3: 5.100V (expect 10.2~13.8V)
+2026-11-24 14:54:34,694  INFO        Chroma CH1 input check #4: 5.100V (expect 10.2~13.8V)
+2026-11-24 14:54:35,295  INFO        Chroma CH1 input check #5: 5.100V (expect 10.2~13.8V)
+2026-11-24 14:54:35,896  INFO        Chroma CH1 input check #6: 5.095V (expect 10.2~13.8V)
+2026-11-24 14:54:36,498  INFO        Chroma CH1 input check #7: 5.100V (expect 10.2~13.8V)
+2026-11-24 14:54:37,098  INFO        Chroma CH1 input check #8: 5.098V (expect 10.2~13.8V)
+2026-11-24 14:54:37,699  INFO        Chroma CH1 input check #9: 5.098V (expect 10.2~13.8V)
+2026-11-24 14:54:38,300  INFO        Chroma CH1 input check #10: 5.095V (expect 10.2~13.8V)
+2026-11-24 14:54:38,901  WARNING     Chroma CH1 voltage not stable after 10 checks: 5.098V, skip load
+2026-11-24 14:54:38,901  INFO        PDO 20V / 3.25A
+2026-11-24 14:54:40,123  INFO        KT002 OK: 20.061V  PDO=4
+2026-11-24 14:54:40,424  INFO        Chroma CH1 input check #1: 5.103V (expect 17.0~23.0V)
+2026-11-24 14:54:41,025  INFO        Chroma CH1 input check #2: 5.100V (expect 17.0~23.0V)
+2026-11-24 14:54:41,626  INFO        Chroma CH1 input check #3: 5.100V (expect 17.0~23.0V)
+2026-11-24 14:54:42,227  INFO        Chroma CH1 input check #4: 5.100V (expect 17.0~23.0V)
+2026-11-24 14:54:42,828  INFO        Chroma CH1 input check #5: 5.100V (expect 17.0~23.0V)
+2026-11-24 14:54:43,429  INFO        Chroma CH1 input check #6: 5.100V (expect 17.0~23.0V)
+2026-11-24 14:54:44,030  INFO        Chroma CH1 input check #7: 5.103V (expect 17.0~23.0V)
+2026-11-24 14:54:44,631  INFO        Chroma CH1 input check #8: 5.100V (expect 17.0~23.0V)
+2026-11-24 14:54:45,231  INFO        Chroma CH1 input check #9: 5.100V (expect 17.0~23.0V)
+2026-11-24 14:54:45,832  INFO        Chroma CH1 input check #10: 5.098V (expect 17.0~23.0V)
+2026-11-24 14:54:46,433  WARNING     Chroma CH1 voltage not stable after 10 checks: 5.100V, skip load
+2026-11-24 14:54:46,730  INFO      CHROMA DISCONNECTED /dev/ttyUSB0
+2026-11-24 14:54:46,757  INFO      CHROMA DISCONNECTED /dev/ttyUSB1
+2026-11-24 14:54:51,757  INFO      KT002 CLOSED KT002_A
+2026-11-24 14:54:56,758  INFO      KT002 CLOSED KT002_D
+2026-11-24 14:55:01,758  INFO      KT002 CLOSED KT002_C
+2026-11-24 14:55:06,759  INFO      KT002 CLOSED KT002_B
+2026-11-24 14:55:06,760  INFO      EXECUTE END
+2026-11-24 14:57:26,988  INFO      execute_by_name: scenario=C1 allocation=65
+2026-11-24 14:57:26,988  INFO      ============================================================
+2026-11-24 14:57:26,988  INFO      EXECUTE START  allocation={'C1': 65}
+2026-11-24 14:57:26,988  INFO      ============================================================
+2026-11-24 14:57:26,989  INFO      KT002 CONNECT KT002_A
+2026-11-24 14:57:28,607  INFO      KT002 CONNECTED KT002_A
+2026-11-24 14:57:28,608  INFO      KT002 CONNECT KT002_D
+2026-11-24 14:57:31,682  INFO      KT002 CONNECTED KT002_D
+2026-11-24 14:57:31,683  INFO      KT002 CONNECT KT002_C
+2026-11-24 14:57:31,806  INFO      KT002 CONNECTED KT002_C
+2026-11-24 14:57:31,806  INFO      KT002 CONNECT KT002_B
+2026-11-24 14:57:31,935  INFO      KT002 CONNECTED KT002_B
+2026-11-24 14:57:31,936  INFO      CHROMA CONNECT /dev/ttyUSB0
+2026-11-24 14:57:31,949  INFO      CHROMA CONNECTED /dev/ttyUSB0
+2026-11-24 14:57:31,950  INFO      CHROMA CONNECT /dev/ttyUSB1
+2026-11-24 14:57:31,958  INFO      CHROMA CONNECTED /dev/ttyUSB1
+2026-11-24 14:57:31,959  INFO      PORT C1 | device=KT002_A | profile=PD65 | PDOs=4
+2026-11-24 14:57:31,959  INFO        PDO 5V / 3.0A
+2026-11-24 14:58:05,064  ERROR       KT002 ERROR C1 5V: No accepted Lua MISO result for 'PD_5V' before timeout
+2026-11-24 14:58:05,064  INFO        PDO 9V / 3.0A
+2026-11-24 14:58:07,802  INFO        KT002 OK: 9.097V  PDO=1
+2026-11-24 14:58:08,103  INFO        Chroma CH1 input check #1: 5.103V (expect 7.7~10.3V)
+2026-11-24 14:58:08,703  INFO        Chroma CH1 input check #2: 5.103V (expect 7.7~10.3V)
+2026-11-24 14:58:09,304  INFO        Chroma CH1 input check #3: 5.098V (expect 7.7~10.3V)
+2026-11-24 14:58:09,906  INFO        Chroma CH1 input check #4: 5.098V (expect 7.7~10.3V)
+2026-11-24 14:58:10,507  INFO        Chroma CH1 input check #5: 5.098V (expect 7.7~10.3V)
+2026-11-24 14:58:11,108  INFO        Chroma CH1 input check #6: 5.098V (expect 7.7~10.3V)
+2026-11-24 14:58:11,709  INFO        Chroma CH1 input check #7: 5.100V (expect 7.7~10.3V)
+2026-11-24 14:58:12,310  INFO        Chroma CH1 input check #8: 5.095V (expect 7.7~10.3V)
+2026-11-24 14:58:12,910  INFO        Chroma CH1 input check #9: 5.103V (expect 7.7~10.3V)
+2026-11-24 14:58:13,511  INFO        Chroma CH1 input check #10: 5.100V (expect 7.7~10.3V)
+2026-11-24 14:58:14,112  WARNING     Chroma CH1 voltage not stable after 10 checks: 5.098V, skip load
+2026-11-24 14:58:14,112  INFO        PDO 12V / 3.0A
+2026-11-24 14:58:16,735  INFO        KT002 OK: 12.070V  PDO=2
+2026-11-24 14:58:17,036  INFO        Chroma CH1 input check #1: 5.098V (expect 10.2~13.8V)
+2026-11-24 14:58:17,637  INFO        Chroma CH1 input check #2: 5.098V (expect 10.2~13.8V)
+2026-11-24 14:58:18,238  INFO        Chroma CH1 input check #3: 5.100V (expect 10.2~13.8V)
+2026-11-24 14:58:18,839  INFO        Chroma CH1 input check #4: 5.098V (expect 10.2~13.8V)
+2026-11-24 14:58:19,440  INFO        Chroma CH1 input check #5: 5.098V (expect 10.2~13.8V)
+2026-11-24 14:58:20,041  INFO        Chroma CH1 input check #6: 5.100V (expect 10.2~13.8V)
+2026-11-24 14:58:20,641  INFO        Chroma CH1 input check #7: 5.098V (expect 10.2~13.8V)
+2026-11-24 14:58:21,242  INFO        Chroma CH1 input check #8: 5.100V (expect 10.2~13.8V)
+2026-11-24 14:58:21,843  INFO        Chroma CH1 input check #9: 5.095V (expect 10.2~13.8V)
+2026-11-24 14:58:22,444  INFO        Chroma CH1 input check #10: 5.100V (expect 10.2~13.8V)
+2026-11-24 14:58:23,045  WARNING     Chroma CH1 voltage not stable after 10 checks: 5.100V, skip load
+2026-11-24 14:58:23,045  INFO        PDO 20V / 3.25A
+2026-11-24 14:58:25,668  INFO        KT002 OK: 20.055V  PDO=4
+2026-11-24 14:58:25,968  INFO        Chroma CH1 input check #1: 5.100V (expect 17.0~23.0V)
+2026-11-24 14:58:26,569  INFO        Chroma CH1 input check #2: 5.100V (expect 17.0~23.0V)
+2026-11-24 14:58:27,170  INFO        Chroma CH1 input check #3: 5.098V (expect 17.0~23.0V)
+2026-11-24 14:58:27,771  INFO        Chroma CH1 input check #4: 5.098V (expect 17.0~23.0V)
+2026-11-24 14:58:28,372  INFO        Chroma CH1 input check #5: 5.103V (expect 17.0~23.0V)
+2026-11-24 14:58:28,972  INFO        Chroma CH1 input check #6: 5.100V (expect 17.0~23.0V)
+2026-11-24 14:58:29,573  INFO        Chroma CH1 input check #7: 5.098V (expect 17.0~23.0V)
+2026-11-24 14:58:30,175  INFO        Chroma CH1 input check #8: 5.100V (expect 17.0~23.0V)
+2026-11-24 14:58:30,776  INFO        Chroma CH1 input check #9: 5.095V (expect 17.0~23.0V)
+2026-11-24 14:58:31,377  INFO        Chroma CH1 input check #10: 5.100V (expect 17.0~23.0V)
+2026-11-24 14:58:31,978  WARNING     Chroma CH1 voltage not stable after 10 checks: 5.100V, skip load
+2026-11-24 14:58:32,266  INFO      CHROMA DISCONNECTED /dev/ttyUSB0
+2026-11-24 14:58:32,291  INFO      CHROMA DISCONNECTED /dev/ttyUSB1
+2026-11-24 14:58:37,291  INFO      KT002 CLOSED KT002_A
+2026-11-24 14:58:42,292  INFO      KT002 CLOSED KT002_D
+2026-11-24 14:58:47,293  INFO      KT002 CLOSED KT002_C
+2026-11-24 14:58:52,294  INFO      KT002 CLOSED KT002_B
+2026-11-24 14:58:52,294  INFO      EXECUTE END

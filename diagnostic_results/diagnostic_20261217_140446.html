@@ -1,0 +1,68 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="utf-8">
+    <title>DoE6 診斷報告</title>
+    <style>
+        body { font-family: Arial, sans-serif; margin: 20px; }
+        .header { color: #333; border-bottom: 3px solid #007bff; padding-bottom: 10px; }
+        .section { margin: 20px 0; padding: 15px; background: #f8f9fa; border-radius: 4px; }
+        .success { color: #28a745; }
+        .warning { color: #ffc107; }
+        .error { color: #dc3545; }
+        table { width: 100%; border-collapse: collapse; }
+        th, td { padding: 10px; border: 1px solid #ddd; text-align: left; }
+        th { background: #f8f9fa; }
+    </style>
+</head>
+<body>
+    <h1 class="header">DoE6 自動診斷報告</h1>
+    
+    <div class="section">
+        <h2>診斷信息</h2>
+        <table>
+            <tr><td>時間</td><td>2026-12-17T14:04:46.504954</td></tr>
+            <tr><td>主要問題</td><td><strong>KT002 Lua State Machine</strong></td></tr>
+            <tr><td>信度</td><td>75%</td></tr>
+        </table>
+    </div>
+    
+    <div class="section">
+        <h2>統計信息</h2>
+        <table>
+            <tr><td>分析日誌</td><td>10</td></tr>
+            <tr><td>KT002 失敗</td><td>21</td></tr>
+            <tr><td>Chroma 異常</td><td>8</td></tr>
+            <tr><td>WT310 錯誤</td><td>0</td></tr>
+        </table>
+    </div>
+    
+    <div class="section">
+        <h2>建議改進</h2>
+        <ul>
+<li>1. Increase KT002 timeout: 5s → 8s</li>
+<li>2. Implement periodic Lua state reset</li>
+<li>3. Optimize Lua command execution sequence</li>
+<li>1. Check Chroma_1 CH1 USB connection</li>
+<li>2. Verify I2C connection line integrity</li>
+<li>3. Consider replacing connection cables</li>
+
+        </ul>
+    </div>
+    
+    <div class="section">
+        <h2>預期改善</h2>
+        <ul>
+<li>KT002 stability: 50% → 85-90%</li>
+<li>Chroma_1 CH1 accuracy: 60% → 95%+</li>
+<li>Run All success rate: 50% → 95%+</li>
+
+        </ul>
+    </div>
+    
+    <div style="margin-top: 40px; color: #666; font-size: 12px;">
+        <p>生成於: 2026-12-17T14:04:46.504954</p>
+    </div>
+</body>
+</html>

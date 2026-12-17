@@ -1,0 +1,42 @@
+2026-12-08 16:31:39,554  INFO      Log file: /home/pi/Documents/github/DoE6/logs/execution_20261208_163139.log
+2026-12-08 16:31:39,608  INFO      Loaded 18 power profiles
+2026-12-08 16:31:39,613  INFO      Using fallback port /dev/ttyUSB1 for CHROMA_1
+2026-12-08 16:31:39,614  INFO      Using fallback port /dev/ttyUSB0 for CHROMA_2
+2026-12-08 16:31:39,614  INFO      Chroma port map: ['C1', 'C2', 'C3', 'A1']
+2026-12-08 16:31:39,617  INFO      WT310 connected: /dev/usbtmc0
+Traceback (most recent call last):
+  File "/home/pi/Documents/github/DoE6/test_full_execution.py", line 46, in main
+    results, csv_path, xlsx_path = execution_service.execute_by_name(
+                                   ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^
+        ports=["C1", "A1"],  # 埠口列表
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ...<7 lines>...
+        )
+        ^
+    )
+    ^
+  File "/home/pi/Documents/github/DoE6/core/services/execution_service.py", line 937, in execute_by_name
+    raise ValueError(
+        f"Allocation not found: {scenario_name} / {allocation_name}"
+    )
+ValueError: Allocation not found: C1+A1 / PD45+BC12
+======================================================================
+🧪 完整測試執行：C1+A1 PD45+BC12
+======================================================================
+
+1️⃣  初始化服務...
+   ✓ WT310: <drivers.wt310.WT310 object at 0x7f784f7cb0>
+   ✓ Chroma instances: 2
+   ✓ KT002 devices: 4
+
+2️⃣  建立測試場景...
+   ✓ Scenario: C1+A1
+   ✓ Allocation: PD45+BC12
+
+3️⃣  執行測試...
+   ------------------------------------------------------------------
+   ❌ Execution error: Allocation not found: C1+A1 / PD45+BC12
+
+======================================================================
+✅ 測試完成
+======================================================================

@@ -1,0 +1,70 @@
+======================================================================
+Dual Chroma Four-Channel 5V / 0.100A Load Test
+======================================================================
+============================================================
+Dual Chroma 6312/6312A Discovery Test
+============================================================
+
+PROBE /dev/ttyUSB0
+IDN: 'Chroma,6312A,0,03.01,11,0'
+RESULT: LOAD_A
+
+PROBE /dev/ttyUSB1
+IDN: 'Chroma,6312,0,02.30,0'
+RESULT: LOAD_B
+CONNECTED LOAD_A: /dev/ttyUSB0
+CONNECTED LOAD_B: /dev/ttyUSB1
+
+INITIAL ALL LOAD OFF
+LOAD_A CH1: OFF
+LOAD_A CH3: OFF
+LOAD_B CH1: OFF
+LOAD_B CH3: OFF
+
+DISCONNECT LOADS BEFORE KT002 PDO
+DISCONNECTED LOAD_A
+DISCONNECTED LOAD_B
+
+SET FOUR KT002 UNITS TO 5V SEQUENTIALLY
+CONNECT KT002_A
+CLOSE KT002_A
+CLOSED KT002_A
+
+EMERGENCY ALL LOAD OFF
+RECONNECTED LOAD_A FOR CLEANUP
+RECONNECTED LOAD_B FOR CLEANUP
+LOAD_A CH1: OFF
+LOAD_A CH3: OFF
+LOAD_B CH1: OFF
+LOAD_B CH3: OFF
+
+FINAL LOAD STATUS
+LOAD_A CH1: OFF
+LOAD_A CH3: OFF
+LOAD_B CH1: OFF
+LOAD_B CH3: OFF
+FINAL LOAD OFF: 4/4
+CLOSED KT002_A
+CLOSED KT002_B
+CLOSED KT002_C
+CLOSED KT002_D
+DISCONNECTED LOAD_A
+DISCONNECTED LOAD_B
+Traceback (most recent call last):
+  File "<frozen runpy>", line 198, in _run_module_as_main
+  File "<frozen runpy>", line 88, in _run_code
+  File "/home/pi/Documents/github/DoE6/tests/test_dual_6312_four_channel_load.py", line 495, in <module>
+    main()
+    ~~~~^^
+  File "/home/pi/Documents/github/DoE6/tests/test_dual_6312_four_channel_load.py", line 288, in main
+    controller.connect()
+    ~~~~~~~~~~~~~~~~~~^^
+  File "/home/pi/Documents/github/DoE6/drivers/kt002/controller.py", line 125, in connect
+    self._transport.connect()
+    ~~~~~~~~~~~~~~~~~~~~~~~^^
+  File "/home/pi/Documents/github/DoE6/drivers/kt002/transport.py", line 171, in connect
+    raise KT002NotFoundError(
+    ...<2 lines>...
+    )
+drivers.kt002.exceptions.KT002NotFoundError: KT002 not found. Expected VID 0483 and PID FFFF/FFFE/374B.
+TEST CODE: 1

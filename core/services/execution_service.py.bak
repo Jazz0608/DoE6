@@ -1,0 +1,172 @@
+from core.repository import (
+    DeviceRepository,
+)
+
+from drivers.kt002 import (
+    KT002Controller,
+)
+
+from drivers.kt002.transport import (
+    KT002USBTransport,
+)
+
+
+class ExecutionService:
+
+    def __init__(self):
+
+        self.controllers = {}
+
+        devices = DeviceRepository.load(
+            "profiles/devices.yaml"
+        )
+
+        for device in devices:
+
+            transport = KT002USBTransport(
+                device_index=device[
+                    "device_index"
+                ]
+            )
+
+            self.controllers[
+                device["name"]
+            ] = KT002Controller(
+                transport=transport
+            )
+
+    def power_to_voltage(
+        self,
+        power: int | float,
+    ) -> int:
+
+        if power >= 45:
+            return 20
+
+        if power >= 18:
+            return 9
+
+        return 5
+
+    def execute(
+        self,
+        ports,
+        allocation,
+    ):
+
+        results = []
+
+        try:
+
+            for controller in self.controllers.values():
+
+                controller.connect()
+
+            for (
+                port_name,
+                power,
+            ) in allocation.items():
+
+                device_name = None
+
+                for (
+                    name,
+                    protocol,
+                    max_power,
+                    profile,
+                    device,
+                ) in ports:
+
+                    if name == port_name:
+
+                        device_name = device
+                        break
+
+                if not device_name:
+
+                    continue
+
+                voltage = self.power_to_voltage(
+                    power
+                )
+
+                print(
+                    "RUN",
+                    port_name,
+                    device_name,
+                    voltage,
+                )
+
+                controller = (
+                    self.controllers[
+                        device_name
+                    ]
+                )
+
+                result = (
+                    controller.set_voltage_result(
+                        voltage
+                    )
+                )
+
+                results.append(
+                    {
+                        "port": port_name,
+                        "device": device_name,
+                        "power": power,
+                        "requested_voltage":
+                            result.requested_voltage,
+                        "measured_voltage":
+                            result.measured_voltage,
+                        "pdo_index":
+                            result.pdo_index,
+                    }
+                )
+
+        finally:
+
+            for controller in self.controllers.values():
+
+                controller.close()
+
+        return results
+
+    def execute_by_name(
+        self,
+        ports,
+        allocations,
+        scenario_name,
+        allocation_name,
+    ):
+
+        scenario_allocations = (
+            allocations.get(
+                scenario_name,
+                []
+            )
+        )
+
+        target = None
+
+        for allocation_item in scenario_allocations:
+
+            if (
+                allocation_item["name"]
+                == allocation_name
+            ):
+
+                target = allocation_item
+                break
+
+        if target is None:
+
+            raise ValueError(
+                f"Allocation not found: "
+                f"{scenario_name} / "
+                f"{allocation_name}"
+            )
+
+        return self.execute(
+            ports,
+            target["ports"],
+        )

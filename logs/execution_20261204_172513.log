@@ -1,0 +1,69 @@
+2026-12-04 17:25:13,598  INFO      Log file: /home/pi/Documents/github/DoE6/logs/execution_20261204_172513.log
+2026-12-04 17:25:13,641  INFO      Loaded 18 power profiles
+2026-12-04 17:25:13,646  INFO      Chroma port map: ['C3', 'A1', 'C1', 'C2']
+2026-12-04 17:25:14,137  WARNING   WT310 not found or failed to connect, Pi/PF will be empty: WT310 not found. Checked USB TMC: ['/dev/usbtmc0'], RS-232: ['/dev/ttyUSB0', '/dev/ttyUSB2']
+2026-12-04 17:25:14,137  DEBUG     WT310 error details: RuntimeError
+2026-12-04 17:25:14,138  INFO      ============================================================
+2026-12-04 17:25:14,138  INFO      EXECUTE START  allocation={'A1': 'PD45'}
+2026-12-04 17:25:14,138  INFO      ============================================================
+2026-12-04 17:25:14,138  INFO      Pre-cleanup: closing any existing connections...
+2026-12-04 17:25:14,138  INFO      CHROMA DISCONNECTED /dev/ttyUSB0
+2026-12-04 17:25:15,139  INFO      CHROMA DISCONNECTED /dev/ttyUSB2
+2026-12-04 17:25:17,639  INFO      Waiting for serial ports to fully release...
+2026-12-04 17:25:20,640  INFO      Ports: ['A1'] | Combinations: 5
+2026-12-04 17:25:20,640  INFO      Building fresh controllers (after cleanup delay)...
+2026-12-04 17:25:22,640  INFO      Built 4 controllers
+2026-12-04 17:25:22,641  INFO      Extra cleanup delay for Lua state...
+2026-12-04 17:25:32,641  INFO      Waiting for device reset...
+2026-12-04 17:25:35,642  INFO      KT002 CONNECT KT002_A
+2026-12-04 17:25:53,465  INFO      KT002 RESET KT002_A
+2026-12-04 17:26:02,718  INFO      KT002 DRAIN KT002_A
+2026-12-04 17:26:04,268  INFO      KT002 LUA REGISTERED KT002_A
+2026-12-04 17:26:04,268  INFO      KT002 CONNECTED KT002_A
+2026-12-04 17:26:04,268  INFO      KT002 CONNECT KT002_D
+2026-12-04 17:26:11,549  INFO      KT002 RESET KT002_D
+2026-12-04 17:26:13,803  INFO      KT002 DRAIN KT002_D
+2026-12-04 17:26:13,855  INFO      KT002 LUA REGISTERED KT002_D
+2026-12-04 17:26:13,855  INFO      KT002 CONNECTED KT002_D
+2026-12-04 17:26:13,856  INFO      KT002 CONNECT KT002_C
+2026-12-04 17:26:21,135  INFO      KT002 RESET KT002_C
+2026-12-04 17:26:23,388  INFO      KT002 DRAIN KT002_C
+2026-12-04 17:26:23,441  INFO      KT002 LUA REGISTERED KT002_C
+2026-12-04 17:26:23,442  INFO      KT002 CONNECTED KT002_C
+2026-12-04 17:26:23,442  INFO      KT002 CONNECT KT002_B
+2026-12-04 17:26:30,721  INFO      KT002 RESET KT002_B
+2026-12-04 17:26:32,975  INFO      KT002 DRAIN KT002_B
+2026-12-04 17:26:33,028  INFO      KT002 LUA REGISTERED KT002_B
+2026-12-04 17:26:33,028  INFO      KT002 CONNECTED KT002_B
+2026-12-04 17:26:34,028  INFO      CHROMA CONNECT /dev/ttyUSB0
+2026-12-04 17:26:34,037  INFO      CHROMA CONNECTED /dev/ttyUSB0
+2026-12-04 17:26:34,037  INFO      CHROMA CONNECT /dev/ttyUSB2
+2026-12-04 17:26:34,043  INFO      CHROMA CONNECTED /dev/ttyUSB2
+2026-12-04 17:26:34,044  INFO      COMBO [1/5]: A1 5V/3.0A
+2026-12-04 17:26:43,671  INFO        A1 KT002 OK: 5.142V  PDO=0
+2026-12-04 17:26:43,972  INFO        A1 CH3 check #1: 4.939V (expect 4.2~5.8V)
+2026-12-04 17:26:43,972  INFO        LOAD 25%
+2026-12-04 17:26:44,273  INFO        CH3 load_on (25%)
+2026-12-04 17:26:45,277  INFO        Ramp done: 10 steps × 100ms
+2026-12-04 17:26:46,379  INFO        A1 CH3 25%: 4.585V / 0.754A
+2026-12-04 17:26:46,380  INFO        WT310 25%: not connected
+2026-12-04 17:26:46,881  INFO        LOAD 50%
+2026-12-04 17:26:47,182  INFO        CH3 load_on (50%)
+2026-12-04 17:26:48,185  INFO        Ramp done: 10 steps × 100ms
+2026-12-04 17:26:49,286  INFO        A1 CH3 50%: 4.522V / 1.508A
+2026-12-04 17:26:49,287  INFO        WT310 50%: not connected
+2026-12-04 17:26:49,787  INFO        LOAD 75%
+2026-12-04 17:26:50,088  INFO        CH3 load_on (75%)
+2026-12-04 17:26:51,091  INFO        Ramp done: 10 steps × 100ms
+2026-12-04 17:26:52,192  INFO        A1 CH3 75%: 4.353V / 2.257A
+2026-12-04 17:26:52,193  INFO        WT310 75%: not connected
+2026-12-04 17:26:52,693  INFO        LOAD 100%
+2026-12-04 17:26:52,994  INFO        CH3 load_on (100%)
+2026-12-04 17:26:53,997  INFO        Ramp done: 10 steps × 100ms
+2026-12-04 17:26:55,098  INFO        A1 CH3 100%: 4.194V / 3.008A
+2026-12-04 17:26:55,098  INFO        WT310 100%: not connected
+2026-12-04 17:26:55,599  INFO      ============================================================
+2026-12-04 17:26:55,599  INFO      NO LOAD TEST
+2026-12-04 17:26:55,599  INFO      ============================================================
+2026-12-04 17:26:56,600  INFO        WT310 NO LOAD: not connected
+2026-12-04 17:26:57,600  INFO      COMBO [2/5]: A1 9V/3.0A

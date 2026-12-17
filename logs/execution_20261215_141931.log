@@ -1,0 +1,147 @@
+2026-12-15 14:19:31,778  INFO      Log file: /home/pi/Documents/github/DoE6/logs/execution_20261215_141931.log
+2026-12-15 14:19:31,782  INFO      Loaded load_mode from devices.yaml: ramp_up
+2026-12-15 14:19:31,828  INFO      Loaded 17 power profiles
+2026-12-15 14:19:31,832  INFO      Using fallback port /dev/ttyUSB1 for CHROMA_1
+2026-12-15 14:19:31,833  INFO      Using fallback port /dev/ttyUSB0 for CHROMA_2
+2026-12-15 14:19:31,833  INFO      Chroma port map: ['C1', 'C2', 'A1']
+2026-12-15 14:19:31,836  INFO      WT310 connected: /dev/usbtmc0
+2026-12-15 14:21:03,332  INFO      Using load mode: ramp_up
+2026-12-15 14:21:03,332  INFO      ============================================================
+2026-12-15 14:21:03,333  INFO      PRE-CAPTURING NO_LOAD BASELINE
+2026-12-15 14:21:03,333  INFO      ============================================================
+2026-12-15 14:21:03,333  INFO      Building controllers for NO_LOAD capture...
+2026-12-15 14:21:03,333  INFO      Waiting for device reset (5s)...
+2026-12-15 14:21:08,334  INFO      Connecting KT002 devices...
+2026-12-15 14:21:08,334  INFO      KT002 CONNECT KT002_B (1/4)
+2026-12-15 14:21:31,614  INFO      KT002 RESET KT002_B
+2026-12-15 14:21:39,217  INFO      KT002 DRAIN KT002_B
+2026-12-15 14:21:39,366  INFO      KT002 LUA REGISTERED KT002_B (timeout=5.0s, attempts=3)
+2026-12-15 14:21:39,367  INFO      KT002 CONNECTED KT002_B
+2026-12-15 14:21:39,367  INFO      KT002 CONNECT KT002_D (2/4)
+2026-12-15 14:22:06,798  INFO      KT002 RESET KT002_D
+2026-12-15 14:22:16,251  INFO      KT002 DRAIN KT002_D
+2026-12-15 14:22:17,802  INFO      KT002 LUA REGISTERED KT002_D (timeout=5.0s, attempts=3)
+2026-12-15 14:22:17,802  INFO      KT002 CONNECTED KT002_D
+2026-12-15 14:22:17,802  INFO      KT002 CONNECT KT002_C (3/4)
+2026-12-15 14:22:44,686  INFO      KT002 RESET KT002_C
+2026-12-15 14:22:53,890  INFO      KT002 DRAIN KT002_C
+2026-12-15 14:22:55,440  INFO      KT002 LUA REGISTERED KT002_C (timeout=5.0s, attempts=3)
+2026-12-15 14:22:55,440  INFO      KT002 CONNECTED KT002_C
+2026-12-15 14:22:55,440  INFO      KT002 CONNECT KT002_A (4/4)
+2026-12-15 14:22:55,441  INFO      Device KT002_A is #4, using extended delay (3s)
+2026-12-15 14:23:22,934  INFO      KT002 RESET KT002_A
+2026-12-15 14:23:28,287  INFO      KT002 DRAIN KT002_A
+2026-12-15 14:23:29,837  INFO      KT002 LUA REGISTERED KT002_A (timeout=8.0s, attempts=5)
+2026-12-15 14:23:29,838  INFO      KT002 CONNECTED KT002_A
+2026-12-15 14:23:29,838  INFO      Connecting Chroma for NO_LOAD capture...
+2026-12-15 14:23:30,838  INFO      CHROMA CONNECT /dev/ttyUSB1
+2026-12-15 14:23:30,846  INFO      CHROMA CONNECTED /dev/ttyUSB1
+2026-12-15 14:23:30,846  INFO      CHROMA CONNECT /dev/ttyUSB0
+2026-12-15 14:23:30,856  INFO      CHROMA CONNECTED /dev/ttyUSB0
+2026-12-15 14:23:30,857  INFO      Connecting WT310 for NO_LOAD capture...
+2026-12-15 14:23:30,857  WARNING   WT310 connection failed (non-fatal): 'ExecutionService' object has no attribute '_wt310_config'
+2026-12-15 14:23:30,858  INFO      Reading WT310 NO_LOAD data...
+2026-12-15 14:23:30,863  INFO        ✅ WT310 NO_LOAD: Pi=0.234W  PF=0.0000
+2026-12-15 14:23:30,863  INFO      ============================================================
+2026-12-15 14:23:30,863  INFO      NO_LOAD BASELINE CAPTURED
+2026-12-15 14:23:30,863  INFO      ============================================================
+2026-12-15 14:23:30,863  INFO      ✅ NO_LOAD captured: 0.2338W
+2026-12-15 14:23:30,957  INFO      execute_by_name: scenario=C1+C2+C3+A1 allocation=PD20+PD20+BC5v1.5A+BC5v1.5A
+2026-12-15 14:23:30,958  INFO      ============================================================
+2026-12-15 14:23:30,958  INFO      EXECUTE START  allocation={'C1': 'PD20', 'C2': 'PD20', 'C3': 'BC5v1.5A', 'A1': 'BC5v1.5A'}
+2026-12-15 14:23:30,958  INFO      (LOAD_MODE: ramp_up)
+2026-12-15 14:23:30,959  INFO      (MODE: Use provided NO_LOAD data)
+2026-12-15 14:23:30,959  INFO      ============================================================
+2026-12-15 14:23:30,959  INFO      Pre-cleanup: closing any existing connections...
+2026-12-15 14:23:30,985  INFO      CHROMA DISCONNECTED /dev/ttyUSB1
+2026-12-15 14:23:32,283  INFO      CHROMA DISCONNECTED /dev/ttyUSB0
+2026-12-15 14:23:34,284  INFO      WT310 DISCONNECTED
+2026-12-15 14:23:34,785  INFO      Waiting for serial ports to fully release (15s)...
+2026-12-15 14:23:49,786  INFO      ============================================================
+2026-12-15 14:23:49,786  INFO      ADDING PROVIDED NO_LOAD DATA (at beginning)
+2026-12-15 14:23:49,787  INFO      ============================================================
+2026-12-15 14:23:49,787  INFO        ✅ NO_LOAD record added: 0.234W
+2026-12-15 14:23:49,787  INFO      Ports: ['C1', 'C2', 'C3', 'A1'] | Combinations: 9
+2026-12-15 14:23:49,788  INFO      Building fresh controllers (after cleanup delay)...
+2026-12-15 14:23:51,788  INFO      Built 4 controllers
+2026-12-15 14:23:51,789  INFO      Extra cleanup delay for Lua state (15s)...
+2026-12-15 14:24:06,790  INFO      Waiting for device reset (5s)...
+2026-12-15 14:24:11,790  INFO      KT002 CONNECT KT002_B (1/4)
+2026-12-15 14:24:18,802  WARNING   KT002 RESET attempt 1/3 failed: Unable to claim KT002 interface 1: [Errno 16] Resource busy
+2026-12-15 14:24:28,814  WARNING   KT002 RESET attempt 2/3 failed: Unable to claim KT002 interface 1: [Errno 16] Resource busy
+2026-12-15 14:24:38,821  WARNING   KT002 RESET attempt 3/3 failed: Unable to claim KT002 interface 1: [Errno 16] Resource busy
+2026-12-15 14:24:38,822  ERROR     KT002 CONNECT FAILED KT002_B: Unable to claim KT002 interface 1: [Errno 16] Resource busy
+2026-12-15 14:24:38,823  INFO      CHROMA DISCONNECTED /dev/ttyUSB1
+2026-12-15 14:24:39,824  INFO      CHROMA DISCONNECTED /dev/ttyUSB0
+2026-12-15 14:24:40,825  INFO      KT002 CLOSED KT002_B
+2026-12-15 14:24:42,826  INFO      KT002 CLOSED KT002_D
+2026-12-15 14:24:44,827  INFO      KT002 CLOSED KT002_C
+2026-12-15 14:24:46,828  INFO      KT002 CLOSED KT002_A
+2026-12-15 14:24:48,828  INFO      WT310 DISCONNECTED
+2026-12-15 14:24:48,829  INFO      EXECUTE END
+2026-12-15 14:24:50,830  INFO      execute_by_name: scenario=C1+C2+C3+A1 allocation=PD20+PD20+BC5v1.5A+BC5v1.5A
+2026-12-15 14:24:50,831  INFO      ============================================================
+2026-12-15 14:24:50,832  INFO      EXECUTE START  allocation={'C1': 'PD20', 'C2': 'PD20', 'C3': 'BC5v1.5A', 'A1': 'BC5v1.5A'}
+2026-12-15 14:24:50,832  INFO      (LOAD_MODE: ramp_up)
+2026-12-15 14:24:50,833  INFO      (MODE: Use provided NO_LOAD data)
+2026-12-15 14:24:50,833  INFO      ============================================================
+2026-12-15 14:24:50,834  INFO      Pre-cleanup: closing any existing connections...
+2026-12-15 14:24:50,834  INFO      CHROMA DISCONNECTED /dev/ttyUSB1
+2026-12-15 14:24:51,835  INFO      CHROMA DISCONNECTED /dev/ttyUSB0
+2026-12-15 14:24:53,836  INFO      WT310 DISCONNECTED
+2026-12-15 14:24:54,336  INFO      Waiting for serial ports to fully release (15s)...
+2026-12-15 14:25:09,337  INFO      ============================================================
+2026-12-15 14:25:09,337  INFO      ADDING PROVIDED NO_LOAD DATA (at beginning)
+2026-12-15 14:25:09,338  INFO      ============================================================
+2026-12-15 14:25:09,338  INFO        ✅ NO_LOAD record added: 0.234W
+2026-12-15 14:25:09,338  INFO      Ports: ['C1', 'C2', 'C3', 'A1'] | Combinations: 9
+2026-12-15 14:25:09,338  INFO      Building fresh controllers (after cleanup delay)...
+2026-12-15 14:25:11,339  INFO      Built 4 controllers
+2026-12-15 14:25:11,339  INFO      Extra cleanup delay for Lua state (15s)...
+2026-12-15 14:25:26,340  INFO      Waiting for device reset (5s)...
+2026-12-15 14:25:31,340  INFO      KT002 CONNECT KT002_B (1/4)
+2026-12-15 14:25:38,346  WARNING   KT002 RESET attempt 1/3 failed: Unable to claim KT002 interface 1: [Errno 16] Resource busy
+2026-12-15 14:25:48,353  WARNING   KT002 RESET attempt 2/3 failed: Unable to claim KT002 interface 1: [Errno 16] Resource busy
+2026-12-15 14:25:58,361  WARNING   KT002 RESET attempt 3/3 failed: Unable to claim KT002 interface 1: [Errno 16] Resource busy
+2026-12-15 14:25:58,361  ERROR     KT002 CONNECT FAILED KT002_B: Unable to claim KT002 interface 1: [Errno 16] Resource busy
+2026-12-15 14:25:58,362  INFO      CHROMA DISCONNECTED /dev/ttyUSB1
+2026-12-15 14:25:59,364  INFO      CHROMA DISCONNECTED /dev/ttyUSB0
+2026-12-15 14:26:00,364  INFO      KT002 CLOSED KT002_B
+2026-12-15 14:26:02,365  INFO      KT002 CLOSED KT002_D
+2026-12-15 14:26:04,365  INFO      KT002 CLOSED KT002_C
+2026-12-15 14:26:06,366  INFO      KT002 CLOSED KT002_A
+2026-12-15 14:26:08,367  INFO      WT310 DISCONNECTED
+2026-12-15 14:26:08,368  INFO      EXECUTE END
+2026-12-15 14:26:10,369  INFO      execute_by_name: scenario=C1+C2+C3+A1 allocation=PD20+PD20+BC5v1.5A+BC5v1.5A
+2026-12-15 14:26:10,369  INFO      ============================================================
+2026-12-15 14:26:10,377  INFO      EXECUTE START  allocation={'C1': 'PD20', 'C2': 'PD20', 'C3': 'BC5v1.5A', 'A1': 'BC5v1.5A'}
+2026-12-15 14:26:10,378  INFO      (LOAD_MODE: ramp_up)
+2026-12-15 14:26:10,378  INFO      (MODE: Use provided NO_LOAD data)
+2026-12-15 14:26:10,378  INFO      ============================================================
+2026-12-15 14:26:10,378  INFO      Pre-cleanup: closing any existing connections...
+2026-12-15 14:26:10,378  INFO      CHROMA DISCONNECTED /dev/ttyUSB1
+2026-12-15 14:26:11,379  INFO      CHROMA DISCONNECTED /dev/ttyUSB0
+2026-12-15 14:26:13,379  INFO      WT310 DISCONNECTED
+2026-12-15 14:26:13,880  INFO      Waiting for serial ports to fully release (15s)...
+2026-12-15 14:26:28,881  INFO      ============================================================
+2026-12-15 14:26:28,881  INFO      ADDING PROVIDED NO_LOAD DATA (at beginning)
+2026-12-15 14:26:28,881  INFO      ============================================================
+2026-12-15 14:26:28,882  INFO        ✅ NO_LOAD record added: 0.234W
+2026-12-15 14:26:28,882  INFO      Ports: ['C1', 'C2', 'C3', 'A1'] | Combinations: 9
+2026-12-15 14:26:28,882  INFO      Building fresh controllers (after cleanup delay)...
+2026-12-15 14:26:30,882  INFO      Built 4 controllers
+2026-12-15 14:26:30,883  INFO      Extra cleanup delay for Lua state (15s)...
+2026-12-15 14:26:45,883  INFO      Waiting for device reset (5s)...
+2026-12-15 14:26:50,884  INFO      KT002 CONNECT KT002_B (1/4)
+2026-12-15 14:26:57,895  WARNING   KT002 RESET attempt 1/3 failed: Unable to claim KT002 interface 1: [Errno 16] Resource busy
+2026-12-15 14:27:07,906  WARNING   KT002 RESET attempt 2/3 failed: Unable to claim KT002 interface 1: [Errno 16] Resource busy
+2026-12-15 14:27:17,917  WARNING   KT002 RESET attempt 3/3 failed: Unable to claim KT002 interface 1: [Errno 16] Resource busy
+2026-12-15 14:27:17,918  ERROR     KT002 CONNECT FAILED KT002_B: Unable to claim KT002 interface 1: [Errno 16] Resource busy
+2026-12-15 14:27:17,918  INFO      CHROMA DISCONNECTED /dev/ttyUSB1
+2026-12-15 14:27:18,919  INFO      CHROMA DISCONNECTED /dev/ttyUSB0
+2026-12-15 14:27:19,919  INFO      KT002 CLOSED KT002_B
+2026-12-15 14:27:21,920  INFO      KT002 CLOSED KT002_D
+2026-12-15 14:27:23,921  INFO      KT002 CLOSED KT002_C
+2026-12-15 14:27:25,922  INFO      KT002 CLOSED KT002_A
+2026-12-15 14:27:27,923  INFO      WT310 DISCONNECTED
+2026-12-15 14:27:27,923  INFO      EXECUTE END

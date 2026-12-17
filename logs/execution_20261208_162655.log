@@ -1,0 +1,11 @@
+2026-12-08 16:26:55,155  INFO      Log file: /home/pi/Documents/github/DoE6/logs/execution_20261208_162655.log
+2026-12-08 16:26:55,203  INFO      Loaded 18 power profiles
+2026-12-08 16:26:55,208  INFO      Using fallback port /dev/ttyUSB1 for CHROMA_1
+2026-12-08 16:26:55,209  INFO      Using fallback port /dev/ttyUSB0 for CHROMA_2
+2026-12-08 16:26:55,209  INFO      Chroma port map: ['C1', 'C2', 'C3', 'A1']
+2026-12-08 16:26:55,213  INFO      WT310 connected: /dev/usbtmc0
+2026-12-08 16:27:24,462  INFO      execute_by_name: scenario=C1+A1 allocation=PD45+BC12
+2026-12-08 16:27:24,468  INFO      ============================================================
+2026-12-08 16:27:24,469  INFO      EXECUTE START  allocation={'C1': 'PD45', 'A1': 'BC12'}
+2026-12-08 16:27:24,471  INFO      ============================================================
+2026-12-08 16:27:24,472  INFO      Pre-cleanup: closing any existing connections...

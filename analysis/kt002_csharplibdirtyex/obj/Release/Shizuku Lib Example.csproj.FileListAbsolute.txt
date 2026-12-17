@@ -1,0 +1,19 @@
+E:\Shizuku\Shizuku System Box\Shizuku System Box\Shizuku Lib Example\obj\Release\Shizuku_Lib_Example.TestForm.resources
+E:\Shizuku\Shizuku System Box\Shizuku System Box\Shizuku Lib Example\obj\Release\Shizuku_Lib_Example.Properties.Resources.resources
+E:\Shizuku\Shizuku System Box\Shizuku System Box\Shizuku Lib Example\obj\Release\Shizuku Lib Example.csproj.GenerateResource.Cache
+E:\Shizuku\Shizuku System Box\Shizuku System Box\Shizuku Lib Example\bin\Release\Shizuku Lib Example.exe.config
+E:\Shizuku\Shizuku System Box\Shizuku System Box\Shizuku Lib Example\bin\Release\Shizuku Lib Example.exe
+E:\Shizuku\Shizuku System Box\Shizuku System Box\Shizuku Lib Example\bin\Release\Shizuku Lib Example.pdb
+E:\Shizuku\Shizuku System Box\Shizuku System Box\Shizuku Lib Example\bin\Release\LibUsbDotNet.LibUsbDotNet.dll
+E:\Shizuku\Shizuku System Box\Shizuku System Box\Shizuku Lib Example\bin\Release\ShizukuProtocol.dll
+E:\Shizuku\Shizuku System Box\Shizuku System Box\Shizuku Lib Example\bin\Release\NLog.dll
+E:\Shizuku\Shizuku System Box\Shizuku System Box\Shizuku Lib Example\bin\Release\System.Threading.Tasks.Dataflow.dll
+E:\Shizuku\Shizuku System Box\Shizuku System Box\Shizuku Lib Example\bin\Release\LibUsbDotNet.LibUsbDotNet.pdb
+E:\Shizuku\Shizuku System Box\Shizuku System Box\Shizuku Lib Example\bin\Release\ShizukuProtocol.pdb
+E:\Shizuku\Shizuku System Box\Shizuku System Box\Shizuku Lib Example\bin\Release\NLog.xml
+E:\Shizuku\Shizuku System Box\Shizuku System Box\Shizuku Lib Example\bin\Release\System.Threading.Tasks.Dataflow.xml
+E:\Shizuku\Shizuku System Box\Shizuku System Box\Shizuku Lib Example\obj\Release\Shizuku Lib Example.exe
+E:\Shizuku\Shizuku System Box\Shizuku System Box\Shizuku Lib Example\obj\Release\Shizuku Lib Example.pdb
+E:\Shizuku\Shizuku System Box\Shizuku System Box\Shizuku Lib Example\obj\Release\Shizuku Lib Example.csprojAssemblyReference.cache
+E:\Shizuku\Shizuku System Box\Shizuku System Box\Shizuku Lib Example\obj\Release\Shizuku Lib Example.csproj.CoreCompileInputs.cache
+E:\Shizuku\Shizuku System Box\Shizuku System Box\Shizuku Lib Example\obj\Release\Shizuku Lib Example.csproj.CopyComplete

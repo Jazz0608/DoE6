@@ -1,0 +1,2 @@
+2026-12-15 11:27:22,929  INFO      Log file: /home/pi/Documents/github/DoE6/logs/execution_20261215_112722.log
+2026-12-15 11:27:22,931  WARNING   Failed to load load_mode from devices.yaml: [Errno 2] 沒有此一檔案或目錄: 'profiles/devices.yaml', using default: independent

@@ -1,0 +1,9 @@
+devices:
+- name: KT002_A
+  device_index: 0
+- name: KT002_B
+  device_index: 1
+- name: KT002_C
+  device_index: 2
+- name: KT002_D
+  device_index: 3

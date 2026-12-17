@@ -1,0 +1,191 @@
+2026-12-04 18:00:55,912  INFO      Log file: /home/pi/Documents/github/DoE6/logs/execution_20261204_180055.log
+2026-12-04 18:00:55,955  INFO      Loaded 18 power profiles
+2026-12-04 18:00:55,960  INFO      Chroma port map: ['C3', 'A1', 'C1', 'C2']
+2026-12-04 18:00:56,474  WARNING   WT310 not found or failed to connect, Pi/PF will be empty: WT310 not found. Checked USB TMC: ['/dev/usbtmc0'], RS-232: ['/dev/ttyUSB0', '/dev/ttyUSB2']
+2026-12-04 18:00:56,474  DEBUG     WT310 error details: RuntimeError
+2026-12-04 18:00:56,475  INFO      ============================================================
+2026-12-04 18:00:56,475  INFO      EXECUTE START  allocation={'A1': 'PD45'}
+2026-12-04 18:00:56,475  INFO      ============================================================
+2026-12-04 18:00:56,475  INFO      Pre-cleanup: closing any existing connections...
+2026-12-04 18:00:56,475  INFO      CHROMA DISCONNECTED /dev/ttyUSB0
+2026-12-04 18:00:57,476  INFO      CHROMA DISCONNECTED /dev/ttyUSB2
+2026-12-04 18:00:59,976  INFO      Waiting for serial ports to fully release (15s)...
+2026-12-04 18:01:14,977  INFO      Ports: ['A1'] | Combinations: 5
+2026-12-04 18:01:14,978  INFO      Building fresh controllers (after cleanup delay)...
+2026-12-04 18:01:16,979  INFO      Built 4 controllers
+2026-12-04 18:01:16,979  INFO      Extra cleanup delay for Lua state (15s)...
+2026-12-04 18:01:31,980  INFO      Waiting for device reset (5s)...
+2026-12-04 18:01:36,980  INFO      KT002 CONNECT KT002_A
+2026-12-04 18:01:44,345  INFO      KT002 RESET KT002_A
+2026-12-04 18:01:46,599  INFO      KT002 DRAIN KT002_A
+2026-12-04 18:01:46,651  INFO      KT002 LUA REGISTERED KT002_A
+2026-12-04 18:01:46,652  INFO      KT002 CONNECTED KT002_A
+2026-12-04 18:01:46,652  INFO      KT002 CONNECT KT002_D
+2026-12-04 18:01:53,928  INFO      KT002 RESET KT002_D
+2026-12-04 18:01:56,182  INFO      KT002 DRAIN KT002_D
+2026-12-04 18:01:56,235  INFO      KT002 LUA REGISTERED KT002_D
+2026-12-04 18:01:56,235  INFO      KT002 CONNECTED KT002_D
+2026-12-04 18:01:56,236  INFO      KT002 CONNECT KT002_C
+2026-12-04 18:02:03,525  INFO      KT002 RESET KT002_C
+2026-12-04 18:02:05,779  INFO      KT002 DRAIN KT002_C
+2026-12-04 18:02:05,831  INFO      KT002 LUA REGISTERED KT002_C
+2026-12-04 18:02:05,832  INFO      KT002 CONNECTED KT002_C
+2026-12-04 18:02:05,832  INFO      KT002 CONNECT KT002_B
+2026-12-04 18:02:13,113  INFO      KT002 RESET KT002_B
+2026-12-04 18:02:15,367  INFO      KT002 DRAIN KT002_B
+2026-12-04 18:02:15,419  INFO      KT002 LUA REGISTERED KT002_B
+2026-12-04 18:02:15,420  INFO      KT002 CONNECTED KT002_B
+2026-12-04 18:02:16,420  INFO      CHROMA CONNECT /dev/ttyUSB0
+2026-12-04 18:02:16,433  INFO      CHROMA CONNECTED /dev/ttyUSB0
+2026-12-04 18:02:16,434  INFO      CHROMA CONNECT /dev/ttyUSB2
+2026-12-04 18:02:16,443  INFO      CHROMA CONNECTED /dev/ttyUSB2
+2026-12-04 18:02:16,444  INFO      COMBO [1/5]: A1 5V/3.0A
+2026-12-04 18:02:24,721  INFO        A1 KT002 OK: 5.145V  PDO=0
+2026-12-04 18:02:25,022  INFO        A1 CH3 check #1: 4.939V (expect 4.2~5.8V)
+2026-12-04 18:02:25,022  INFO        LOAD 25%
+2026-12-04 18:02:25,323  INFO        CH3 load_on (25%)
+2026-12-04 18:02:26,326  INFO        Ramp done: 10 steps × 100ms
+2026-12-04 18:02:27,427  INFO        A1 CH3 25%: 4.603V / 0.755A
+2026-12-04 18:02:27,427  INFO        WT310 25%: not connected
+2026-12-04 18:02:27,928  INFO        LOAD 50%
+2026-12-04 18:02:28,230  INFO        CH3 load_on (50%)
+2026-12-04 18:02:29,235  INFO        Ramp done: 10 steps × 100ms
+2026-12-04 18:02:30,337  INFO        A1 CH3 50%: 4.554V / 1.506A
+2026-12-04 18:02:30,338  INFO        WT310 50%: not connected
+2026-12-04 18:02:30,839  INFO        LOAD 75%
+2026-12-04 18:02:31,140  INFO        CH3 load_on (75%)
+2026-12-04 18:02:32,145  INFO        Ramp done: 10 steps × 100ms
+2026-12-04 18:02:33,246  INFO        A1 CH3 75%: 4.380V / 2.259A
+2026-12-04 18:02:33,246  INFO        WT310 75%: not connected
+2026-12-04 18:02:33,747  INFO        LOAD 100%
+2026-12-04 18:02:34,048  INFO        CH3 load_on (100%)
+2026-12-04 18:02:35,051  INFO        Ramp done: 10 steps × 100ms
+2026-12-04 18:02:36,152  INFO        A1 CH3 100%: 4.218V / 3.011A
+2026-12-04 18:02:36,152  INFO        WT310 100%: not connected
+2026-12-04 18:02:36,653  INFO      ============================================================
+2026-12-04 18:02:36,653  INFO      NO LOAD TEST
+2026-12-04 18:02:36,653  INFO      ============================================================
+2026-12-04 18:02:37,654  INFO        WT310 NO LOAD: not connected
+2026-12-04 18:02:38,655  INFO      COMBO [2/5]: A1 9V/3.0A
+2026-12-04 18:02:41,323  INFO        A1 KT002 OK: 9.155V  PDO=1
+2026-12-04 18:02:41,624  INFO        A1 CH3 check #1: 4.940V (expect 7.7~10.3V)
+2026-12-04 18:02:42,225  INFO        A1 CH3 check #2: 4.936V (expect 7.7~10.3V)
+2026-12-04 18:02:42,825  INFO        A1 CH3 check #3: 4.938V (expect 7.7~10.3V)
+2026-12-04 18:02:43,427  INFO        A1 CH3 check #4: 4.935V (expect 7.7~10.3V)
+2026-12-04 18:02:44,027  INFO        A1 CH3 check #5: 4.935V (expect 7.7~10.3V)
+2026-12-04 18:02:44,628  INFO        A1 CH3 check #6: 4.936V (expect 7.7~10.3V)
+2026-12-04 18:02:45,229  INFO        A1 CH3 check #7: 4.938V (expect 7.7~10.3V)
+2026-12-04 18:02:45,830  INFO        A1 CH3 check #8: 4.939V (expect 7.7~10.3V)
+2026-12-04 18:02:46,431  INFO        A1 CH3 check #9: 4.941V (expect 7.7~10.3V)
+2026-12-04 18:02:47,031  INFO        A1 CH3 check #10: 4.936V (expect 7.7~10.3V)
+2026-12-04 18:02:47,332  WARNING     A1 CH3 voltage not stable, skip
+2026-12-04 18:02:47,332  INFO        LOAD 25%
+2026-12-04 18:02:48,334  INFO        Ramp done: 10 steps × 100ms
+2026-12-04 18:02:48,835  INFO        WT310 25%: not connected
+2026-12-04 18:02:49,335  INFO        LOAD 50%
+2026-12-04 18:02:50,336  INFO        Ramp done: 10 steps × 100ms
+2026-12-04 18:02:50,837  INFO        WT310 50%: not connected
+2026-12-04 18:02:51,337  INFO        LOAD 75%
+2026-12-04 18:02:52,339  INFO        Ramp done: 10 steps × 100ms
+2026-12-04 18:02:52,839  INFO        WT310 75%: not connected
+2026-12-04 18:02:53,340  INFO        LOAD 100%
+2026-12-04 18:02:54,341  INFO        Ramp done: 10 steps × 100ms
+2026-12-04 18:02:54,842  INFO        WT310 100%: not connected
+2026-12-04 18:02:55,343  INFO      ============================================================
+2026-12-04 18:02:55,344  INFO      NO LOAD TEST
+2026-12-04 18:02:55,344  INFO      ============================================================
+2026-12-04 18:02:56,345  INFO        WT310 NO LOAD: not connected
+2026-12-04 18:02:57,346  INFO      COMBO [3/5]: A1 12V/3.0A
+2026-12-04 18:02:58,569  INFO        A1 KT002 OK: 12.161V  PDO=2
+2026-12-04 18:02:58,870  INFO        A1 CH3 check #1: 4.939V (expect 10.2~13.8V)
+2026-12-04 18:02:59,471  INFO        A1 CH3 check #2: 4.938V (expect 10.2~13.8V)
+2026-12-04 18:03:00,072  INFO        A1 CH3 check #3: 4.938V (expect 10.2~13.8V)
+2026-12-04 18:03:00,672  INFO        A1 CH3 check #4: 4.938V (expect 10.2~13.8V)
+2026-12-04 18:03:01,273  INFO        A1 CH3 check #5: 4.939V (expect 10.2~13.8V)
+2026-12-04 18:03:01,874  INFO        A1 CH3 check #6: 4.936V (expect 10.2~13.8V)
+2026-12-04 18:03:02,475  INFO        A1 CH3 check #7: 4.942V (expect 10.2~13.8V)
+2026-12-04 18:03:03,076  INFO        A1 CH3 check #8: 4.938V (expect 10.2~13.8V)
+2026-12-04 18:03:03,677  INFO        A1 CH3 check #9: 4.940V (expect 10.2~13.8V)
+2026-12-04 18:03:04,278  INFO        A1 CH3 check #10: 4.938V (expect 10.2~13.8V)
+2026-12-04 18:03:04,578  WARNING     A1 CH3 voltage not stable, skip
+2026-12-04 18:03:04,579  INFO        LOAD 25%
+2026-12-04 18:03:05,580  INFO        Ramp done: 10 steps × 100ms
+2026-12-04 18:03:06,080  INFO        WT310 25%: not connected
+2026-12-04 18:03:06,581  INFO        LOAD 50%
+2026-12-04 18:03:07,582  INFO        Ramp done: 10 steps × 100ms
+2026-12-04 18:03:08,083  INFO        WT310 50%: not connected
+2026-12-04 18:03:08,584  INFO        LOAD 75%
+2026-12-04 18:03:09,586  INFO        Ramp done: 10 steps × 100ms
+2026-12-04 18:03:10,087  INFO        WT310 75%: not connected
+2026-12-04 18:03:10,588  INFO        LOAD 100%
+2026-12-04 18:03:11,589  INFO        Ramp done: 10 steps × 100ms
+2026-12-04 18:03:12,089  INFO        WT310 100%: not connected
+2026-12-04 18:03:12,590  INFO      ============================================================
+2026-12-04 18:03:12,590  INFO      NO LOAD TEST
+2026-12-04 18:03:12,590  INFO      ============================================================
+2026-12-04 18:03:13,591  INFO        WT310 NO LOAD: not connected
+2026-12-04 18:03:14,591  INFO      COMBO [4/5]: A1 15V/3.0A
+2026-12-04 18:03:15,814  INFO        A1 KT002 OK: 15.156V  PDO=3
+2026-12-04 18:03:16,116  INFO        A1 CH3 check #1: 4.939V (expect 12.8~17.2V)
+2026-12-04 18:03:16,717  INFO        A1 CH3 check #2: 4.938V (expect 12.8~17.2V)
+2026-12-04 18:03:17,318  INFO        A1 CH3 check #3: 4.938V (expect 12.8~17.2V)
+2026-12-04 18:03:17,920  INFO        A1 CH3 check #4: 4.935V (expect 12.8~17.2V)
+2026-12-04 18:03:18,521  INFO        A1 CH3 check #5: 4.941V (expect 12.8~17.2V)
+2026-12-04 18:03:19,122  INFO        A1 CH3 check #6: 4.936V (expect 12.8~17.2V)
+2026-12-04 18:03:19,723  INFO        A1 CH3 check #7: 4.938V (expect 12.8~17.2V)
+2026-12-04 18:03:20,324  INFO        A1 CH3 check #8: 4.936V (expect 12.8~17.2V)
+2026-12-04 18:03:20,924  INFO        A1 CH3 check #9: 4.939V (expect 12.8~17.2V)
+2026-12-04 18:03:21,525  INFO        A1 CH3 check #10: 4.940V (expect 12.8~17.2V)
+2026-12-04 18:03:21,826  WARNING     A1 CH3 voltage not stable, skip
+2026-12-04 18:03:21,826  INFO        LOAD 25%
+2026-12-04 18:03:22,827  INFO        Ramp done: 10 steps × 100ms
+2026-12-04 18:03:23,328  INFO        WT310 25%: not connected
+2026-12-04 18:03:23,828  INFO        LOAD 50%
+2026-12-04 18:03:24,829  INFO        Ramp done: 10 steps × 100ms
+2026-12-04 18:03:25,330  INFO        WT310 50%: not connected
+2026-12-04 18:03:25,830  INFO        LOAD 75%
+2026-12-04 18:03:26,832  INFO        Ramp done: 10 steps × 100ms
+2026-12-04 18:03:27,332  INFO        WT310 75%: not connected
+2026-12-04 18:03:27,833  INFO        LOAD 100%
+2026-12-04 18:03:28,834  INFO        Ramp done: 10 steps × 100ms
+2026-12-04 18:03:29,335  INFO        WT310 100%: not connected
+2026-12-04 18:03:29,835  INFO      ============================================================
+2026-12-04 18:03:29,835  INFO      NO LOAD TEST
+2026-12-04 18:03:29,836  INFO      ============================================================
+2026-12-04 18:03:30,836  INFO        WT310 NO LOAD: not connected
+2026-12-04 18:03:31,836  INFO      COMBO [5/5]: A1 20V/2.25A
+2026-12-04 18:03:34,458  INFO        A1 KT002 OK: 20.161V  PDO=4
+2026-12-04 18:03:34,759  INFO        A1 CH3 check #1: 4.934V (expect 17.0~23.0V)
+2026-12-04 18:03:35,359  INFO        A1 CH3 check #2: 4.940V (expect 17.0~23.0V)
+2026-12-04 18:03:35,960  INFO        A1 CH3 check #3: 4.939V (expect 17.0~23.0V)
+2026-12-04 18:03:36,561  INFO        A1 CH3 check #4: 4.938V (expect 17.0~23.0V)
+2026-12-04 18:03:37,162  INFO        A1 CH3 check #5: 4.936V (expect 17.0~23.0V)
+2026-12-04 18:03:37,763  INFO        A1 CH3 check #6: 4.938V (expect 17.0~23.0V)
+2026-12-04 18:03:38,364  INFO        A1 CH3 check #7: 4.938V (expect 17.0~23.0V)
+2026-12-04 18:03:38,965  INFO        A1 CH3 check #8: 4.938V (expect 17.0~23.0V)
+2026-12-04 18:03:39,566  INFO        A1 CH3 check #9: 4.940V (expect 17.0~23.0V)
+2026-12-04 18:03:40,168  INFO        A1 CH3 check #10: 4.939V (expect 17.0~23.0V)
+2026-12-04 18:03:40,468  WARNING     A1 CH3 voltage not stable, skip
+2026-12-04 18:03:40,469  INFO        LOAD 25%
+2026-12-04 18:03:41,470  INFO        Ramp done: 10 steps × 100ms
+2026-12-04 18:03:41,971  INFO        WT310 25%: not connected
+2026-12-04 18:03:42,472  INFO        LOAD 50%
+2026-12-04 18:03:43,473  INFO        Ramp done: 10 steps × 100ms
+2026-12-04 18:03:43,974  INFO        WT310 50%: not connected
+2026-12-04 18:03:44,474  INFO        LOAD 75%
+2026-12-04 18:03:45,476  INFO        Ramp done: 10 steps × 100ms
+2026-12-04 18:03:45,976  INFO        WT310 75%: not connected
+2026-12-04 18:03:46,477  INFO        LOAD 100%
+2026-12-04 18:03:47,489  INFO        Ramp done: 10 steps × 100ms
+2026-12-04 18:03:47,990  INFO        WT310 100%: not connected
+2026-12-04 18:03:48,490  INFO      ============================================================
+2026-12-04 18:03:48,491  INFO      NO LOAD TEST
+2026-12-04 18:03:48,491  INFO      ============================================================
+2026-12-04 18:03:49,491  INFO        WT310 NO LOAD: not connected
+2026-12-04 18:03:50,764  INFO      CHROMA DISCONNECTED /dev/ttyUSB0
+2026-12-04 18:03:51,790  INFO      CHROMA DISCONNECTED /dev/ttyUSB2
+2026-12-04 18:03:57,791  INFO      KT002 CLOSED KT002_A
+2026-12-04 18:04:04,792  INFO      KT002 CLOSED KT002_D
+2026-12-04 18:04:11,793  INFO      KT002 CLOSED KT002_C
+2026-12-04 18:04:18,794  INFO      KT002 CLOSED KT002_B
+2026-12-04 18:04:20,795  INFO      EXECUTE END

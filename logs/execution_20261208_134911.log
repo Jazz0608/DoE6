@@ -1,0 +1,37 @@
+2026-12-08 13:49:11,442  INFO      Log file: /home/pi/Documents/github/DoE6/logs/execution_20261208_134911.log
+2026-12-08 13:49:11,484  INFO      Loaded 18 power profiles
+2026-12-08 13:49:11,488  INFO      Using fallback port /dev/ttyUSB1 for CHROMA_1
+2026-12-08 13:49:11,489  INFO      Using fallback port /dev/ttyUSB0 for CHROMA_2
+2026-12-08 13:49:11,489  INFO      Chroma port map: ['C1', 'C2', 'C3', 'A1']
+2026-12-08 13:49:11,515  INFO      WT310 connected: /dev/usbtmc0
+2026-12-08 13:49:11,515  INFO      ============================================================
+2026-12-08 13:49:11,515  INFO      EXECUTE START  allocation={'C1': 65}
+2026-12-08 13:49:11,515  INFO      ============================================================
+2026-12-08 13:49:11,516  INFO      Pre-cleanup: closing any existing connections...
+2026-12-08 13:49:11,516  INFO      CHROMA DISCONNECTED /dev/ttyUSB1
+2026-12-08 13:49:12,516  INFO      CHROMA DISCONNECTED /dev/ttyUSB0
+2026-12-08 13:49:14,517  INFO      WT310 DISCONNECTED
+2026-12-08 13:49:15,018  INFO      Waiting for serial ports to fully release (15s)...
+2026-12-08 13:49:30,018  WARNING   Port C1: allocation value 65 is not a profile name, using port profile 'PD100'
+2026-12-08 13:49:30,019  INFO      Ports: ['C1'] | Combinations: 5
+2026-12-08 13:49:30,020  INFO      Building fresh controllers (after cleanup delay)...
+2026-12-08 13:49:32,020  INFO      Built 4 controllers
+2026-12-08 13:49:32,021  INFO      Extra cleanup delay for Lua state (15s)...
+2026-12-08 13:49:47,021  INFO      Waiting for device reset (5s)...
+2026-12-08 13:49:52,022  INFO      KT002 CONNECT KT002_A (1/4)
+2026-12-08 13:50:18,823  INFO      KT002 RESET KT002_A
+2026-12-08 13:50:24,174  INFO      KT002 DRAIN KT002_A
+2026-12-08 13:50:25,674  INFO      KT002 LUA REGISTERED KT002_A (timeout=3.0s, attempts=3)
+2026-12-08 13:50:25,675  INFO      KT002 CONNECTED KT002_A
+2026-12-08 13:50:25,675  INFO      KT002 CONNECT KT002_D (2/4)
+2026-12-08 13:50:53,820  INFO      KT002 RESET KT002_D
+2026-12-08 13:50:59,073  INFO      KT002 DRAIN KT002_D
+2026-12-08 13:51:00,623  INFO      KT002 LUA REGISTERED KT002_D (timeout=3.0s, attempts=3)
+2026-12-08 13:51:00,624  INFO      KT002 CONNECTED KT002_D
+2026-12-08 13:51:00,625  INFO      KT002 CONNECT KT002_C (3/4)
+2026-12-08 13:51:25,119  INFO      KT002 RESET KT002_C
+2026-12-08 13:51:31,571  INFO      KT002 DRAIN KT002_C
+2026-12-08 13:51:33,120  INFO      KT002 LUA REGISTERED KT002_C (timeout=3.0s, attempts=3)
+2026-12-08 13:51:33,120  INFO      KT002 CONNECTED KT002_C
+2026-12-08 13:51:33,121  INFO      KT002 CONNECT KT002_B (4/4)
+2026-12-08 13:51:33,121  INFO      Device KT002_B is #4, using extended delay (3s)

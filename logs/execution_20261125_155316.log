@@ -1,0 +1,161 @@
+2026-11-25 15:53:16,387  INFO      Log file: /home/pi/Documents/github/DoE6/logs/execution_20261125_155316.log
+2026-11-25 15:53:16,484  INFO      Loaded 20 power profiles
+2026-11-25 15:53:16,493  INFO      Chroma port map: ['A1', 'A2', 'C1', 'C2']
+2026-11-25 15:56:26,182  INFO      execute_by_name: scenario=C1+C2 allocation=45+20
+2026-11-25 15:56:26,183  INFO      ============================================================
+2026-11-25 15:56:26,184  INFO      EXECUTE START  allocation={'C1': 45, 'C2': 20}
+2026-11-25 15:56:26,184  INFO      ============================================================
+2026-11-25 15:56:26,185  INFO      Ports: ['C1', 'C2'] | Combinations: 16
+2026-11-25 15:56:26,185  INFO      KT002 CONNECT KT002_A
+2026-11-25 15:56:26,309  INFO      KT002 CONNECTED KT002_A
+2026-11-25 15:56:26,311  INFO      KT002 CONNECT KT002_D
+2026-11-25 15:56:26,443  INFO      KT002 CONNECTED KT002_D
+2026-11-25 15:56:26,443  INFO      KT002 CONNECT KT002_C
+2026-11-25 15:56:26,568  INFO      KT002 CONNECTED KT002_C
+2026-11-25 15:56:26,569  INFO      KT002 CONNECT KT002_B
+2026-11-25 15:56:26,686  INFO      KT002 CONNECTED KT002_B
+2026-11-25 15:56:26,686  INFO      CHROMA CONNECT /dev/ttyUSB0
+2026-11-25 15:56:26,692  INFO      CHROMA CONNECTED /dev/ttyUSB0
+2026-11-25 15:56:26,692  INFO      CHROMA CONNECT /dev/ttyUSB1
+2026-11-25 15:56:26,697  INFO      CHROMA CONNECTED /dev/ttyUSB1
+2026-11-25 15:56:26,697  INFO      COMBO [1/16]: C1 5V/3.0A + C2 5V/3.0A
+2026-11-25 15:56:35,040  INFO        C1 KT002 OK: 5.092V  PDO=0
+2026-11-25 15:56:37,486  INFO        C2 KT002 OK: 5.104V  PDO=0
+2026-11-25 15:56:37,788  INFO        C1 CH1 check #1: 5.103V (expect 4.2~5.8V)
+2026-11-25 15:56:38,089  INFO        C2 CH3 check #1: 5.115V (expect 4.2~5.8V)
+2026-11-25 15:56:38,090  INFO        CH1 load_on
+2026-11-25 15:56:38,591  INFO        CH3 load_on
+2026-11-25 15:56:40,193  INFO        C1 CH1: 4.395V / 2.991A
+2026-11-25 15:56:40,795  INFO        C2 CH3: 4.810V / 2.996A
+2026-11-25 15:56:40,797  INFO        CH1 load_off
+2026-11-25 15:56:40,797  INFO        CH3 load_off
+2026-11-25 15:56:41,798  INFO      COMBO [2/16]: C1 5V/3.0A + C2 9V/3.0A
+2026-11-25 15:56:43,065  INFO        C1 KT002 OK: 5.095V  PDO=0
+2026-11-25 15:56:44,275  INFO        C2 KT002 OK: 8.901V  PDO=1
+2026-11-25 15:56:44,575  INFO        C1 CH1 check #1: 5.103V (expect 4.2~5.8V)
+2026-11-25 15:56:44,876  INFO        C2 CH3 check #1: 5.112V (expect 7.7~10.3V)
+2026-11-25 15:56:45,477  INFO        C2 CH3 check #2: 5.110V (expect 7.7~10.3V)
+2026-11-25 15:56:46,079  INFO        C2 CH3 check #3: 5.112V (expect 7.7~10.3V)
+2026-11-25 15:56:46,680  INFO        C2 CH3 check #4: 5.110V (expect 7.7~10.3V)
+2026-11-25 15:56:47,282  INFO        C2 CH3 check #5: 5.112V (expect 7.7~10.3V)
+2026-11-25 15:56:47,883  INFO        C2 CH3 check #6: 5.112V (expect 7.7~10.3V)
+2026-11-25 15:56:48,484  INFO        C2 CH3 check #7: 5.110V (expect 7.7~10.3V)
+2026-11-25 15:56:49,084  INFO        C2 CH3 check #8: 5.107V (expect 7.7~10.3V)
+2026-11-25 15:56:49,685  INFO        C2 CH3 check #9: 5.107V (expect 7.7~10.3V)
+2026-11-25 15:56:50,286  INFO        C2 CH3 check #10: 5.112V (expect 7.7~10.3V)
+2026-11-25 15:56:50,586  WARNING     C2 CH3 voltage not stable, skip
+2026-11-25 15:56:50,587  INFO        CH1 load_on
+2026-11-25 15:56:52,188  INFO        C1 CH1: 4.400V / 2.993A
+2026-11-25 15:56:52,190  INFO        CH1 load_off
+2026-11-25 15:56:53,191  INFO      COMBO [3/16]: C1 5V/3.0A + C2 12V/3.0A
+2026-11-25 15:56:55,861  INFO        C1 KT002 OK: 5.096V  PDO=0
+2026-11-25 15:57:25,914  WARNING     C2 12V attempt 1 failed: No accepted Lua MISO result for 'PD_12V' before timeout, retrying...
+2026-11-25 15:57:30,604  INFO        C2 KT002 OK: 11.890V  PDO=2 (retry 1)
+2026-11-25 15:57:30,905  INFO        C1 CH1 check #1: 5.100V (expect 4.2~5.8V)
+2026-11-25 15:57:31,206  INFO        C2 CH3 check #1: 5.110V (expect 10.2~13.8V)
+2026-11-25 15:57:31,807  INFO        C2 CH3 check #2: 5.112V (expect 10.2~13.8V)
+2026-11-25 15:57:32,408  INFO        C2 CH3 check #3: 5.112V (expect 10.2~13.8V)
+2026-11-25 15:57:33,009  INFO        C2 CH3 check #4: 5.110V (expect 10.2~13.8V)
+2026-11-25 15:57:33,610  INFO        C2 CH3 check #5: 5.105V (expect 10.2~13.8V)
+2026-11-25 15:57:34,211  INFO        C2 CH3 check #6: 5.110V (expect 10.2~13.8V)
+2026-11-25 15:57:34,813  INFO        C2 CH3 check #7: 5.107V (expect 10.2~13.8V)
+2026-11-25 15:57:35,414  INFO        C2 CH3 check #8: 5.110V (expect 10.2~13.8V)
+2026-11-25 15:57:36,015  INFO        C2 CH3 check #9: 5.107V (expect 10.2~13.8V)
+2026-11-25 15:57:36,616  INFO        C2 CH3 check #10: 5.110V (expect 10.2~13.8V)
+2026-11-25 15:57:36,916  WARNING     C2 CH3 voltage not stable, skip
+2026-11-25 15:57:36,917  INFO        CH1 load_on
+2026-11-25 15:57:38,518  INFO        C1 CH1: 4.405V / 2.991A
+2026-11-25 15:57:38,522  INFO        CH1 load_off
+2026-11-25 15:57:39,522  INFO      COMBO [4/16]: C1 5V/3.0A + C2 20V/3.25A
+2026-11-25 15:58:11,026  WARNING     C1 5V attempt 1 failed: No accepted Lua MISO result for 'PD_5V' before timeout, retrying...
+2026-11-25 15:58:14,243  INFO        C1 KT002 OK: 5.091V  PDO=0 (retry 1)
+2026-11-25 15:58:44,296  WARNING     C2 20V attempt 1 failed: Lua_MOSI ACK 0x80000000 was not received, retrying...
+2026-11-25 15:59:16,349  WARNING     C2 20V attempt 2 failed: No accepted Lua MISO result for 'PD_20V' before timeout, retrying...
+2026-11-25 15:59:48,401  WARNING     C2 20V attempt 3 failed: No accepted Lua MISO result for 'PD_20V' before timeout, retrying...
+2026-11-25 16:00:20,453  ERROR       C2 ERROR 20V: all 4 attempts failed: No accepted Lua MISO result for 'PD_20V' before timeout
+2026-11-25 16:00:20,454  INFO      COMBO [5/16]: C1 9V/3.0A + C2 5V/3.0A
+2026-11-25 16:00:23,122  INFO        C1 KT002 OK: 9.092V  PDO=1
+2026-11-25 16:00:53,174  WARNING     C2 5V attempt 1 failed: No accepted Lua MISO result for 'PD_5V' before timeout, retrying...
+2026-11-25 16:01:25,226  WARNING     C2 5V attempt 2 failed: No accepted Lua MISO result for 'PD_5V' before timeout, retrying...
+2026-11-25 16:01:57,278  WARNING     C2 5V attempt 3 failed: No accepted Lua MISO result for 'PD_5V' before timeout, retrying...
+2026-11-25 16:02:29,331  ERROR       C2 ERROR 5V: all 4 attempts failed: No accepted Lua MISO result for 'PD_5V' before timeout
+2026-11-25 16:02:29,333  INFO      COMBO [6/16]: C1 9V/3.0A + C2 9V/3.0A
+2026-11-25 16:02:32,002  INFO        C1 KT002 OK: 9.085V  PDO=1
+2026-11-25 16:03:02,055  WARNING     C2 9V attempt 1 failed: No accepted Lua MISO result for 'PD_9V' before timeout, retrying...
+2026-11-25 16:03:34,108  WARNING     C2 9V attempt 2 failed: No accepted Lua MISO result for 'PD_9V' before timeout, retrying...
+2026-11-25 16:04:06,160  WARNING     C2 9V attempt 3 failed: No accepted Lua MISO result for 'PD_9V' before timeout, retrying...
+2026-11-25 16:04:38,212  ERROR       C2 ERROR 9V: all 4 attempts failed: No accepted Lua MISO result for 'PD_9V' before timeout
+2026-11-25 16:04:38,215  INFO      COMBO [7/16]: C1 9V/3.0A + C2 12V/3.0A
+2026-11-25 16:04:39,437  INFO        C1 KT002 OK: 9.080V  PDO=1
+2026-11-25 16:05:09,490  WARNING     C2 12V attempt 1 failed: No accepted Lua MISO result for 'PD_12V' before timeout, retrying...
+2026-11-25 16:05:41,543  WARNING     C2 12V attempt 2 failed: No accepted Lua MISO result for 'PD_12V' before timeout, retrying...
+2026-11-25 16:06:13,595  WARNING     C2 12V attempt 3 failed: No accepted Lua MISO result for 'PD_12V' before timeout, retrying...
+2026-11-25 16:06:45,648  ERROR       C2 ERROR 12V: all 4 attempts failed: No accepted Lua MISO result for 'PD_12V' before timeout
+2026-11-25 16:06:45,650  INFO      COMBO [8/16]: C1 9V/3.0A + C2 20V/3.25A
+2026-11-25 16:06:46,920  INFO        C1 KT002 OK: 9.100V  PDO=1
+2026-11-25 16:07:16,973  WARNING     C2 20V attempt 1 failed: No accepted Lua MISO result for 'PD_20V' before timeout, retrying...
+2026-11-25 16:07:49,026  WARNING     C2 20V attempt 2 failed: No accepted Lua MISO result for 'PD_20V' before timeout, retrying...
+2026-11-25 16:08:21,079  WARNING     C2 20V attempt 3 failed: No accepted Lua MISO result for 'PD_20V' before timeout, retrying...
+2026-11-25 16:08:53,131  ERROR       C2 ERROR 20V: all 4 attempts failed: No accepted Lua MISO result for 'PD_20V' before timeout
+2026-11-25 16:08:53,132  INFO      COMBO [9/16]: C1 12V/3.0A + C2 5V/3.0A
+2026-11-25 16:08:55,807  INFO        C1 KT002 OK: 12.074V  PDO=2
+2026-11-25 16:09:25,861  WARNING     C2 5V attempt 1 failed: No accepted Lua MISO result for 'PD_5V' before timeout, retrying...
+2026-11-25 16:09:57,912  WARNING     C2 5V attempt 2 failed: No accepted Lua MISO result for 'PD_5V' before timeout, retrying...
+2026-11-25 16:10:29,965  WARNING     C2 5V attempt 3 failed: No accepted Lua MISO result for 'PD_5V' before timeout, retrying...
+2026-11-25 16:11:02,017  ERROR       C2 ERROR 5V: all 4 attempts failed: No accepted Lua MISO result for 'PD_5V' before timeout
+2026-11-25 16:11:02,021  INFO      COMBO [10/16]: C1 12V/3.0A + C2 9V/3.0A
+2026-11-25 16:11:04,694  INFO        C1 KT002 OK: 12.082V  PDO=2
+2026-11-25 16:11:34,747  WARNING     C2 9V attempt 1 failed: No accepted Lua MISO result for 'PD_9V' before timeout, retrying...
+2026-11-25 16:12:06,800  WARNING     C2 9V attempt 2 failed: No accepted Lua MISO result for 'PD_9V' before timeout, retrying...
+2026-11-25 16:12:38,853  WARNING     C2 9V attempt 3 failed: No accepted Lua MISO result for 'PD_9V' before timeout, retrying...
+2026-11-25 16:13:10,906  ERROR       C2 ERROR 9V: all 4 attempts failed: No accepted Lua MISO result for 'PD_9V' before timeout
+2026-11-25 16:13:10,907  INFO      COMBO [11/16]: C1 12V/3.0A + C2 12V/3.0A
+2026-11-25 16:13:42,409  WARNING     C1 12V attempt 1 failed: No accepted Lua MISO result for 'PD_12V' before timeout, retrying...
+2026-11-25 16:13:45,629  INFO        C1 KT002 OK: 12.072V  PDO=2 (retry 1)
+2026-11-25 16:14:15,682  WARNING     C2 12V attempt 1 failed: No accepted Lua MISO result for 'PD_12V' before timeout, retrying...
+2026-11-25 16:14:47,735  WARNING     C2 12V attempt 2 failed: No accepted Lua MISO result for 'PD_12V' before timeout, retrying...
+2026-11-25 16:15:19,789  WARNING     C2 12V attempt 3 failed: No accepted Lua MISO result for 'PD_12V' before timeout, retrying...
+2026-11-25 16:15:51,842  ERROR       C2 ERROR 12V: all 4 attempts failed: No accepted Lua MISO result for 'PD_12V' before timeout
+2026-11-25 16:15:51,844  INFO      COMBO [12/16]: C1 12V/3.0A + C2 20V/3.25A
+2026-11-25 16:16:21,899  WARNING     C1 12V attempt 1 failed: No accepted Lua MISO result for 'PD_12V' before timeout, retrying...
+2026-11-25 16:16:53,953  WARNING     C1 12V attempt 2 failed: No accepted Lua MISO result for 'PD_12V' before timeout, retrying...
+2026-11-25 16:17:26,055  WARNING     C1 12V attempt 3 failed: No accepted Lua MISO result for 'PD_12V' before timeout, retrying...
+2026-11-25 16:17:59,509  ERROR       C1 ERROR 12V: all 4 attempts failed: No accepted Lua MISO result for 'PD_12V' before timeout
+2026-11-25 16:18:29,561  WARNING     C2 20V attempt 1 failed: No accepted Lua MISO result for 'PD_20V' before timeout, retrying...
+2026-11-25 16:19:01,614  WARNING     C2 20V attempt 2 failed: No accepted Lua MISO result for 'PD_20V' before timeout, retrying...
+2026-11-25 16:19:33,666  WARNING     C2 20V attempt 3 failed: No accepted Lua MISO result for 'PD_20V' before timeout, retrying...
+2026-11-25 16:20:05,719  ERROR       C2 ERROR 20V: all 4 attempts failed: No accepted Lua MISO result for 'PD_20V' before timeout
+2026-11-25 16:20:05,721  INFO      COMBO [13/16]: C1 20V/3.25A + C2 5V/3.0A
+2026-11-25 16:20:37,228  WARNING     C1 20V attempt 1 failed: No accepted Lua MISO result for 'PD_20V' before timeout, retrying...
+2026-11-25 16:20:41,898  INFO        C1 KT002 OK: 20.055V  PDO=4 (retry 1)
+2026-11-25 16:21:11,951  WARNING     C2 5V attempt 1 failed: No accepted Lua MISO result for 'PD_5V' before timeout, retrying...
+2026-11-25 16:21:44,003  WARNING     C2 5V attempt 2 failed: No accepted Lua MISO result for 'PD_5V' before timeout, retrying...
+2026-11-25 16:22:16,057  WARNING     C2 5V attempt 3 failed: No accepted Lua MISO result for 'PD_5V' before timeout, retrying...
+2026-11-25 16:22:48,110  ERROR       C2 ERROR 5V: all 4 attempts failed: No accepted Lua MISO result for 'PD_5V' before timeout
+2026-11-25 16:22:48,113  INFO      COMBO [14/16]: C1 20V/3.25A + C2 9V/3.0A
+2026-11-25 16:22:49,337  INFO        C1 KT002 OK: 20.061V  PDO=4
+2026-11-25 16:23:19,391  WARNING     C2 9V attempt 1 failed: No accepted Lua MISO result for 'PD_9V' before timeout, retrying...
+2026-11-25 16:23:51,443  WARNING     C2 9V attempt 2 failed: No accepted Lua MISO result for 'PD_9V' before timeout, retrying...
+2026-11-25 16:24:23,495  WARNING     C2 9V attempt 3 failed: No accepted Lua MISO result for 'PD_9V' before timeout, retrying...
+2026-11-25 16:24:55,548  ERROR       C2 ERROR 9V: all 4 attempts failed: No accepted Lua MISO result for 'PD_9V' before timeout
+2026-11-25 16:24:55,550  INFO      COMBO [15/16]: C1 20V/3.25A + C2 12V/3.0A
+2026-11-25 16:24:58,176  INFO        C1 KT002 OK: 20.051V  PDO=4
+2026-11-25 16:25:28,228  WARNING     C2 12V attempt 1 failed: No accepted Lua MISO result for 'PD_12V' before timeout, retrying...
+2026-11-25 16:26:00,280  WARNING     C2 12V attempt 2 failed: No accepted Lua MISO result for 'PD_12V' before timeout, retrying...
+2026-11-25 16:26:32,333  WARNING     C2 12V attempt 3 failed: No accepted Lua MISO result for 'PD_12V' before timeout, retrying...
+2026-11-25 16:27:04,385  ERROR       C2 ERROR 12V: all 4 attempts failed: No accepted Lua MISO result for 'PD_12V' before timeout
+2026-11-25 16:27:04,387  INFO      COMBO [16/16]: C1 20V/3.25A + C2 20V/3.25A
+2026-11-25 16:27:05,611  INFO        C1 KT002 OK: 20.054V  PDO=4
+2026-11-25 16:27:35,662  WARNING     C2 20V attempt 1 failed: No accepted Lua MISO result for 'PD_20V' before timeout, retrying...
+2026-11-25 16:28:07,714  WARNING     C2 20V attempt 2 failed: No accepted Lua MISO result for 'PD_20V' before timeout, retrying...
+2026-11-25 16:28:39,766  WARNING     C2 20V attempt 3 failed: No accepted Lua MISO result for 'PD_20V' before timeout, retrying...
+2026-11-25 16:29:11,821  ERROR       C2 ERROR 20V: all 4 attempts failed: No accepted Lua MISO result for 'PD_20V' before timeout
+2026-11-25 16:29:12,107  INFO      CHROMA DISCONNECTED /dev/ttyUSB0
+2026-11-25 16:29:12,126  INFO      CHROMA DISCONNECTED /dev/ttyUSB1
+2026-11-25 16:29:17,127  INFO      KT002 CLOSED KT002_A
+2026-11-25 16:29:22,128  INFO      KT002 CLOSED KT002_D
+2026-11-25 16:29:27,129  INFO      KT002 CLOSED KT002_C
+2026-11-25 16:29:32,129  INFO      KT002 CLOSED KT002_B
+2026-11-25 16:29:32,130  INFO      EXECUTE END
+2026-11-25 16:29:32,135  INFO      CSV report: /home/pi/Documents/github/DoE6/reports/20261125_162932_C1_C2_45_20.csv
+2026-11-25 16:29:32,266  INFO      Excel report: /home/pi/Documents/github/DoE6/reports/20261125_162932_C1_C2_45_20.xlsx

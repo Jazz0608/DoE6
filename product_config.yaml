@@ -1,0 +1,17 @@
+product_name: 100W_2C2A
+ports:
+- port_name: C1
+  protocol: PD
+  enabled: true
+- port_name: C2
+  protocol: PD
+  enabled: true
+- port_name: A1
+  protocol: QC
+  enabled: true
+- port_name: A2
+  protocol: QC
+  enabled: true
+port_profiles: []
+scenarios: []
+allocations: []

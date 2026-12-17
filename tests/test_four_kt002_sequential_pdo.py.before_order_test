@@ -1,0 +1,96 @@
+from core.repository import DeviceRepository
+from drivers.kt002 import KT002Controller
+from drivers.kt002.transport import KT002USBTransport
+
+
+KT002_NAMES = (
+    "KT002_A",
+    "KT002_B",
+    "KT002_C",
+    "KT002_D",
+)
+
+
+def main() -> None:
+    devices = DeviceRepository.load(
+        "profiles/devices.yaml"
+    )
+
+    profiles = {
+        device["name"]: device
+        for device in devices
+    }
+
+    results = {}
+
+    print("=" * 70)
+    print("Four KT002 Sequential PDO Test")
+    print("=" * 70)
+
+    for name in KT002_NAMES:
+        profile = profiles.get(name)
+
+        if profile is None:
+            raise RuntimeError(
+                f"{name} missing from profiles/devices.yaml"
+            )
+
+        controller = KT002Controller(
+            transport=KT002USBTransport(
+                serial=profile["serial"],
+            ),
+            caller_id=1,
+        )
+
+        print()
+        print(f"CONNECT {name}")
+
+        try:
+            controller.connect()
+            print(f"CONNECTED {name}")
+
+            print(f"SET 5V START {name}")
+
+            result = controller.set_voltage_result(5)
+
+            results[name] = result
+
+            print(
+                f"SET 5V DONE {name}: "
+                f"{result.measured_voltage:.3f}V, "
+                f"PDO={result.pdo_index}, "
+                f"success={result.success}"
+            )
+
+            if not result.success:
+                raise RuntimeError(
+                    f"{name} 5V command failed"
+                )
+
+        finally:
+            print(f"CLOSE {name}")
+            controller.close()
+            print(f"CLOSED {name}")
+
+    print()
+    print("=" * 70)
+    print("SUMMARY")
+    print("=" * 70)
+
+    for name in KT002_NAMES:
+        result = results[name]
+
+        print(
+            f"{name}: "
+            f"{result.measured_voltage:.3f}V, "
+            f"PDO={result.pdo_index}, "
+            f"success={result.success}"
+        )
+
+    print()
+    print(f"TOTAL: {len(results)}/4 PASS")
+    print("RESULT: PASS")
+
+
+if __name__ == "__main__":
+    main()

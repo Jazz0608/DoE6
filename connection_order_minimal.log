@@ -1,0 +1,87 @@
+======================================================================
+Minimal Load-to-KT002 Connection Order Test
+======================================================================
+This test does not execute LOAD ON.
+
+STAGE 1: DISCOVER LOADS
+============================================================
+Dual Chroma 6312/6312A Discovery Test
+============================================================
+
+PROBE /dev/ttyUSB0
+IDN: 'Chroma,6312A,0,03.01,16,0'
+RESULT: LOAD_A
+
+PROBE /dev/ttyUSB1
+IDN: 'Chroma,6312,0,02.30,0'
+RESULT: LOAD_B
+
+STAGE 2: CONNECT LOADS
+CONNECTED LOAD_A: /dev/ttyUSB0
+CONNECTED LOAD_B: /dev/ttyUSB1
+
+STAGE 3: VERIFY LOAD CHANNELS
+LOAD_A CH1: OFF
+LOAD_A CH3: OFF
+LOAD_B CH1: OFF
+LOAD_B CH3: OFF
+
+STAGE 4: DISCONNECT LOADS BEFORE KT002 PDO
+DISCONNECTED LOAD_A
+DISCONNECTED LOAD_B
+
+STAGE 5: CONNECT FOUR KT002
+CONNECT KT002_A
+CONNECTED KT002_A
+CONNECT KT002_B
+CONNECTED KT002_B
+CONNECT KT002_C
+CONNECTED KT002_C
+CONNECT KT002_D
+CONNECTED KT002_D
+
+STAGE 6: KT002_A SET 5V
+CALL register_lua_miso()
+REGISTER_MISO_PACKET = a50400000001100100105a
+REGISTER_MISO_CALLER_ID = 1
+
+CLEANUP
+CLOSE KT002_A
+CLOSED KT002_A
+CLOSE KT002_B
+CLOSED KT002_B
+CLOSE KT002_C
+CLOSED KT002_C
+CLOSE KT002_D
+CLOSED KT002_D
+DISCONNECTED LOAD_A
+DISCONNECTED LOAD_B
+Traceback (most recent call last):
+  File "<frozen runpy>", line 198, in _run_module_as_main
+  File "<frozen runpy>", line 88, in _run_code
+  File "/home/pi/Documents/github/DoE6/tests/test_connection_order_minimal.py", line 235, in <module>
+    main()
+    ~~~~^^
+  File "/home/pi/Documents/github/DoE6/tests/test_connection_order_minimal.py", line 191, in main
+    ].set_voltage_result(5)
+      ~~~~~~~~~~~~~~~~~~^^^
+  File "/home/pi/Documents/github/DoE6/drivers/kt002/controller.py", line 514, in set_voltage_result
+    result = self.send_command_result(
+        command,
+    ...<4 lines>...
+        timeout=timeout,
+    )
+  File "/home/pi/Documents/github/DoE6/drivers/kt002/controller.py", line 416, in send_command_result
+    line = self._send_command_wait_line(
+        command,
+        accept=accept,
+        timeout=timeout,
+    )
+  File "/home/pi/Documents/github/DoE6/drivers/kt002/controller.py", line 302, in _send_command_wait_line
+    self.register_lua_miso()
+    ~~~~~~~~~~~~~~~~~~~~~~^^
+  File "/home/pi/Documents/github/DoE6/drivers/kt002/controller.py", line 266, in register_lua_miso
+    raise KT002TimeoutError(
+        "Lua putchar setup ACK 0x80010003 was not received"
+    )
+drivers.kt002.exceptions.KT002TimeoutError: Lua putchar setup ACK 0x80010003 was not received

@@ -1,0 +1,5 @@
+2026-12-04 13:34:27,148  INFO      Log file: /home/pi/Documents/github/DoE6/logs/execution_20261204_133427.log
+2026-12-04 13:34:27,196  INFO      Loaded 18 power profiles
+2026-12-04 13:34:27,201  INFO      Chroma port map: ['C1', 'C2', 'A1', 'A2']
+2026-12-04 13:34:27,711  WARNING   WT310 not found or failed to connect, Pi/PF will be empty: WT310 not found. Checked USB TMC: ['/dev/usbtmc0'], RS-232: ['/dev/ttyUSB0', '/dev/ttyUSB1']
+2026-12-04 13:34:27,712  DEBUG     WT310 error details: RuntimeError

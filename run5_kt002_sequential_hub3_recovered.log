@@ -1,0 +1,83 @@
+================ RUN 1 ================
+======================================================================
+Four KT002 Sequential PDO Test
+======================================================================
+
+CONNECT KT002_A
+CONNECTED KT002_A
+SET 5V START KT002_A
+CALL register_lua_miso()
+REGISTER_MISO_PACKET = a50400000001100100105a
+REGISTER_MISO_CALLER_ID = 1
+REGISTER_MISO_ATTEMPT = 1/2
+REGISTER HEADER=0x80010003 caller_id=32769 type=0 raw=a50400000003000180825a
+REGISTER_MISO_ACK RECEIVED ON ATTEMPT 1
+REGISTER_MISO OK
+DRAIN INPUT START
+DRAIN INPUT DONE
+LUA_MOSI_PACKET = a51c000000011f01000000050050445f3556000000000000000000000000000000325a
+LUA_MOSI WRITE START
+CLOSE KT002_A
+CLOSED KT002_A
+Traceback (most recent call last):
+  File "/home/pi/Documents/github/DoE6/drivers/kt002/transport.py", line 322, in write
+    written = self._device.write(
+        self.EP_OUT,
+        packet,
+        timeout=timeout_ms,
+    )
+  File "/home/pi/Documents/github/DoE6/.venv/lib/python3.13/site-packages/usb/core.py", line 1003, in write
+    return fn(
+            self._ctx.handle,
+    ...<3 lines>...
+            self.__get_timeout(timeout)
+        )
+  File "/home/pi/Documents/github/DoE6/.venv/lib/python3.13/site-packages/usb/backend/libusb1.py", line 841, in bulk_write
+    return self.__write(self.lib.libusb_bulk_transfer,
+           ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+                        dev_handle,
+                        ^^^^^^^^^^^
+    ...<2 lines>...
+                        data,
+                        ^^^^^
+                        timeout)
+                        ^^^^^^^^
+  File "/home/pi/Documents/github/DoE6/.venv/lib/python3.13/site-packages/usb/backend/libusb1.py", line 942, in __write
+    _check(retval)
+    ~~~~~~^^^^^^^^
+  File "/home/pi/Documents/github/DoE6/.venv/lib/python3.13/site-packages/usb/backend/libusb1.py", line 602, in _check
+    raise USBTimeoutError(_strerror(ret), ret, _libusb_errno[ret])
+usb.core.USBTimeoutError: [Errno 110] Operation timed out
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "<frozen runpy>", line 198, in _run_module_as_main
+  File "<frozen runpy>", line 88, in _run_code
+  File "/home/pi/Documents/github/DoE6/tests/test_four_kt002_sequential_pdo.py", line 96, in <module>
+    main()
+    ~~~~^^
+  File "/home/pi/Documents/github/DoE6/tests/test_four_kt002_sequential_pdo.py", line 54, in main
+    result = controller.set_voltage_result(5)
+  File "/home/pi/Documents/github/DoE6/drivers/kt002/controller.py", line 585, in set_voltage_result
+    result = self.send_command_result(
+        command,
+    ...<4 lines>...
+        timeout=timeout,
+    )
+  File "/home/pi/Documents/github/DoE6/drivers/kt002/controller.py", line 487, in send_command_result
+    line = self._send_command_wait_line(
+        command,
+        accept=accept,
+        timeout=timeout,
+    )
+  File "/home/pi/Documents/github/DoE6/drivers/kt002/controller.py", line 402, in _send_command_wait_line
+    self._transport.write(packet)
+    ~~~~~~~~~~~~~~~~~~~~~^^^^^^^^
+  File "/home/pi/Documents/github/DoE6/drivers/kt002/transport.py", line 328, in write
+    raise KT002USBError(
+        f"KT002 USB write failed: {exc}"
+    ) from exc
+drivers.kt002.exceptions.KT002USBError: KT002 USB write failed: [Errno 110] Operation timed out
+RUN 1 EXIT CODE: 1
+STOP AFTER RUN 1

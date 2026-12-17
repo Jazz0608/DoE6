@@ -1,0 +1,179 @@
+power_profiles:
+- name: PD100
+  protocol: PD
+  max_power: 100.0
+  pdo_list:
+  - voltage: 5.0
+    current: 3.0
+  - voltage: 9.0
+    current: 3.0
+  - voltage: 12.0
+    current: 3.0
+  - voltage: 15.0
+    current: 3.0
+  - voltage: 20.0
+    current: 5.0
+- name: PD65
+  protocol: PD
+  max_power: 65.0
+  pdo_list:
+  - voltage: 5.0
+    current: 3.0
+  - voltage: 9.0
+    current: 3.0
+  - voltage: 12.0
+    current: 3.0
+  - voltage: 15.0
+    current: 3.0
+  - voltage: 20.0
+    current: 3.25
+- name: PD45
+  protocol: PD
+  max_power: 45.0
+  pdo_list:
+  - voltage: 5.0
+    current: 3.0
+  - voltage: 9.0
+    current: 3.0
+  - voltage: 12.0
+    current: 3.0
+  - voltage: 15.0
+    current: 3.0
+  - voltage: 20.0
+    current: 2.25
+- name: PD30
+  protocol: PD
+  max_power: 30.0
+  pdo_list:
+  - voltage: 5.0
+    current: 3.0
+  - voltage: 9.0
+    current: 3.0
+  - voltage: 12.0
+    current: 2.5
+  - voltage: 15.0
+    current: 2.0
+  - voltage: 20.0
+    current: 1.5
+- name: QC24
+  protocol: QC
+  max_power: 24.0
+  pdo_list:
+  - voltage: 5.0
+    current: 3.0
+  - voltage: 9.0
+    current: 2.6
+  - voltage: 12.0
+    current: 2.0
+  - voltage: 20.0
+    current: 1.2
+- name: QC18(12v)
+  protocol: QC
+  max_power: 18.0
+  pdo_list:
+  - voltage: 5.0
+    current: 3.0
+  - voltage: 9.0
+    current: 2.0
+  - voltage: 12.0
+    current: 1.5
+- name: BC15
+  protocol: BC1.2
+  max_power: 15.0
+  pdo_list:
+  - voltage: 5.0
+    current: 3.0
+- name: PD20
+  protocol: PD
+  max_power: 20.0
+  pdo_list:
+  - voltage: 5.0
+    current: 3.0
+  - voltage: 9.0
+    current: 2.22
+  - voltage: 12.0
+    current: 1.67
+- name: QC18(9v)
+  protocol: QC
+  max_power: 18.0
+  pdo_list:
+  - voltage: 5.0
+    current: 3.0
+  - voltage: 9.0
+    current: 2.0
+- name: QC10
+  protocol: QC
+  max_power: 10.0
+  pdo_list:
+  - voltage: 5.0
+    current: 2.0
+- name: QC22.5
+  protocol: QC
+  max_power: 22.5
+  pdo_list:
+  - voltage: 5.0
+    current: 3.0
+  - voltage: 9.0
+    current: 2.5
+  - voltage: 12.0
+    current: 1.87
+  - voltage: 20.0
+    current: 1.12
+- name: QC30
+  protocol: QC
+  max_power: 30.0
+  pdo_list:
+  - voltage: 5.0
+    current: 3.0
+  - voltage: 9.0
+    current: 3.0
+  - voltage: 12.0
+    current: 2.5
+  - voltage: 20.0
+    current: 1.5
+- name: BC12
+  protocol: BC1.2
+  max_power: 12.0
+  pdo_list:
+  - voltage: 5.0
+    current: 2.4
+- name: BC17
+  protocol: BC1.2
+  max_power: 17.0
+  pdo_list:
+  - voltage: 5.0
+    current: 3.4
+- name: PD70
+  protocol: PD
+  max_power: 70.0
+  pdo_list:
+  - voltage: 5.0
+    current: 3.0
+  - voltage: 9.0
+    current: 3.0
+  - voltage: 12.0
+    current: 3.0
+  - voltage: 15.0
+    current: 3.0
+  - voltage: 20.0
+    current: 3.5
+- name: PD60
+  protocol: PD
+  max_power: 60.0
+  pdo_list:
+  - voltage: 5.0
+    current: 3.0
+  - voltage: 9.0
+    current: 3.0
+  - voltage: 12.0
+    current: 3.0
+  - voltage: 15.0
+    current: 3.0
+  - voltage: 20.0
+    current: 3.0
+- name: BC5v1.5A
+  protocol: BC1.2
+  max_power: 7.5
+  pdo_list:
+  - voltage: 5.0
+    current: 1.5

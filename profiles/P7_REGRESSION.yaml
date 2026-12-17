@@ -1,0 +1,45 @@
+product_name: P7_REGRESSION
+total_power: 100
+ports:
+- port_name: C1
+  protocol: PD
+  max_power: 100
+  profile: PD100
+  device: KT002_A
+
+- port_name: C2
+  protocol: PD
+  max_power: 100
+  profile: PD100
+  device: KT002_B
+
+- port_name: A1
+  protocol: BC1.2
+  max_power: 12
+  profile: BC12
+  device: KT002_A
+scenarios:
+- C1
+- C2
+- A1
+- C1+C2
+- C1+A1
+- C2+A1
+- C1+C2+A1
+allocations:
+  C1+A1:
+  - name: 70+12
+    ports:
+      C1: 70
+      A1: 12
+  C1+C2+A1:
+  - name: 60+20+12
+    ports:
+      C1: 60
+      C2: 20
+      A1: 12
+  - name: 20+60+12
+    ports:
+      C1: 20
+      C2: 60
+      A1: 12

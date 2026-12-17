@@ -1,0 +1,107 @@
+2026-12-04 18:19:35,983  INFO      Log file: /home/pi/Documents/github/DoE6/logs/execution_20261204_181935.log
+2026-12-04 18:19:36,033  INFO      Loaded 18 power profiles
+2026-12-04 18:19:36,038  INFO      Chroma port map: ['C3', 'A1', 'C1', 'C2']
+2026-12-04 18:19:36,539  WARNING   WT310 not found or failed to connect, Pi/PF will be empty: WT310 not found. Checked USB TMC: ['/dev/usbtmc0'], RS-232: ['/dev/ttyUSB0', '/dev/ttyUSB2']
+2026-12-04 18:19:36,539  DEBUG     WT310 error details: RuntimeError
+2026-12-04 18:20:11,187  INFO      execute_by_name: scenario=A1 allocation=BC12
+2026-12-04 18:20:11,187  INFO      ============================================================
+2026-12-04 18:20:11,188  INFO      EXECUTE START  allocation={'A1': 'BC12'}
+2026-12-04 18:20:11,188  INFO      ============================================================
+2026-12-04 18:20:11,188  INFO      Pre-cleanup: closing any existing connections...
+2026-12-04 18:20:11,189  INFO      CHROMA DISCONNECTED /dev/ttyUSB0
+2026-12-04 18:20:12,189  INFO      CHROMA DISCONNECTED /dev/ttyUSB2
+2026-12-04 18:20:14,690  INFO      Waiting for serial ports to fully release (15s)...
+2026-12-04 18:20:29,691  INFO      Ports: ['A1'] | Combinations: 1
+2026-12-04 18:20:29,691  INFO      Building fresh controllers (after cleanup delay)...
+2026-12-04 18:20:31,692  INFO      Built 4 controllers
+2026-12-04 18:20:31,692  INFO      Extra cleanup delay for Lua state (15s)...
+2026-12-04 18:20:46,693  INFO      Waiting for device reset (5s)...
+2026-12-04 18:20:51,694  INFO      KT002 CONNECT KT002_A
+2026-12-04 18:21:09,023  INFO      KT002 RESET KT002_A
+2026-12-04 18:21:18,277  INFO      KT002 DRAIN KT002_A
+2026-12-04 18:21:19,827  INFO      KT002 LUA REGISTERED KT002_A
+2026-12-04 18:21:19,828  INFO      KT002 CONNECTED KT002_A
+2026-12-04 18:21:19,828  INFO      KT002 CONNECT KT002_D
+2026-12-04 18:21:39,806  INFO      KT002 RESET KT002_D
+2026-12-04 18:21:49,009  INFO      KT002 DRAIN KT002_D
+2026-12-04 18:21:49,509  INFO      KT002 LUA REGISTERED KT002_D
+2026-12-04 18:21:49,510  INFO      KT002 CONNECTED KT002_D
+2026-12-04 18:21:49,511  INFO      KT002 CONNECT KT002_C
+2026-12-04 18:22:06,198  INFO      KT002 RESET KT002_C
+2026-12-04 18:22:15,652  INFO      KT002 DRAIN KT002_C
+2026-12-04 18:22:17,202  INFO      KT002 LUA REGISTERED KT002_C
+2026-12-04 18:22:17,203  INFO      KT002 CONNECTED KT002_C
+2026-12-04 18:22:17,204  INFO      KT002 CONNECT KT002_B
+2026-12-04 18:22:37,436  INFO      KT002 RESET KT002_B
+2026-12-04 18:22:45,489  INFO      KT002 DRAIN KT002_B
+2026-12-04 18:22:47,039  INFO      KT002 LUA REGISTERED KT002_B
+2026-12-04 18:22:47,039  INFO      KT002 CONNECTED KT002_B
+2026-12-04 18:22:48,040  INFO      CHROMA CONNECT /dev/ttyUSB0
+2026-12-04 18:22:48,048  INFO      CHROMA CONNECTED /dev/ttyUSB0
+2026-12-04 18:22:48,048  INFO      CHROMA CONNECT /dev/ttyUSB2
+2026-12-04 18:22:48,058  INFO      CHROMA CONNECTED /dev/ttyUSB2
+2026-12-04 18:22:48,059  INFO      COMBO [1/1]: A1 5V/2.4A
+2026-12-04 18:22:59,576  WARNING     A1 5V attempt 1 failed: Timed out waiting for Source Capabilities, retrying...
+2026-12-04 18:23:03,087  WARNING     A1 5V attempt 2 failed: KT002 Lua controller reported an error: ERROR:LERROR:LUA:0:/lua/user/onBoot_261118.lua:235: fastChgTrig is alrUA:0:/lua/user/onBoot_261118.lua:235: fastChgTrig is already open., retrying...
+2026-12-04 18:23:06,548  WARNING     A1 5V attempt 3 failed: 0:/lua/user/onBoot_261118.lua:235: fastChgTrig is already open., retrying...
+2026-12-04 18:23:10,109  ERROR       A1 ERROR 5V: all 4 attempts failed: 0:/lua/user/onBoot_261118.lua:235: fastChgTrig is alrERROR:LUA:0:/lua/user/onBoot_261118.lua:235: fastChgTrig is already open.
+2026-12-04 18:23:10,412  INFO      CHROMA DISCONNECTED /dev/ttyUSB0
+2026-12-04 18:23:11,438  INFO      CHROMA DISCONNECTED /dev/ttyUSB2
+2026-12-04 18:23:17,439  INFO      KT002 CLOSED KT002_A
+2026-12-04 18:23:24,440  INFO      KT002 CLOSED KT002_D
+2026-12-04 18:23:31,442  INFO      KT002 CLOSED KT002_C
+2026-12-04 18:23:38,442  INFO      KT002 CLOSED KT002_B
+2026-12-04 18:23:40,443  INFO      EXECUTE END
+2026-12-04 18:23:40,445  INFO      CSV report: /home/pi/Documents/github/DoE6/reports/20261204_182340_A1_BC12.csv
+2026-12-04 18:23:40,563  INFO      Excel report: /home/pi/Documents/github/DoE6/reports/20261204_182340_A1_BC12.xlsx
+2026-12-04 18:24:27,903  INFO      execute_by_name: scenario=A1 allocation=BC12
+2026-12-04 18:24:27,903  INFO      ============================================================
+2026-12-04 18:24:27,904  INFO      EXECUTE START  allocation={'A1': 'BC12'}
+2026-12-04 18:24:27,904  INFO      ============================================================
+2026-12-04 18:24:27,904  INFO      Pre-cleanup: closing any existing connections...
+2026-12-04 18:24:27,904  INFO      CHROMA DISCONNECTED /dev/ttyUSB0
+2026-12-04 18:24:28,905  INFO      CHROMA DISCONNECTED /dev/ttyUSB2
+2026-12-04 18:24:31,406  INFO      Waiting for serial ports to fully release (15s)...
+2026-12-04 18:24:46,406  INFO      Ports: ['A1'] | Combinations: 1
+2026-12-04 18:24:46,407  INFO      Building fresh controllers (after cleanup delay)...
+2026-12-04 18:24:48,407  INFO      Built 4 controllers
+2026-12-04 18:24:48,407  INFO      Extra cleanup delay for Lua state (15s)...
+2026-12-04 18:25:03,408  INFO      Waiting for device reset (5s)...
+2026-12-04 18:25:08,408  INFO      KT002 CONNECT KT002_A
+2026-12-04 18:25:28,339  INFO      KT002 RESET KT002_A
+2026-12-04 18:25:37,592  INFO      KT002 DRAIN KT002_A
+2026-12-04 18:25:39,142  INFO      KT002 LUA REGISTERED KT002_A
+2026-12-04 18:25:39,143  INFO      KT002 CONNECTED KT002_A
+2026-12-04 18:25:39,143  INFO      KT002 CONNECT KT002_D
+2026-12-04 18:25:46,415  INFO      KT002 RESET KT002_D
+2026-12-04 18:25:48,669  INFO      KT002 DRAIN KT002_D
+2026-12-04 18:25:48,722  INFO      KT002 LUA REGISTERED KT002_D
+2026-12-04 18:25:48,722  INFO      KT002 CONNECTED KT002_D
+2026-12-04 18:25:48,722  INFO      KT002 CONNECT KT002_C
+2026-12-04 18:26:07,449  INFO      KT002 RESET KT002_C
+2026-12-04 18:26:16,702  INFO      KT002 DRAIN KT002_C
+2026-12-04 18:26:18,253  INFO      KT002 LUA REGISTERED KT002_C
+2026-12-04 18:26:18,254  INFO      KT002 CONNECTED KT002_C
+2026-12-04 18:26:18,256  INFO      KT002 CONNECT KT002_B
+2026-12-04 18:26:36,892  INFO      KT002 RESET KT002_B
+2026-12-04 18:26:46,095  INFO      KT002 DRAIN KT002_B
+2026-12-04 18:26:47,646  INFO      KT002 LUA REGISTERED KT002_B
+2026-12-04 18:26:47,646  INFO      KT002 CONNECTED KT002_B
+2026-12-04 18:26:48,647  INFO      CHROMA CONNECT /dev/ttyUSB0
+2026-12-04 18:26:48,659  INFO      CHROMA CONNECTED /dev/ttyUSB0
+2026-12-04 18:26:48,660  INFO      CHROMA CONNECT /dev/ttyUSB2
+2026-12-04 18:26:48,674  INFO      CHROMA CONNECTED /dev/ttyUSB2
+2026-12-04 18:26:48,675  INFO      COMBO [1/1]: A1 5V/2.4A
+2026-12-04 18:27:00,181  WARNING     A1 5V attempt 1 failed: Timed out waiting for Source Capabilities, retrying...
+2026-12-04 18:27:02,242  WARNING     A1 5V attempt 2 failed: 0:/lua/user/onBoot_261118.lua:235: fastChgTrig is alrERROR:LUA:0:/lua/user/onBoot_261118.lua:235: fastChgTrig is already open., retrying...
+2026-12-04 18:27:04,304  WARNING     A1 5V attempt 3 failed: 0:/lua/user/onBoot_261118.lua:235: fastChgTrig is alreaERROR:LUA:0:/lua/user/onBoot_261118.lua:235: fastChgTrig is alrdy open., retrying...
+2026-12-04 18:27:06,369  ERROR       A1 ERROR 5V: all 4 attempts failed: 0:/lua/user/onBoot_261118.lua:235: fastChgTrig is alrPD initialization starting
+2026-12-04 18:27:06,669  INFO      CHROMA DISCONNECTED /dev/ttyUSB0
+2026-12-04 18:27:07,695  INFO      CHROMA DISCONNECTED /dev/ttyUSB2
+2026-12-04 18:27:13,696  INFO      KT002 CLOSED KT002_A
+2026-12-04 18:27:20,697  INFO      KT002 CLOSED KT002_D
+2026-12-04 18:27:27,698  INFO      KT002 CLOSED KT002_C
+2026-12-04 18:27:34,699  INFO      KT002 CLOSED KT002_B
+2026-12-04 18:27:36,699  INFO      EXECUTE END
+2026-12-04 18:27:36,702  INFO      CSV report: /home/pi/Documents/github/DoE6/reports/20261204_182736_A1_BC12.csv
+2026-12-04 18:27:36,817  INFO      Excel report: /home/pi/Documents/github/DoE6/reports/20261204_182736_A1_BC12.xlsx

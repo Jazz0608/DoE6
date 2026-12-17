@@ -1,0 +1,17 @@
+2026-12-08 13:39:05,945  INFO      Log file: /home/pi/Documents/github/DoE6/logs/execution_20261208_133905.log
+2026-12-08 13:39:05,990  INFO      Loaded 18 power profiles
+2026-12-08 13:39:05,994  INFO      Using fallback port /dev/ttyUSB1 for CHROMA_1
+2026-12-08 13:39:05,994  INFO      Using fallback port /dev/ttyUSB0 for CHROMA_2
+2026-12-08 13:39:05,994  INFO      Chroma port map: ['C1', 'C2', 'C3', 'A1']
+2026-12-08 13:39:06,006  INFO      WT310 connected: /dev/usbtmc0
+2026-12-08 13:39:06,007  INFO      ============================================================
+2026-12-08 13:39:06,007  INFO      EXECUTE START  allocation={'name': 'C1_A1_PD45_BC12', 'ports': ['C1', 'A1'], 'profiles': {'C1': 'PD45', 'A1': 'BC12'}, 'loads': ['25%', '50%', '75%', '100%']}
+2026-12-08 13:39:06,007  INFO      ============================================================
+2026-12-08 13:39:06,007  INFO      Pre-cleanup: closing any existing connections...
+2026-12-08 13:39:06,008  INFO      CHROMA DISCONNECTED /dev/ttyUSB1
+2026-12-08 13:39:07,008  INFO      CHROMA DISCONNECTED /dev/ttyUSB0
+2026-12-08 13:39:09,009  INFO      WT310 DISCONNECTED
+2026-12-08 13:39:09,510  INFO      Waiting for serial ports to fully release (15s)...
+2026-12-08 13:39:24,510  INFO      CHROMA DISCONNECTED /dev/ttyUSB1
+2026-12-08 13:39:25,511  INFO      CHROMA DISCONNECTED /dev/ttyUSB0
+2026-12-08 13:39:26,511  INFO      WT310 DISCONNECTED

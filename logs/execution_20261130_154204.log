@@ -1,0 +1,460 @@
+2026-11-30 15:42:04,150  INFO      Log file: /home/pi/Documents/github/DoE6/logs/execution_20261130_154204.log
+2026-11-30 15:42:04,202  INFO      Loaded 20 power profiles
+2026-11-30 15:42:04,206  INFO      Chroma port map: ['C1', 'C2', 'A1', 'A2']
+2026-11-30 15:43:01,055  INFO      execute_by_name: scenario=C1+C2 allocation=PD20+PD45
+2026-11-30 15:43:01,056  INFO      ============================================================
+2026-11-30 15:43:01,058  INFO      EXECUTE START  allocation={'C1': 'PD20', 'C2': 'PD45'}
+2026-11-30 15:43:01,059  INFO      ============================================================
+2026-11-30 15:43:01,059  INFO      Ports: ['C1', 'C2'] | Combinations: 15
+2026-11-30 15:43:01,060  INFO      KT002 CONNECT KT002_A
+2026-11-30 15:43:01,196  INFO      KT002 CONNECTED KT002_A
+2026-11-30 15:43:01,197  INFO      KT002 CONNECT KT002_D
+2026-11-30 15:43:01,322  INFO      KT002 CONNECTED KT002_D
+2026-11-30 15:43:01,322  INFO      KT002 CONNECT KT002_C
+2026-11-30 15:43:01,448  INFO      KT002 CONNECTED KT002_C
+2026-11-30 15:43:01,449  INFO      KT002 CONNECT KT002_B
+2026-11-30 15:43:01,582  INFO      KT002 CONNECTED KT002_B
+2026-11-30 15:43:01,583  INFO      CHROMA CONNECT /dev/ttyUSB0
+2026-11-30 15:43:01,592  INFO      CHROMA CONNECTED /dev/ttyUSB0
+2026-11-30 15:43:01,592  INFO      CHROMA CONNECT /dev/ttyUSB1
+2026-11-30 15:43:01,601  INFO      CHROMA CONNECTED /dev/ttyUSB1
+2026-11-30 15:43:01,602  INFO      COMBO [1/15]: C1 5V/3.0A + C2 5V/3.0A
+2026-11-30 15:43:11,634  INFO        C1 KT002 OK: 5.096V  PDO=0
+2026-11-30 15:43:43,439  WARNING     C2 5V attempt 1 failed: No accepted Lua MISO result for 'PD_5V' before timeout, retrying...
+2026-11-30 15:43:48,071  INFO        C2 KT002 OK: 5.100V  PDO=0 (retry 1)
+2026-11-30 15:43:48,372  INFO        C1 CH1 check #1: 5.111V (expect 4.2~5.8V)
+2026-11-30 15:43:48,673  INFO        C2 CH3 check #1: 5.109V (expect 4.2~5.8V)
+2026-11-30 15:43:48,673  INFO        LOAD 100%
+2026-11-30 15:43:48,674  INFO        CH1 load_on (100%)
+2026-11-30 15:43:49,174  INFO        CH3 load_on (100%)
+2026-11-30 15:43:50,775  INFO        C1 CH1 100%: 4.817V / 3.003A
+2026-11-30 15:43:51,376  INFO        C2 CH3 100%: 4.386V / 3.008A
+2026-11-30 15:43:51,878  INFO        LOAD 75%
+2026-11-30 15:43:51,879  INFO        CH1 load_on (75%)
+2026-11-30 15:43:52,379  INFO        CH3 load_on (75%)
+2026-11-30 15:43:53,981  INFO        C1 CH1 75%: 4.891V / 2.256A
+2026-11-30 15:43:54,582  INFO        C2 CH3 75%: 4.572V / 2.256A
+2026-11-30 15:43:55,084  INFO        LOAD 50%
+2026-11-30 15:43:55,085  INFO        CH1 load_on (50%)
+2026-11-30 15:43:55,585  INFO        CH3 load_on (50%)
+2026-11-30 15:43:57,186  INFO        C1 CH1 50%: 4.965V / 1.504A
+2026-11-30 15:43:57,787  INFO        C2 CH3 50%: 4.751V / 1.504A
+2026-11-30 15:43:58,289  INFO        LOAD 25%
+2026-11-30 15:43:58,291  INFO        CH1 load_on (25%)
+2026-11-30 15:43:58,792  INFO        CH3 load_on (25%)
+2026-11-30 15:44:00,393  INFO        C1 CH1 25%: 5.031V / 0.752A
+2026-11-30 15:44:00,994  INFO        C2 CH3 25%: 4.928V / 0.753A
+2026-11-30 15:44:02,497  INFO      COMBO [2/15]: C1 5V/3.0A + C2 9V/3.0A
+2026-11-30 15:44:05,121  INFO        C1 KT002 OK: 5.094V  PDO=0
+2026-11-30 15:44:36,575  WARNING     C2 9V attempt 1 failed: No accepted Lua MISO result for 'PD_9V' before timeout, retrying...
+2026-11-30 15:44:40,565  INFO        C2 KT002 OK: 8.901V  PDO=1 (retry 1)
+2026-11-30 15:44:40,866  INFO        C1 CH1 check #1: 5.110V (expect 4.2~5.8V)
+2026-11-30 15:44:41,167  INFO        C2 CH3 check #1: 5.110V (expect 7.7~10.3V)
+2026-11-30 15:44:41,767  INFO        C2 CH3 check #2: 5.109V (expect 7.7~10.3V)
+2026-11-30 15:44:42,368  INFO        C2 CH3 check #3: 5.110V (expect 7.7~10.3V)
+2026-11-30 15:44:42,969  INFO        C2 CH3 check #4: 5.112V (expect 7.7~10.3V)
+2026-11-30 15:44:43,570  INFO        C2 CH3 check #5: 5.111V (expect 7.7~10.3V)
+2026-11-30 15:44:44,171  INFO        C2 CH3 check #6: 5.109V (expect 7.7~10.3V)
+2026-11-30 15:44:44,772  INFO        C2 CH3 check #7: 5.109V (expect 7.7~10.3V)
+2026-11-30 15:44:45,372  INFO        C2 CH3 check #8: 5.106V (expect 7.7~10.3V)
+2026-11-30 15:44:45,973  INFO        C2 CH3 check #9: 5.110V (expect 7.7~10.3V)
+2026-11-30 15:44:46,574  INFO        C2 CH3 check #10: 5.110V (expect 7.7~10.3V)
+2026-11-30 15:44:46,875  WARNING     C2 CH3 voltage not stable, skip
+2026-11-30 15:44:46,875  INFO        LOAD 100%
+2026-11-30 15:44:46,875  INFO        CH1 load_on (100%)
+2026-11-30 15:44:48,477  INFO        C1 CH1 100%: 4.820V / 3.005A
+2026-11-30 15:44:48,979  INFO        LOAD 75%
+2026-11-30 15:44:48,979  INFO        CH1 load_on (75%)
+2026-11-30 15:44:50,581  INFO        C1 CH1 75%: 4.893V / 2.254A
+2026-11-30 15:44:51,082  INFO        LOAD 50%
+2026-11-30 15:44:51,083  INFO        CH1 load_on (50%)
+2026-11-30 15:44:52,693  INFO        C1 CH1 50%: 4.961V / 1.503A
+2026-11-30 15:44:53,196  INFO        LOAD 25%
+2026-11-30 15:44:53,196  INFO        CH1 load_on (25%)
+2026-11-30 15:44:54,797  INFO        C1 CH1 25%: 5.034V / 0.757A
+2026-11-30 15:44:56,300  INFO      COMBO [3/15]: C1 5V/3.0A + C2 12V/3.0A
+2026-11-30 15:44:58,974  INFO        C1 KT002 OK: 5.088V  PDO=0
+2026-11-30 15:45:01,578  INFO        C2 KT002 OK: 11.889V  PDO=2
+2026-11-30 15:45:01,879  INFO        C1 CH1 check #1: 5.112V (expect 4.2~5.8V)
+2026-11-30 15:45:02,180  INFO        C2 CH3 check #1: 5.105V (expect 10.2~13.8V)
+2026-11-30 15:45:02,780  INFO        C2 CH3 check #2: 5.110V (expect 10.2~13.8V)
+2026-11-30 15:45:03,381  INFO        C2 CH3 check #3: 5.111V (expect 10.2~13.8V)
+2026-11-30 15:45:03,982  INFO        C2 CH3 check #4: 5.106V (expect 10.2~13.8V)
+2026-11-30 15:45:04,583  INFO        C2 CH3 check #5: 5.111V (expect 10.2~13.8V)
+2026-11-30 15:45:05,184  INFO        C2 CH3 check #6: 5.110V (expect 10.2~13.8V)
+2026-11-30 15:45:05,785  INFO        C2 CH3 check #7: 5.111V (expect 10.2~13.8V)
+2026-11-30 15:45:06,386  INFO        C2 CH3 check #8: 5.109V (expect 10.2~13.8V)
+2026-11-30 15:45:06,987  INFO        C2 CH3 check #9: 5.104V (expect 10.2~13.8V)
+2026-11-30 15:45:07,587  INFO        C2 CH3 check #10: 5.106V (expect 10.2~13.8V)
+2026-11-30 15:45:07,888  WARNING     C2 CH3 voltage not stable, skip
+2026-11-30 15:45:07,888  INFO        LOAD 100%
+2026-11-30 15:45:07,889  INFO        CH1 load_on (100%)
+2026-11-30 15:45:09,490  INFO        C1 CH1 100%: 4.819V / 3.005A
+2026-11-30 15:45:09,991  INFO        LOAD 75%
+2026-11-30 15:45:09,992  INFO        CH1 load_on (75%)
+2026-11-30 15:45:11,593  INFO        C1 CH1 75%: 4.891V / 2.253A
+2026-11-30 15:45:12,095  INFO        LOAD 50%
+2026-11-30 15:45:12,096  INFO        CH1 load_on (50%)
+2026-11-30 15:45:13,697  INFO        C1 CH1 50%: 4.963V / 1.503A
+2026-11-30 15:45:14,199  INFO        LOAD 25%
+2026-11-30 15:45:14,199  INFO        CH1 load_on (25%)
+2026-11-30 15:45:15,801  INFO        C1 CH1 25%: 5.034V / 0.754A
+2026-11-30 15:45:17,306  INFO      COMBO [4/15]: C1 5V/3.0A + C2 15V/3.0A
+2026-11-30 15:45:19,177  INFO        C1 KT002 OK: 5.102V  PDO=0
+2026-11-30 15:45:50,630  WARNING     C2 15V attempt 1 failed: No accepted Lua MISO result for 'PD_15V' before timeout, retrying...
+2026-11-30 15:45:55,274  INFO        C2 KT002 OK: 14.901V  PDO=3 (retry 1)
+2026-11-30 15:45:55,575  INFO        C1 CH1 check #1: 5.109V (expect 4.2~5.8V)
+2026-11-30 15:45:55,876  INFO        C2 CH3 check #1: 5.111V (expect 12.8~17.2V)
+2026-11-30 15:45:56,476  INFO        C2 CH3 check #2: 5.111V (expect 12.8~17.2V)
+2026-11-30 15:45:57,077  INFO        C2 CH3 check #3: 5.111V (expect 12.8~17.2V)
+2026-11-30 15:45:57,678  INFO        C2 CH3 check #4: 5.110V (expect 12.8~17.2V)
+2026-11-30 15:45:58,279  INFO        C2 CH3 check #5: 5.109V (expect 12.8~17.2V)
+2026-11-30 15:45:58,879  INFO        C2 CH3 check #6: 5.106V (expect 12.8~17.2V)
+2026-11-30 15:45:59,480  INFO        C2 CH3 check #7: 5.106V (expect 12.8~17.2V)
+2026-11-30 15:46:00,081  INFO        C2 CH3 check #8: 5.110V (expect 12.8~17.2V)
+2026-11-30 15:46:00,682  INFO        C2 CH3 check #9: 5.109V (expect 12.8~17.2V)
+2026-11-30 15:46:01,283  INFO        C2 CH3 check #10: 5.111V (expect 12.8~17.2V)
+2026-11-30 15:46:01,584  WARNING     C2 CH3 voltage not stable, skip
+2026-11-30 15:46:01,584  INFO        LOAD 100%
+2026-11-30 15:46:01,584  INFO        CH1 load_on (100%)
+2026-11-30 15:46:03,186  INFO        C1 CH1 100%: 4.820V / 3.005A
+2026-11-30 15:46:03,689  INFO        LOAD 75%
+2026-11-30 15:46:03,690  INFO        CH1 load_on (75%)
+2026-11-30 15:46:05,291  INFO        C1 CH1 75%: 4.891V / 2.256A
+2026-11-30 15:46:05,796  INFO        LOAD 50%
+2026-11-30 15:46:05,797  INFO        CH1 load_on (50%)
+2026-11-30 15:46:07,398  INFO        C1 CH1 50%: 4.963V / 1.504A
+2026-11-30 15:46:07,901  INFO        LOAD 25%
+2026-11-30 15:46:07,901  INFO        CH1 load_on (25%)
+2026-11-30 15:46:09,502  INFO        C1 CH1 25%: 5.032V / 0.754A
+2026-11-30 15:46:11,004  INFO      COMBO [5/15]: C1 5V/3.0A + C2 20V/2.25A
+2026-11-30 15:46:42,466  WARNING     C1 5V attempt 1 failed: No accepted Lua MISO result for 'PD_5V' before timeout, retrying...
+2026-11-30 15:46:45,685  INFO        C1 KT002 OK: 5.091V  PDO=0 (retry 1)
+2026-11-30 15:46:48,317  INFO        C2 KT002 OK: 20.032V  PDO=4
+2026-11-30 15:46:48,618  INFO        C1 CH1 check #1: 5.110V (expect 4.2~5.8V)
+2026-11-30 15:46:48,919  INFO        C2 CH3 check #1: 5.109V (expect 17.0~23.0V)
+2026-11-30 15:46:49,520  INFO        C2 CH3 check #2: 5.109V (expect 17.0~23.0V)
+2026-11-30 15:46:50,121  INFO        C2 CH3 check #3: 5.110V (expect 17.0~23.0V)
+2026-11-30 15:46:50,722  INFO        C2 CH3 check #4: 5.110V (expect 17.0~23.0V)
+2026-11-30 15:46:51,323  INFO        C2 CH3 check #5: 5.111V (expect 17.0~23.0V)
+2026-11-30 15:46:51,924  INFO        C2 CH3 check #6: 5.109V (expect 17.0~23.0V)
+2026-11-30 15:46:52,524  INFO        C2 CH3 check #7: 5.104V (expect 17.0~23.0V)
+2026-11-30 15:46:53,125  INFO        C2 CH3 check #8: 5.109V (expect 17.0~23.0V)
+2026-11-30 15:46:53,726  INFO        C2 CH3 check #9: 5.111V (expect 17.0~23.0V)
+2026-11-30 15:46:54,327  INFO        C2 CH3 check #10: 5.110V (expect 17.0~23.0V)
+2026-11-30 15:46:54,627  WARNING     C2 CH3 voltage not stable, skip
+2026-11-30 15:46:54,628  INFO        LOAD 100%
+2026-11-30 15:46:54,628  INFO        CH1 load_on (100%)
+2026-11-30 15:46:56,229  INFO        C1 CH1 100%: 4.820V / 3.004A
+2026-11-30 15:46:56,732  INFO        LOAD 75%
+2026-11-30 15:46:56,732  INFO        CH1 load_on (75%)
+2026-11-30 15:46:58,333  INFO        C1 CH1 75%: 4.895V / 2.254A
+2026-11-30 15:46:58,836  INFO        LOAD 50%
+2026-11-30 15:46:58,836  INFO        CH1 load_on (50%)
+2026-11-30 15:47:00,438  INFO        C1 CH1 50%: 4.964V / 1.505A
+2026-11-30 15:47:00,939  INFO        LOAD 25%
+2026-11-30 15:47:00,940  INFO        CH1 load_on (25%)
+2026-11-30 15:47:02,541  INFO        C1 CH1 25%: 5.035V / 0.753A
+2026-11-30 15:47:04,045  INFO      COMBO [6/15]: C1 9V/2.22A + C2 5V/3.0A
+2026-11-30 15:47:06,716  INFO        C1 KT002 OK: 9.094V  PDO=1
+2026-11-30 15:47:36,819  WARNING     C2 5V attempt 1 failed: No accepted Lua MISO result for 'PD_5V' before timeout, retrying...
+2026-11-30 15:48:10,273  WARNING     C2 5V attempt 2 failed: No accepted Lua MISO result for 'PD_5V' before timeout, retrying...
+2026-11-30 15:48:14,904  INFO        C2 KT002 OK: 5.106V  PDO=0 (retry 2)
+2026-11-30 15:48:15,205  INFO        C1 CH1 check #1: 5.112V (expect 7.7~10.3V)
+2026-11-30 15:48:15,806  INFO        C1 CH1 check #2: 5.110V (expect 7.7~10.3V)
+2026-11-30 15:48:16,407  INFO        C1 CH1 check #3: 5.111V (expect 7.7~10.3V)
+2026-11-30 15:48:17,008  INFO        C1 CH1 check #4: 5.114V (expect 7.7~10.3V)
+2026-11-30 15:48:17,609  INFO        C1 CH1 check #5: 5.114V (expect 7.7~10.3V)
+2026-11-30 15:48:18,210  INFO        C1 CH1 check #6: 5.109V (expect 7.7~10.3V)
+2026-11-30 15:48:18,811  INFO        C1 CH1 check #7: 5.111V (expect 7.7~10.3V)
+2026-11-30 15:48:19,412  INFO        C1 CH1 check #8: 5.109V (expect 7.7~10.3V)
+2026-11-30 15:48:20,013  INFO        C1 CH1 check #9: 5.110V (expect 7.7~10.3V)
+2026-11-30 15:48:20,613  INFO        C1 CH1 check #10: 5.109V (expect 7.7~10.3V)
+2026-11-30 15:48:20,914  WARNING     C1 CH1 voltage not stable, skip
+2026-11-30 15:48:21,215  INFO        C2 CH3 check #1: 5.111V (expect 4.2~5.8V)
+2026-11-30 15:48:21,215  INFO        LOAD 100%
+2026-11-30 15:48:21,215  INFO        CH3 load_on (100%)
+2026-11-30 15:48:22,816  INFO        C2 CH3 100%: 4.404V / 3.007A
+2026-11-30 15:48:23,319  INFO        LOAD 75%
+2026-11-30 15:48:23,320  INFO        CH3 load_on (75%)
+2026-11-30 15:48:24,922  INFO        C2 CH3 75%: 4.576V / 2.257A
+2026-11-30 15:48:25,425  INFO        LOAD 50%
+2026-11-30 15:48:25,426  INFO        CH3 load_on (50%)
+2026-11-30 15:48:27,027  INFO        C2 CH3 50%: 4.755V / 1.504A
+2026-11-30 15:48:27,530  INFO        LOAD 25%
+2026-11-30 15:48:27,531  INFO        CH3 load_on (25%)
+2026-11-30 15:48:29,133  INFO        C2 CH3 25%: 4.933V / 0.751A
+2026-11-30 15:48:30,636  INFO      COMBO [7/15]: C1 9V/2.22A + C2 9V/3.0A
+2026-11-30 15:48:33,261  INFO        C1 KT002 OK: 9.084V  PDO=1
+2026-11-30 15:48:35,872  INFO        C2 KT002 OK: 8.898V  PDO=1
+2026-11-30 15:48:36,173  INFO        C1 CH1 check #1: 5.110V (expect 7.7~10.3V)
+2026-11-30 15:48:36,774  INFO        C1 CH1 check #2: 5.117V (expect 7.7~10.3V)
+2026-11-30 15:48:37,375  INFO        C1 CH1 check #3: 5.111V (expect 7.7~10.3V)
+2026-11-30 15:48:37,976  INFO        C1 CH1 check #4: 5.109V (expect 7.7~10.3V)
+2026-11-30 15:48:38,577  INFO        C1 CH1 check #5: 5.112V (expect 7.7~10.3V)
+2026-11-30 15:48:39,177  INFO        C1 CH1 check #6: 5.110V (expect 7.7~10.3V)
+2026-11-30 15:48:39,778  INFO        C1 CH1 check #7: 5.110V (expect 7.7~10.3V)
+2026-11-30 15:48:40,380  INFO        C1 CH1 check #8: 5.112V (expect 7.7~10.3V)
+2026-11-30 15:48:40,981  INFO        C1 CH1 check #9: 5.114V (expect 7.7~10.3V)
+2026-11-30 15:48:41,581  INFO        C1 CH1 check #10: 5.115V (expect 7.7~10.3V)
+2026-11-30 15:48:41,882  WARNING     C1 CH1 voltage not stable, skip
+2026-11-30 15:48:42,183  INFO        C2 CH3 check #1: 5.109V (expect 7.7~10.3V)
+2026-11-30 15:48:42,784  INFO        C2 CH3 check #2: 5.110V (expect 7.7~10.3V)
+2026-11-30 15:48:43,384  INFO        C2 CH3 check #3: 5.110V (expect 7.7~10.3V)
+2026-11-30 15:48:43,985  INFO        C2 CH3 check #4: 5.109V (expect 7.7~10.3V)
+2026-11-30 15:48:44,586  INFO        C2 CH3 check #5: 5.111V (expect 7.7~10.3V)
+2026-11-30 15:48:45,187  INFO        C2 CH3 check #6: 5.112V (expect 7.7~10.3V)
+2026-11-30 15:48:45,789  INFO        C2 CH3 check #7: 5.110V (expect 7.7~10.3V)
+2026-11-30 15:48:46,390  INFO        C2 CH3 check #8: 5.110V (expect 7.7~10.3V)
+2026-11-30 15:48:46,990  INFO        C2 CH3 check #9: 5.114V (expect 7.7~10.3V)
+2026-11-30 15:48:47,591  INFO        C2 CH3 check #10: 5.110V (expect 7.7~10.3V)
+2026-11-30 15:48:47,892  WARNING     C2 CH3 voltage not stable, skip
+2026-11-30 15:48:47,892  INFO        LOAD 100%
+2026-11-30 15:48:48,894  INFO        LOAD 75%
+2026-11-30 15:48:49,897  INFO        LOAD 50%
+2026-11-30 15:48:50,900  INFO        LOAD 25%
+2026-11-30 15:48:52,905  INFO      COMBO [8/15]: C1 9V/2.22A + C2 12V/3.0A
+2026-11-30 15:48:55,579  INFO        C1 KT002 OK: 9.094V  PDO=1
+2026-11-30 15:48:56,831  INFO        C2 KT002 OK: 11.886V  PDO=2
+2026-11-30 15:48:57,133  INFO        C1 CH1 check #1: 5.111V (expect 7.7~10.3V)
+2026-11-30 15:48:57,734  INFO        C1 CH1 check #2: 5.114V (expect 7.7~10.3V)
+2026-11-30 15:48:58,335  INFO        C1 CH1 check #3: 5.114V (expect 7.7~10.3V)
+2026-11-30 15:48:58,936  INFO        C1 CH1 check #4: 5.110V (expect 7.7~10.3V)
+2026-11-30 15:48:59,536  INFO        C1 CH1 check #5: 5.111V (expect 7.7~10.3V)
+2026-11-30 15:49:00,137  INFO        C1 CH1 check #6: 5.111V (expect 7.7~10.3V)
+2026-11-30 15:49:00,738  INFO        C1 CH1 check #7: 5.115V (expect 7.7~10.3V)
+2026-11-30 15:49:01,339  INFO        C1 CH1 check #8: 5.111V (expect 7.7~10.3V)
+2026-11-30 15:49:01,940  INFO        C1 CH1 check #9: 5.110V (expect 7.7~10.3V)
+2026-11-30 15:49:02,541  INFO        C1 CH1 check #10: 5.111V (expect 7.7~10.3V)
+2026-11-30 15:49:02,842  WARNING     C1 CH1 voltage not stable, skip
+2026-11-30 15:49:03,142  INFO        C2 CH3 check #1: 5.110V (expect 10.2~13.8V)
+2026-11-30 15:49:03,743  INFO        C2 CH3 check #2: 5.111V (expect 10.2~13.8V)
+2026-11-30 15:49:04,344  INFO        C2 CH3 check #3: 5.111V (expect 10.2~13.8V)
+2026-11-30 15:49:04,945  INFO        C2 CH3 check #4: 5.106V (expect 10.2~13.8V)
+2026-11-30 15:49:05,546  INFO        C2 CH3 check #5: 5.111V (expect 10.2~13.8V)
+2026-11-30 15:49:06,146  INFO        C2 CH3 check #6: 5.106V (expect 10.2~13.8V)
+2026-11-30 15:49:06,747  INFO        C2 CH3 check #7: 5.111V (expect 10.2~13.8V)
+2026-11-30 15:49:07,348  INFO        C2 CH3 check #8: 5.109V (expect 10.2~13.8V)
+2026-11-30 15:49:07,949  INFO        C2 CH3 check #9: 5.110V (expect 10.2~13.8V)
+2026-11-30 15:49:08,550  INFO        C2 CH3 check #10: 5.110V (expect 10.2~13.8V)
+2026-11-30 15:49:08,851  WARNING     C2 CH3 voltage not stable, skip
+2026-11-30 15:49:08,851  INFO        LOAD 100%
+2026-11-30 15:49:09,854  INFO        LOAD 75%
+2026-11-30 15:49:10,856  INFO        LOAD 50%
+2026-11-30 15:49:11,858  INFO        LOAD 25%
+2026-11-30 15:49:13,861  INFO      COMBO [9/15]: C1 9V/2.22A + C2 15V/3.0A
+2026-11-30 15:49:16,486  INFO        C1 KT002 OK: 9.099V  PDO=1
+2026-11-30 15:49:19,088  INFO        C2 KT002 OK: 14.904V  PDO=3
+2026-11-30 15:49:19,389  INFO        C1 CH1 check #1: 5.110V (expect 7.7~10.3V)
+2026-11-30 15:49:19,990  INFO        C1 CH1 check #2: 5.107V (expect 7.7~10.3V)
+2026-11-30 15:49:20,591  INFO        C1 CH1 check #3: 5.109V (expect 7.7~10.3V)
+2026-11-30 15:49:21,192  INFO        C1 CH1 check #4: 5.110V (expect 7.7~10.3V)
+2026-11-30 15:49:21,792  INFO        C1 CH1 check #5: 5.111V (expect 7.7~10.3V)
+2026-11-30 15:49:22,393  INFO        C1 CH1 check #6: 5.106V (expect 7.7~10.3V)
+2026-11-30 15:49:22,994  INFO        C1 CH1 check #7: 5.111V (expect 7.7~10.3V)
+2026-11-30 15:49:23,595  INFO        C1 CH1 check #8: 5.114V (expect 7.7~10.3V)
+2026-11-30 15:49:24,196  INFO        C1 CH1 check #9: 5.110V (expect 7.7~10.3V)
+2026-11-30 15:49:24,797  INFO        C1 CH1 check #10: 5.109V (expect 7.7~10.3V)
+2026-11-30 15:49:25,098  WARNING     C1 CH1 voltage not stable, skip
+2026-11-30 15:49:25,399  INFO        C2 CH3 check #1: 5.109V (expect 12.8~17.2V)
+2026-11-30 15:49:26,000  INFO        C2 CH3 check #2: 5.112V (expect 12.8~17.2V)
+2026-11-30 15:49:26,601  INFO        C2 CH3 check #3: 5.111V (expect 12.8~17.2V)
+2026-11-30 15:49:27,201  INFO        C2 CH3 check #4: 5.112V (expect 12.8~17.2V)
+2026-11-30 15:49:27,802  INFO        C2 CH3 check #5: 5.114V (expect 12.8~17.2V)
+2026-11-30 15:49:28,403  INFO        C2 CH3 check #6: 5.111V (expect 12.8~17.2V)
+2026-11-30 15:49:29,004  INFO        C2 CH3 check #7: 5.111V (expect 12.8~17.2V)
+2026-11-30 15:49:29,605  INFO        C2 CH3 check #8: 5.110V (expect 12.8~17.2V)
+2026-11-30 15:49:30,206  INFO        C2 CH3 check #9: 5.110V (expect 12.8~17.2V)
+2026-11-30 15:49:30,807  INFO        C2 CH3 check #10: 5.110V (expect 12.8~17.2V)
+2026-11-30 15:49:31,107  WARNING     C2 CH3 voltage not stable, skip
+2026-11-30 15:49:31,108  INFO        LOAD 100%
+2026-11-30 15:49:32,111  INFO        LOAD 75%
+2026-11-30 15:49:33,113  INFO        LOAD 50%
+2026-11-30 15:49:34,115  INFO        LOAD 25%
+2026-11-30 15:49:36,118  INFO      COMBO [10/15]: C1 9V/2.22A + C2 20V/2.25A
+2026-11-30 15:50:06,322  WARNING     C1 9V attempt 1 failed: No accepted Lua MISO result for 'PD_9V' before timeout, retrying...
+2026-11-30 15:50:10,944  INFO        C1 KT002 OK: 9.094V  PDO=1 (retry 1)
+2026-11-30 15:50:13,576  INFO        C2 KT002 OK: 20.036V  PDO=4
+2026-11-30 15:50:13,878  INFO        C1 CH1 check #1: 5.110V (expect 7.7~10.3V)
+2026-11-30 15:50:14,479  INFO        C1 CH1 check #2: 5.112V (expect 7.7~10.3V)
+2026-11-30 15:50:15,080  INFO        C1 CH1 check #3: 5.105V (expect 7.7~10.3V)
+2026-11-30 15:50:15,681  INFO        C1 CH1 check #4: 5.112V (expect 7.7~10.3V)
+2026-11-30 15:50:16,281  INFO        C1 CH1 check #5: 5.115V (expect 7.7~10.3V)
+2026-11-30 15:50:16,882  INFO        C1 CH1 check #6: 5.115V (expect 7.7~10.3V)
+2026-11-30 15:50:17,483  INFO        C1 CH1 check #7: 5.110V (expect 7.7~10.3V)
+2026-11-30 15:50:18,084  INFO        C1 CH1 check #8: 5.115V (expect 7.7~10.3V)
+2026-11-30 15:50:18,685  INFO        C1 CH1 check #9: 5.112V (expect 7.7~10.3V)
+2026-11-30 15:50:19,286  INFO        C1 CH1 check #10: 5.111V (expect 7.7~10.3V)
+2026-11-30 15:50:19,586  WARNING     C1 CH1 voltage not stable, skip
+2026-11-30 15:50:19,887  INFO        C2 CH3 check #1: 5.109V (expect 17.0~23.0V)
+2026-11-30 15:50:20,488  INFO        C2 CH3 check #2: 5.110V (expect 17.0~23.0V)
+2026-11-30 15:50:21,089  INFO        C2 CH3 check #3: 5.110V (expect 17.0~23.0V)
+2026-11-30 15:50:21,690  INFO        C2 CH3 check #4: 5.114V (expect 17.0~23.0V)
+2026-11-30 15:50:22,291  INFO        C2 CH3 check #5: 5.115V (expect 17.0~23.0V)
+2026-11-30 15:50:22,891  INFO        C2 CH3 check #6: 5.111V (expect 17.0~23.0V)
+2026-11-30 15:50:23,492  INFO        C2 CH3 check #7: 5.109V (expect 17.0~23.0V)
+2026-11-30 15:50:24,093  INFO        C2 CH3 check #8: 5.105V (expect 17.0~23.0V)
+2026-11-30 15:50:24,694  INFO        C2 CH3 check #9: 5.105V (expect 17.0~23.0V)
+2026-11-30 15:50:25,295  INFO        C2 CH3 check #10: 5.109V (expect 17.0~23.0V)
+2026-11-30 15:50:25,596  WARNING     C2 CH3 voltage not stable, skip
+2026-11-30 15:50:25,596  INFO        LOAD 100%
+2026-11-30 15:50:26,599  INFO        LOAD 75%
+2026-11-30 15:50:27,603  INFO        LOAD 50%
+2026-11-30 15:50:28,606  INFO        LOAD 25%
+2026-11-30 15:50:30,610  INFO      COMBO [11/15]: C1 12V/1.67A + C2 5V/3.0A
+2026-11-30 15:50:33,239  INFO        C1 KT002 OK: 12.089V  PDO=2
+2026-11-30 15:51:04,692  WARNING     C2 5V attempt 1 failed: No accepted Lua MISO result for 'PD_5V' before timeout, retrying...
+2026-11-30 15:51:08,283  INFO        C2 KT002 OK: 5.100V  PDO=0 (retry 1)
+2026-11-30 15:51:08,583  INFO        C1 CH1 check #1: 5.112V (expect 10.2~13.8V)
+2026-11-30 15:51:09,185  INFO        C1 CH1 check #2: 5.106V (expect 10.2~13.8V)
+2026-11-30 15:51:09,786  INFO        C1 CH1 check #3: 5.115V (expect 10.2~13.8V)
+2026-11-30 15:51:10,387  INFO        C1 CH1 check #4: 5.106V (expect 10.2~13.8V)
+2026-11-30 15:51:10,987  INFO        C1 CH1 check #5: 5.111V (expect 10.2~13.8V)
+2026-11-30 15:51:11,588  INFO        C1 CH1 check #6: 5.109V (expect 10.2~13.8V)
+2026-11-30 15:51:12,189  INFO        C1 CH1 check #7: 5.106V (expect 10.2~13.8V)
+2026-11-30 15:51:12,790  INFO        C1 CH1 check #8: 5.111V (expect 10.2~13.8V)
+2026-11-30 15:51:13,390  INFO        C1 CH1 check #9: 5.112V (expect 10.2~13.8V)
+2026-11-30 15:51:13,991  INFO        C1 CH1 check #10: 5.110V (expect 10.2~13.8V)
+2026-11-30 15:51:14,292  WARNING     C1 CH1 voltage not stable, skip
+2026-11-30 15:51:14,593  INFO        C2 CH3 check #1: 5.105V (expect 4.2~5.8V)
+2026-11-30 15:51:14,593  INFO        LOAD 100%
+2026-11-30 15:51:14,594  INFO        CH3 load_on (100%)
+2026-11-30 15:51:16,195  INFO        C2 CH3 100%: 4.402V / 3.007A
+2026-11-30 15:51:16,698  INFO        LOAD 75%
+2026-11-30 15:51:16,698  INFO        CH3 load_on (75%)
+2026-11-30 15:51:18,300  INFO        C2 CH3 75%: 4.581V / 2.257A
+2026-11-30 15:51:18,802  INFO        LOAD 50%
+2026-11-30 15:51:18,803  INFO        CH3 load_on (50%)
+2026-11-30 15:51:20,404  INFO        C2 CH3 50%: 4.755V / 1.504A
+2026-11-30 15:51:20,907  INFO        LOAD 25%
+2026-11-30 15:51:20,907  INFO        CH3 load_on (25%)
+2026-11-30 15:51:22,509  INFO        C2 CH3 25%: 4.931V / 0.754A
+2026-11-30 15:51:24,011  INFO      COMBO [12/15]: C1 12V/1.67A + C2 9V/3.0A
+2026-11-30 15:51:55,514  WARNING     C1 12V attempt 1 failed: No accepted Lua MISO result for 'PD_12V' before timeout, retrying...
+2026-11-30 15:52:28,970  WARNING     C1 12V attempt 2 failed: No accepted Lua MISO result for 'PD_12V' before timeout, retrying...
+2026-11-30 15:52:32,241  INFO        C1 KT002 OK: 12.071V  PDO=2 (retry 2)
+2026-11-30 15:53:02,344  WARNING     C2 9V attempt 1 failed: No accepted Lua MISO result for 'PD_9V' before timeout, retrying...
+2026-11-30 15:53:35,798  WARNING     C2 9V attempt 2 failed: No accepted Lua MISO result for 'PD_9V' before timeout, retrying...
+2026-11-30 15:53:40,440  INFO        C2 KT002 OK: 8.903V  PDO=1 (retry 2)
+2026-11-30 15:53:40,741  INFO        C1 CH1 check #1: 5.109V (expect 10.2~13.8V)
+2026-11-30 15:53:41,341  INFO        C1 CH1 check #2: 5.114V (expect 10.2~13.8V)
+2026-11-30 15:53:41,942  INFO        C1 CH1 check #3: 5.107V (expect 10.2~13.8V)
+2026-11-30 15:53:42,543  INFO        C1 CH1 check #4: 5.114V (expect 10.2~13.8V)
+2026-11-30 15:53:43,144  INFO        C1 CH1 check #5: 5.112V (expect 10.2~13.8V)
+2026-11-30 15:53:43,745  INFO        C1 CH1 check #6: 5.114V (expect 10.2~13.8V)
+2026-11-30 15:53:44,346  INFO        C1 CH1 check #7: 5.109V (expect 10.2~13.8V)
+2026-11-30 15:53:44,946  INFO        C1 CH1 check #8: 5.111V (expect 10.2~13.8V)
+2026-11-30 15:53:45,547  INFO        C1 CH1 check #9: 5.111V (expect 10.2~13.8V)
+2026-11-30 15:53:46,148  INFO        C1 CH1 check #10: 5.114V (expect 10.2~13.8V)
+2026-11-30 15:53:46,448  WARNING     C1 CH1 voltage not stable, skip
+2026-11-30 15:53:46,749  INFO        C2 CH3 check #1: 5.110V (expect 7.7~10.3V)
+2026-11-30 15:53:47,350  INFO        C2 CH3 check #2: 5.111V (expect 7.7~10.3V)
+2026-11-30 15:53:47,951  INFO        C2 CH3 check #3: 5.109V (expect 7.7~10.3V)
+2026-11-30 15:53:48,552  INFO        C2 CH3 check #4: 5.110V (expect 7.7~10.3V)
+2026-11-30 15:53:49,153  INFO        C2 CH3 check #5: 5.109V (expect 7.7~10.3V)
+2026-11-30 15:53:49,754  INFO        C2 CH3 check #6: 5.106V (expect 7.7~10.3V)
+2026-11-30 15:53:50,355  INFO        C2 CH3 check #7: 5.112V (expect 7.7~10.3V)
+2026-11-30 15:53:50,956  INFO        C2 CH3 check #8: 5.109V (expect 7.7~10.3V)
+2026-11-30 15:53:51,557  INFO        C2 CH3 check #9: 5.111V (expect 7.7~10.3V)
+2026-11-30 15:53:52,157  INFO        C2 CH3 check #10: 5.106V (expect 7.7~10.3V)
+2026-11-30 15:53:52,458  WARNING     C2 CH3 voltage not stable, skip
+2026-11-30 15:53:52,458  INFO        LOAD 100%
+2026-11-30 15:53:53,460  INFO        LOAD 75%
+2026-11-30 15:53:54,463  INFO        LOAD 50%
+2026-11-30 15:53:55,466  INFO        LOAD 25%
+2026-11-30 15:53:57,469  INFO      COMBO [13/15]: C1 12V/1.67A + C2 12V/3.0A
+2026-11-30 15:54:00,097  INFO        C1 KT002 OK: 12.085V  PDO=2
+2026-11-30 15:54:02,751  INFO        C2 KT002 OK: 11.892V  PDO=2
+2026-11-30 15:54:03,052  INFO        C1 CH1 check #1: 5.112V (expect 10.2~13.8V)
+2026-11-30 15:54:03,653  INFO        C1 CH1 check #2: 5.111V (expect 10.2~13.8V)
+2026-11-30 15:54:04,254  INFO        C1 CH1 check #3: 5.112V (expect 10.2~13.8V)
+2026-11-30 15:54:04,854  INFO        C1 CH1 check #4: 5.117V (expect 10.2~13.8V)
+2026-11-30 15:54:05,455  INFO        C1 CH1 check #5: 5.112V (expect 10.2~13.8V)
+2026-11-30 15:54:06,057  INFO        C1 CH1 check #6: 5.112V (expect 10.2~13.8V)
+2026-11-30 15:54:06,657  INFO        C1 CH1 check #7: 5.110V (expect 10.2~13.8V)
+2026-11-30 15:54:07,258  INFO        C1 CH1 check #8: 5.110V (expect 10.2~13.8V)
+2026-11-30 15:54:07,859  INFO        C1 CH1 check #9: 5.110V (expect 10.2~13.8V)
+2026-11-30 15:54:08,460  INFO        C1 CH1 check #10: 5.110V (expect 10.2~13.8V)
+2026-11-30 15:54:08,760  WARNING     C1 CH1 voltage not stable, skip
+2026-11-30 15:54:09,061  INFO        C2 CH3 check #1: 5.109V (expect 10.2~13.8V)
+2026-11-30 15:54:09,662  INFO        C2 CH3 check #2: 5.109V (expect 10.2~13.8V)
+2026-11-30 15:54:10,263  INFO        C2 CH3 check #3: 5.109V (expect 10.2~13.8V)
+2026-11-30 15:54:10,864  INFO        C2 CH3 check #4: 5.112V (expect 10.2~13.8V)
+2026-11-30 15:54:11,465  INFO        C2 CH3 check #5: 5.109V (expect 10.2~13.8V)
+2026-11-30 15:54:12,065  INFO        C2 CH3 check #6: 5.110V (expect 10.2~13.8V)
+2026-11-30 15:54:12,666  INFO        C2 CH3 check #7: 5.110V (expect 10.2~13.8V)
+2026-11-30 15:54:13,267  INFO        C2 CH3 check #8: 5.111V (expect 10.2~13.8V)
+2026-11-30 15:54:13,868  INFO        C2 CH3 check #9: 5.111V (expect 10.2~13.8V)
+2026-11-30 15:54:14,469  INFO        C2 CH3 check #10: 5.106V (expect 10.2~13.8V)
+2026-11-30 15:54:14,769  WARNING     C2 CH3 voltage not stable, skip
+2026-11-30 15:54:14,769  INFO        LOAD 100%
+2026-11-30 15:54:15,771  INFO        LOAD 75%
+2026-11-30 15:54:16,775  INFO        LOAD 50%
+2026-11-30 15:54:17,777  INFO        LOAD 25%
+2026-11-30 15:54:19,780  INFO      COMBO [14/15]: C1 12V/1.67A + C2 15V/3.0A
+2026-11-30 15:54:21,008  INFO        C1 KT002 OK: 12.081V  PDO=2
+2026-11-30 15:54:23,610  INFO        C2 KT002 OK: 14.899V  PDO=3
+2026-11-30 15:54:23,911  INFO        C1 CH1 check #1: 5.114V (expect 10.2~13.8V)
+2026-11-30 15:54:24,512  INFO        C1 CH1 check #2: 5.112V (expect 10.2~13.8V)
+2026-11-30 15:54:25,113  INFO        C1 CH1 check #3: 5.111V (expect 10.2~13.8V)
+2026-11-30 15:54:25,713  INFO        C1 CH1 check #4: 5.111V (expect 10.2~13.8V)
+2026-11-30 15:54:26,314  INFO        C1 CH1 check #5: 5.112V (expect 10.2~13.8V)
+2026-11-30 15:54:26,915  INFO        C1 CH1 check #6: 5.115V (expect 10.2~13.8V)
+2026-11-30 15:54:27,516  INFO        C1 CH1 check #7: 5.111V (expect 10.2~13.8V)
+2026-11-30 15:54:28,117  INFO        C1 CH1 check #8: 5.114V (expect 10.2~13.8V)
+2026-11-30 15:54:28,718  INFO        C1 CH1 check #9: 5.112V (expect 10.2~13.8V)
+2026-11-30 15:54:29,319  INFO        C1 CH1 check #10: 5.110V (expect 10.2~13.8V)
+2026-11-30 15:54:29,619  WARNING     C1 CH1 voltage not stable, skip
+2026-11-30 15:54:29,920  INFO        C2 CH3 check #1: 5.106V (expect 12.8~17.2V)
+2026-11-30 15:54:30,521  INFO        C2 CH3 check #2: 5.106V (expect 12.8~17.2V)
+2026-11-30 15:54:31,122  INFO        C2 CH3 check #3: 5.114V (expect 12.8~17.2V)
+2026-11-30 15:54:31,723  INFO        C2 CH3 check #4: 5.111V (expect 12.8~17.2V)
+2026-11-30 15:54:32,323  INFO        C2 CH3 check #5: 5.105V (expect 12.8~17.2V)
+2026-11-30 15:54:32,924  INFO        C2 CH3 check #6: 5.105V (expect 12.8~17.2V)
+2026-11-30 15:54:33,526  INFO        C2 CH3 check #7: 5.109V (expect 12.8~17.2V)
+2026-11-30 15:54:34,126  INFO        C2 CH3 check #8: 5.106V (expect 12.8~17.2V)
+2026-11-30 15:54:34,727  INFO        C2 CH3 check #9: 5.109V (expect 12.8~17.2V)
+2026-11-30 15:54:35,328  INFO        C2 CH3 check #10: 5.110V (expect 12.8~17.2V)
+2026-11-30 15:54:35,628  WARNING     C2 CH3 voltage not stable, skip
+2026-11-30 15:54:35,629  INFO        LOAD 100%
+2026-11-30 15:54:36,640  INFO        LOAD 75%
+2026-11-30 15:54:37,644  INFO        LOAD 50%
+2026-11-30 15:54:38,647  INFO        LOAD 25%
+2026-11-30 15:54:40,650  INFO      COMBO [15/15]: C1 12V/1.67A + C2 20V/2.25A
+2026-11-30 15:54:41,877  INFO        C1 KT002 OK: 12.080V  PDO=2
+2026-11-30 15:54:44,510  INFO        C2 KT002 OK: 20.031V  PDO=4
+2026-11-30 15:54:44,811  INFO        C1 CH1 check #1: 5.114V (expect 10.2~13.8V)
+2026-11-30 15:54:45,411  INFO        C1 CH1 check #2: 5.116V (expect 10.2~13.8V)
+2026-11-30 15:54:46,012  INFO        C1 CH1 check #3: 5.110V (expect 10.2~13.8V)
+2026-11-30 15:54:46,613  INFO        C1 CH1 check #4: 5.111V (expect 10.2~13.8V)
+2026-11-30 15:54:47,214  INFO        C1 CH1 check #5: 5.110V (expect 10.2~13.8V)
+2026-11-30 15:54:47,815  INFO        C1 CH1 check #6: 5.110V (expect 10.2~13.8V)
+2026-11-30 15:54:48,416  INFO        C1 CH1 check #7: 5.109V (expect 10.2~13.8V)
+2026-11-30 15:54:49,017  INFO        C1 CH1 check #8: 5.111V (expect 10.2~13.8V)
+2026-11-30 15:54:49,618  INFO        C1 CH1 check #9: 5.114V (expect 10.2~13.8V)
+2026-11-30 15:54:50,224  INFO        C1 CH1 check #10: 5.115V (expect 10.2~13.8V)
+2026-11-30 15:54:50,525  WARNING     C1 CH1 voltage not stable, skip
+2026-11-30 15:54:50,826  INFO        C2 CH3 check #1: 5.109V (expect 17.0~23.0V)
+2026-11-30 15:54:51,427  INFO        C2 CH3 check #2: 5.111V (expect 17.0~23.0V)
+2026-11-30 15:54:52,027  INFO        C2 CH3 check #3: 5.111V (expect 17.0~23.0V)
+2026-11-30 15:54:52,628  INFO        C2 CH3 check #4: 5.112V (expect 17.0~23.0V)
+2026-11-30 15:54:53,229  INFO        C2 CH3 check #5: 5.109V (expect 17.0~23.0V)
+2026-11-30 15:54:53,830  INFO        C2 CH3 check #6: 5.109V (expect 17.0~23.0V)
+2026-11-30 15:54:54,431  INFO        C2 CH3 check #7: 5.109V (expect 17.0~23.0V)
+2026-11-30 15:54:55,032  INFO        C2 CH3 check #8: 5.109V (expect 17.0~23.0V)
+2026-11-30 15:54:55,635  INFO        C2 CH3 check #9: 5.109V (expect 17.0~23.0V)
+2026-11-30 15:54:56,236  INFO        C2 CH3 check #10: 5.109V (expect 17.0~23.0V)
+2026-11-30 15:54:56,536  WARNING     C2 CH3 voltage not stable, skip
+2026-11-30 15:54:56,536  INFO        LOAD 100%
+2026-11-30 15:54:57,538  INFO        LOAD 75%
+2026-11-30 15:54:58,542  INFO        LOAD 50%
+2026-11-30 15:54:59,545  INFO        LOAD 25%
+2026-11-30 15:55:01,844  INFO      CHROMA DISCONNECTED /dev/ttyUSB0
+2026-11-30 15:55:01,870  INFO      CHROMA DISCONNECTED /dev/ttyUSB1
+2026-11-30 15:55:06,871  INFO      KT002 CLOSED KT002_A
+2026-11-30 15:55:11,872  INFO      KT002 CLOSED KT002_D
+2026-11-30 15:55:16,873  INFO      KT002 CLOSED KT002_C
+2026-11-30 15:55:21,873  INFO      KT002 CLOSED KT002_B
+2026-11-30 15:55:21,874  INFO      EXECUTE END
+2026-11-30 15:55:21,878  INFO      CSV report: /home/pi/Documents/github/DoE6/reports/20261130_155521_C1_C2_PD20_PD45.csv
+2026-11-30 15:55:22,558  INFO      Excel report: /home/pi/Documents/github/DoE6/reports/20261130_155521_C1_C2_PD20_PD45.xlsx

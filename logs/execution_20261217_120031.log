@@ -1,0 +1,915 @@
+2026-12-17 12:00:31,186  INFO      Log file: /home/pi/Documents/github/DoE6/logs/execution_20261217_120031.log
+2026-12-17 12:00:31,191  INFO      Loaded load_mode from devices.yaml: ramp_up
+2026-12-17 12:00:31,238  INFO      Loaded 17 power profiles
+2026-12-17 12:00:31,244  INFO      Using fallback port /dev/ttyUSB1 for CHROMA_1
+2026-12-17 12:00:31,244  INFO      Using fallback port /dev/ttyUSB0 for CHROMA_2
+2026-12-17 12:00:31,245  INFO      Chroma port map: ['C3', 'A1', 'C1', 'C2']
+2026-12-17 12:00:31,248  INFO      WT310 connected: /dev/usbtmc0
+2026-12-17 12:02:21,389  INFO      ============================================================
+2026-12-17 12:02:21,389  INFO      🔄 Pre-capturing NO_LOAD baseline (once)...
+2026-12-17 12:02:21,390  INFO      ============================================================
+2026-12-17 12:02:21,390  INFO      ============================================================
+2026-12-17 12:02:21,390  INFO      CAPTURING NO_LOAD BASELINE (WT310 only)
+2026-12-17 12:02:21,391  INFO      ============================================================
+2026-12-17 12:02:21,392  INFO      Reading WT310 NO_LOAD data...
+2026-12-17 12:02:21,397  INFO        ✅ WT310 NO_LOAD: Pi=0.224W  PF=0.0000
+2026-12-17 12:02:21,397  INFO      ============================================================
+2026-12-17 12:02:21,397  INFO      NO_LOAD BASELINE CAPTURED
+2026-12-17 12:02:21,398  INFO      ============================================================
+2026-12-17 12:02:21,398  INFO      ✅ NO_LOAD captured: 0.2239W
+2026-12-17 12:02:21,398  INFO      execute_by_name: scenario=A1 allocation=BC12
+2026-12-17 12:02:21,398  INFO      ============================================================
+2026-12-17 12:02:21,399  INFO      EXECUTE START  allocation={'A1': 'BC12'}
+2026-12-17 12:02:21,399  INFO      (LOAD_MODE: independent)
+2026-12-17 12:02:21,399  INFO      (MODE: Use provided NO_LOAD data)
+2026-12-17 12:02:21,399  INFO      ============================================================
+2026-12-17 12:02:21,400  INFO      Pre-cleanup: closing any existing connections...
+2026-12-17 12:02:21,400  INFO      CHROMA DISCONNECTED /dev/ttyUSB1
+2026-12-17 12:02:22,401  INFO      CHROMA DISCONNECTED /dev/ttyUSB0
+2026-12-17 12:02:24,401  INFO      Waiting for serial ports to fully release (15s)...
+2026-12-17 12:02:39,403  INFO      ============================================================
+2026-12-17 12:02:39,403  INFO      ADDING PROVIDED NO_LOAD DATA (at beginning)
+2026-12-17 12:02:39,403  INFO      ============================================================
+2026-12-17 12:02:39,404  INFO        ✅ NO_LOAD record added: 0.224W
+2026-12-17 12:02:39,404  INFO      Ports: ['A1'] | Combinations: 1
+2026-12-17 12:02:39,404  INFO      Building fresh controllers (after cleanup delay)...
+2026-12-17 12:02:41,405  INFO      Built 4 controllers
+2026-12-17 12:02:41,405  INFO      Extra cleanup delay for Lua state (15s)...
+2026-12-17 12:02:56,405  INFO      Waiting for device reset (5s)...
+2026-12-17 12:03:01,406  INFO      KT002 CONNECT KT002_B (1/4)
+2026-12-17 12:03:10,081  INFO      KT002 RESET KT002_B
+2026-12-17 12:03:12,335  INFO      KT002 DRAIN KT002_B
+2026-12-17 12:03:12,388  INFO      KT002 LUA REGISTERED KT002_B (timeout=5.0s, attempts=3)
+2026-12-17 12:03:12,389  INFO      KT002 CONNECTED KT002_B
+2026-12-17 12:03:12,389  INFO      KT002 CONNECT KT002_D (2/4)
+2026-12-17 12:03:21,072  INFO      KT002 RESET KT002_D
+2026-12-17 12:03:23,328  INFO      KT002 DRAIN KT002_D
+2026-12-17 12:03:23,385  INFO      KT002 LUA REGISTERED KT002_D (timeout=5.0s, attempts=3)
+2026-12-17 12:03:23,386  INFO      KT002 CONNECTED KT002_D
+2026-12-17 12:03:23,387  INFO      KT002 CONNECT KT002_C (3/4)
+2026-12-17 12:03:32,067  INFO      KT002 RESET KT002_C
+2026-12-17 12:03:34,321  INFO      KT002 DRAIN KT002_C
+2026-12-17 12:03:34,374  INFO      KT002 LUA REGISTERED KT002_C (timeout=5.0s, attempts=3)
+2026-12-17 12:03:34,375  INFO      KT002 CONNECTED KT002_C
+2026-12-17 12:03:34,375  INFO      KT002 CONNECT KT002_A (4/4)
+2026-12-17 12:03:34,375  INFO      Device KT002_A is #4, using extended delay (3s)
+2026-12-17 12:03:44,059  INFO      KT002 RESET KT002_A
+2026-12-17 12:03:46,314  INFO      KT002 DRAIN KT002_A
+2026-12-17 12:03:46,370  INFO      KT002 LUA REGISTERED KT002_A (timeout=8.0s, attempts=5)
+2026-12-17 12:03:46,371  INFO      KT002 CONNECTED KT002_A
+2026-12-17 12:03:47,372  INFO      CHROMA CONNECT /dev/ttyUSB1
+2026-12-17 12:03:47,386  INFO      CHROMA CONNECTED /dev/ttyUSB1
+2026-12-17 12:03:47,387  INFO      CHROMA CONNECT /dev/ttyUSB0
+2026-12-17 12:03:47,395  INFO      CHROMA CONNECTED /dev/ttyUSB0
+2026-12-17 12:03:47,397  INFO      COMBO [1/1]: A1 5V/2.4A
+2026-12-17 12:03:47,398  INFO        A1 protocol='BC1.2', checking BC...
+2026-12-17 12:03:48,410  INFO        A1 BC (5V fixed): 5.000V  PDO=0
+2026-12-17 12:03:49,411  INFO        A1 CH3 check #1: 4.936V (expect 2.5~7.5V)
+2026-12-17 12:03:49,412  INFO        Load mode: independent (獨立測試)
+2026-12-17 12:03:49,412  INFO        LOAD 25%
+2026-12-17 12:03:50,512  INFO        CH3 load_on (25%)
+2026-12-17 12:03:51,515  INFO        Ramp done: 10 steps × 100ms
+2026-12-17 12:03:54,617  INFO        A1 CH3 25%: 4.711V / 0.605A
+2026-12-17 12:03:55,123  INFO        WT310 25%: Pi=3.782W  PF=0.2900
+2026-12-17 12:03:55,626  INFO        LOAD 50%
+2026-12-17 12:03:56,628  INFO        CH3 load_on (50%)
+2026-12-17 12:03:57,631  INFO        Ramp done: 10 steps × 100ms
+2026-12-17 12:04:00,732  INFO        A1 CH3 50%: 4.662V / 1.208A
+2026-12-17 12:04:01,238  INFO        WT310 50%: Pi=7.399W  PF=0.3282
+2026-12-17 12:04:01,740  INFO        LOAD 75%
+2026-12-17 12:04:02,741  INFO        CH3 load_on (75%)
+2026-12-17 12:04:03,746  INFO        Ramp done: 10 steps × 100ms
+2026-12-17 12:04:06,847  INFO        A1 CH3 75%: 4.489V / 1.808A
+2026-12-17 12:04:07,353  INFO        WT310 75%: Pi=11.057W  PF=0.3603
+2026-12-17 12:04:07,855  INFO        LOAD 100%
+2026-12-17 12:04:08,856  INFO        CH3 load_on (100%)
+2026-12-17 12:04:09,861  INFO        Ramp done: 10 steps × 100ms
+2026-12-17 12:04:12,963  INFO        A1 CH3 100%: 4.364V / 2.408A
+2026-12-17 12:04:13,469  INFO        WT310 100%: Pi=14.941W  PF=0.3953
+2026-12-17 12:04:15,239  INFO      CHROMA DISCONNECTED /dev/ttyUSB1
+2026-12-17 12:04:16,265  INFO      CHROMA DISCONNECTED /dev/ttyUSB0
+2026-12-17 12:04:22,266  INFO      KT002 CLOSED KT002_B
+2026-12-17 12:04:29,267  INFO      KT002 CLOSED KT002_D
+2026-12-17 12:04:36,268  INFO      KT002 CLOSED KT002_C
+2026-12-17 12:04:43,269  INFO      KT002 CLOSED KT002_A
+2026-12-17 12:04:45,269  INFO      WT310 DISCONNECTED
+2026-12-17 12:04:45,270  INFO      EXECUTE END
+2026-12-17 12:04:45,272  INFO      CSV report: /home/pi/Documents/github/DoE6/reports/20261217_120445_A1_BC12.csv
+2026-12-17 12:04:45,406  INFO      Excel report: /home/pi/Documents/github/DoE6/reports/20261217_120445_A1_BC12.xlsx
+2026-12-17 12:04:45,407  INFO      ✅ SUCCESS: [A1] BC12
+2026-12-17 12:04:45,407  INFO      🔧 Deep cleanup between jobs (10s)...
+2026-12-17 12:04:55,407  INFO      execute_by_name: scenario=A2 allocation=BC12
+2026-12-17 12:04:55,408  INFO      ============================================================
+2026-12-17 12:04:55,408  INFO      EXECUTE START  allocation={'A2': 'BC12'}
+2026-12-17 12:04:55,408  INFO      (LOAD_MODE: independent)
+2026-12-17 12:04:55,408  INFO      (MODE: Use provided NO_LOAD data)
+2026-12-17 12:04:55,409  INFO      ============================================================
+2026-12-17 12:04:55,409  INFO      Pre-cleanup: closing any existing connections...
+2026-12-17 12:04:55,409  INFO      CHROMA DISCONNECTED /dev/ttyUSB1
+2026-12-17 12:04:56,410  INFO      CHROMA DISCONNECTED /dev/ttyUSB0
+2026-12-17 12:04:58,411  INFO      Waiting for serial ports to fully release (15s)...
+2026-12-17 12:05:13,412  INFO      Attempting to initialize WT310 before execution...
+2026-12-17 12:05:13,419  INFO      ✅ WT310 initialized: /dev/usbtmc0
+2026-12-17 12:05:13,420  INFO      ============================================================
+2026-12-17 12:05:13,421  INFO      ADDING PROVIDED NO_LOAD DATA (at beginning)
+2026-12-17 12:05:13,421  INFO      ============================================================
+2026-12-17 12:05:13,422  INFO        ✅ NO_LOAD record added: 0.224W
+2026-12-17 12:05:13,425  WARNING   Port A2 not in ports list, skip
+2026-12-17 12:05:13,426  WARNING   No active ports, skip
+2026-12-17 12:05:13,429  INFO      CSV report: /home/pi/Documents/github/DoE6/reports/20261217_120513_A2_BC12.csv
+2026-12-17 12:05:13,570  INFO      Excel report: /home/pi/Documents/github/DoE6/reports/20261217_120513_A2_BC12.xlsx
+2026-12-17 12:05:13,570  INFO      ✅ SUCCESS: [A2] BC12
+2026-12-17 12:05:13,570  INFO      🔧 Deep cleanup between jobs (10s)...
+2026-12-17 12:05:23,571  INFO      execute_by_name: scenario=A1+A2 allocation=BC15+BC15
+2026-12-17 12:05:23,571  INFO      ============================================================
+2026-12-17 12:05:23,579  INFO      EXECUTE START  allocation={'A1': 'BC15', 'A2': 'BC15'}
+2026-12-17 12:05:23,579  INFO      (LOAD_MODE: independent)
+2026-12-17 12:05:23,579  INFO      (MODE: Use provided NO_LOAD data)
+2026-12-17 12:05:23,579  INFO      ============================================================
+2026-12-17 12:05:23,579  INFO      Pre-cleanup: closing any existing connections...
+2026-12-17 12:05:23,580  INFO      CHROMA DISCONNECTED /dev/ttyUSB1
+2026-12-17 12:05:24,580  INFO      CHROMA DISCONNECTED /dev/ttyUSB0
+2026-12-17 12:05:26,581  INFO      Waiting for serial ports to fully release (15s)...
+2026-12-17 12:05:41,582  INFO      ============================================================
+2026-12-17 12:05:41,583  INFO      ADDING PROVIDED NO_LOAD DATA (at beginning)
+2026-12-17 12:05:41,583  INFO      ============================================================
+2026-12-17 12:05:41,583  INFO        ✅ NO_LOAD record added: 0.224W
+2026-12-17 12:05:41,584  WARNING   Port A2 not in ports list, skip
+2026-12-17 12:05:41,584  INFO      Ports: ['A1'] | Combinations: 1
+2026-12-17 12:05:41,584  INFO      Building fresh controllers (after cleanup delay)...
+2026-12-17 12:05:43,585  INFO      Built 4 controllers
+2026-12-17 12:05:43,586  INFO      Extra cleanup delay for Lua state (15s)...
+2026-12-17 12:05:58,586  INFO      Waiting for device reset (5s)...
+2026-12-17 12:06:03,587  INFO      KT002 CONNECT KT002_B (1/4)
+2026-12-17 12:06:31,014  INFO      KT002 RESET KT002_B
+2026-12-17 12:06:37,118  INFO      KT002 DRAIN KT002_B
+2026-12-17 12:06:38,669  INFO      KT002 LUA REGISTERED KT002_B (timeout=5.0s, attempts=3)
+2026-12-17 12:06:38,670  INFO      KT002 CONNECTED KT002_B
+2026-12-17 12:06:38,671  INFO      KT002 CONNECT KT002_D (2/4)
+2026-12-17 12:07:02,449  INFO      KT002 RESET KT002_D
+2026-12-17 12:07:11,902  INFO      KT002 DRAIN KT002_D
+2026-12-17 12:07:13,453  INFO      KT002 LUA REGISTERED KT002_D (timeout=5.0s, attempts=3)
+2026-12-17 12:07:13,454  INFO      KT002 CONNECTED KT002_D
+2026-12-17 12:07:13,454  INFO      KT002 CONNECT KT002_C (3/4)
+2026-12-17 12:07:38,830  INFO      KT002 RESET KT002_C
+2026-12-17 12:07:46,433  INFO      KT002 DRAIN KT002_C
+2026-12-17 12:07:46,683  INFO      KT002 LUA REGISTERED KT002_C (timeout=5.0s, attempts=3)
+2026-12-17 12:07:46,683  INFO      KT002 CONNECTED KT002_C
+2026-12-17 12:07:46,684  INFO      KT002 CONNECT KT002_A (4/4)
+2026-12-17 12:07:46,684  INFO      Device KT002_A is #4, using extended delay (3s)
+2026-12-17 12:08:12,066  INFO      KT002 RESET KT002_A
+2026-12-17 12:08:21,519  INFO      KT002 DRAIN KT002_A
+2026-12-17 12:08:23,070  INFO      KT002 LUA REGISTERED KT002_A (timeout=8.0s, attempts=5)
+2026-12-17 12:08:23,071  INFO      KT002 CONNECTED KT002_A
+2026-12-17 12:08:24,072  INFO      CHROMA CONNECT /dev/ttyUSB1
+2026-12-17 12:08:24,079  INFO      CHROMA CONNECTED /dev/ttyUSB1
+2026-12-17 12:08:24,080  INFO      CHROMA CONNECT /dev/ttyUSB0
+2026-12-17 12:08:24,090  INFO      CHROMA CONNECTED /dev/ttyUSB0
+2026-12-17 12:08:24,091  INFO      COMBO [1/1]: A1 5V/3.0A
+2026-12-17 12:08:24,092  INFO        A1 protocol='BC1.2', checking BC...
+2026-12-17 12:08:25,094  INFO        A1 BC (5V fixed): 5.000V  PDO=0
+2026-12-17 12:08:26,095  INFO        A1 CH3 check #1: 4.935V (expect 2.5~7.5V)
+2026-12-17 12:08:26,096  INFO        Load mode: independent (獨立測試)
+2026-12-17 12:08:26,096  INFO        LOAD 25%
+2026-12-17 12:08:27,196  INFO        CH3 load_on (25%)
+2026-12-17 12:08:28,199  INFO        Ramp done: 10 steps × 100ms
+2026-12-17 12:08:31,301  INFO        A1 CH3 25%: 4.614V / 0.755A
+2026-12-17 12:08:31,807  INFO        WT310 25%: Pi=4.596W  PF=0.3057
+2026-12-17 12:08:32,309  INFO        LOAD 50%
+2026-12-17 12:08:33,310  INFO        CH3 load_on (50%)
+2026-12-17 12:08:34,313  INFO        Ramp done: 10 steps × 100ms
+2026-12-17 12:08:37,415  INFO        A1 CH3 50%: 4.600V / 1.503A
+2026-12-17 12:08:37,921  INFO        WT310 50%: Pi=9.193W  PF=0.3505
+2026-12-17 12:08:38,423  INFO        LOAD 75%
+2026-12-17 12:08:39,424  INFO        CH3 load_on (75%)
+2026-12-17 12:08:40,427  INFO        Ramp done: 10 steps × 100ms
+2026-12-17 12:08:43,529  INFO        A1 CH3 75%: 4.404V / 2.257A
+2026-12-17 12:08:44,036  INFO        WT310 75%: Pi=13.951W  PF=0.3898
+2026-12-17 12:08:44,540  INFO        LOAD 100%
+2026-12-17 12:08:45,542  INFO        CH3 load_on (100%)
+2026-12-17 12:08:46,545  INFO        Ramp done: 10 steps × 100ms
+2026-12-17 12:08:49,646  INFO        A1 CH3 100%: 4.226V / 3.008A
+2026-12-17 12:08:50,187  INFO        WT310 100%: Pi=19.010W  PF=0.4306
+2026-12-17 12:08:51,975  INFO      CHROMA DISCONNECTED /dev/ttyUSB1
+2026-12-17 12:08:53,002  INFO      CHROMA DISCONNECTED /dev/ttyUSB0
+2026-12-17 12:08:59,003  INFO      KT002 CLOSED KT002_B
+2026-12-17 12:09:06,004  INFO      KT002 CLOSED KT002_D
+2026-12-17 12:09:13,005  INFO      KT002 CLOSED KT002_C
+2026-12-17 12:09:20,006  INFO      KT002 CLOSED KT002_A
+2026-12-17 12:09:22,007  INFO      WT310 DISCONNECTED
+2026-12-17 12:09:22,007  INFO      EXECUTE END
+2026-12-17 12:09:22,011  INFO      CSV report: /home/pi/Documents/github/DoE6/reports/20261217_120922_A1_A2_BC15_BC15.csv
+2026-12-17 12:09:22,191  INFO      Excel report: /home/pi/Documents/github/DoE6/reports/20261217_120922_A1_A2_BC15_BC15.xlsx
+2026-12-17 12:09:22,192  INFO      ✅ SUCCESS: [A1+A2] BC15+BC15
+2026-12-17 12:09:22,192  INFO      🔧 Deep cleanup between jobs (10s)...
+2026-12-17 12:09:32,192  INFO      execute_by_name: scenario=C1+A1+A2 allocation=PD45+BC5+BC5
+2026-12-17 12:09:32,193  INFO      ============================================================
+2026-12-17 12:09:32,193  INFO      EXECUTE START  allocation={'C1': 'PD45', 'A1': 'BC5', 'A2': 'BC5'}
+2026-12-17 12:09:32,193  INFO      (LOAD_MODE: independent)
+2026-12-17 12:09:32,194  INFO      (MODE: Use provided NO_LOAD data)
+2026-12-17 12:09:32,194  INFO      ============================================================
+2026-12-17 12:09:32,194  INFO      Pre-cleanup: closing any existing connections...
+2026-12-17 12:09:32,194  INFO      CHROMA DISCONNECTED /dev/ttyUSB1
+2026-12-17 12:09:33,195  INFO      CHROMA DISCONNECTED /dev/ttyUSB0
+2026-12-17 12:09:35,196  INFO      Waiting for serial ports to fully release (15s)...
+2026-12-17 12:09:50,197  INFO      Attempting to initialize WT310 before execution...
+2026-12-17 12:09:50,201  INFO      ✅ WT310 initialized: /dev/usbtmc0
+2026-12-17 12:09:50,202  INFO      ============================================================
+2026-12-17 12:09:50,202  INFO      ADDING PROVIDED NO_LOAD DATA (at beginning)
+2026-12-17 12:09:50,203  INFO      ============================================================
+2026-12-17 12:09:50,203  INFO        ✅ NO_LOAD record added: 0.224W
+2026-12-17 12:09:50,204  WARNING   Port A1: allocation value 'BC5' is not a profile name, using port profile 'BC12'
+2026-12-17 12:09:50,204  WARNING   Port A2 not in ports list, skip
+2026-12-17 12:09:50,205  INFO      Ports: ['C1', 'A1'] | Combinations: 5
+2026-12-17 12:09:50,206  INFO      Building fresh controllers (after cleanup delay)...
+2026-12-17 12:09:52,206  INFO      Built 4 controllers
+2026-12-17 12:09:52,207  INFO      Extra cleanup delay for Lua state (15s)...
+2026-12-17 12:10:07,207  INFO      Waiting for device reset (5s)...
+2026-12-17 12:10:12,208  INFO      KT002 CONNECT KT002_B (1/4)
+2026-12-17 12:10:37,931  INFO      KT002 RESET KT002_B
+2026-12-17 12:10:47,385  INFO      KT002 DRAIN KT002_B
+2026-12-17 12:10:47,584  INFO      KT002 LUA REGISTERED KT002_B (timeout=5.0s, attempts=3)
+2026-12-17 12:10:47,585  INFO      KT002 CONNECTED KT002_B
+2026-12-17 12:10:47,585  INFO      KT002 CONNECT KT002_D (2/4)
+2026-12-17 12:11:11,010  INFO      KT002 RESET KT002_D
+2026-12-17 12:11:20,262  INFO      KT002 DRAIN KT002_D
+2026-12-17 12:11:21,813  INFO      KT002 LUA REGISTERED KT002_D (timeout=5.0s, attempts=3)
+2026-12-17 12:11:21,813  INFO      KT002 CONNECTED KT002_D
+2026-12-17 12:11:21,814  INFO      KT002 CONNECT KT002_C (3/4)
+2026-12-17 12:11:49,202  INFO      KT002 RESET KT002_C
+2026-12-17 12:11:58,705  INFO      KT002 DRAIN KT002_C
+2026-12-17 12:12:00,256  INFO      KT002 LUA REGISTERED KT002_C (timeout=5.0s, attempts=3)
+2026-12-17 12:12:00,257  INFO      KT002 CONNECTED KT002_C
+2026-12-17 12:12:00,258  INFO      KT002 CONNECT KT002_A (4/4)
+2026-12-17 12:12:00,258  INFO      Device KT002_A is #4, using extended delay (3s)
+2026-12-17 12:12:26,793  INFO      KT002 RESET KT002_A
+2026-12-17 12:12:35,996  INFO      KT002 DRAIN KT002_A
+2026-12-17 12:12:37,544  INFO      KT002 LUA REGISTERED KT002_A (timeout=8.0s, attempts=5)
+2026-12-17 12:12:37,545  INFO      KT002 CONNECTED KT002_A
+2026-12-17 12:12:38,546  INFO      CHROMA CONNECT /dev/ttyUSB1
+2026-12-17 12:12:38,555  INFO      CHROMA CONNECTED /dev/ttyUSB1
+2026-12-17 12:12:38,556  INFO      CHROMA CONNECT /dev/ttyUSB0
+2026-12-17 12:12:38,568  INFO      CHROMA CONNECTED /dev/ttyUSB0
+2026-12-17 12:12:38,569  INFO      COMBO [1/5]: C1 5V/3.0A + A1 5V/2.4A
+2026-12-17 12:12:38,570  INFO        C1 protocol='PD', checking BC...
+2026-12-17 12:12:48,751  INFO        C1 PD OK: 5.151V  PDO=0
+2026-12-17 12:12:48,751  INFO        A1 protocol='BC1.2', checking BC...
+2026-12-17 12:12:49,752  INFO        A1 BC (5V fixed): 5.000V  PDO=0
+2026-12-17 12:12:50,753  INFO        C1 CH1 check #1: 5.138V (expect 2.5~7.5V)
+2026-12-17 12:12:51,753  INFO        A1 CH3 check #1: 4.939V (expect 2.5~7.5V)
+2026-12-17 12:12:51,754  INFO        Load mode: independent (獨立測試)
+2026-12-17 12:12:51,754  INFO        LOAD 25%
+2026-12-17 12:12:52,755  INFO        CH1 load_on (25%)
+2026-12-17 12:12:53,758  INFO        CH3 load_on (25%)
+2026-12-17 12:12:54,764  INFO        Ramp done: 10 steps × 100ms
+2026-12-17 12:12:57,866  INFO        C1 CH1 25%: 5.048V / 0.743A
+2026-12-17 12:12:59,967  INFO        A1 CH3 25%: 4.715V / 0.602A
+2026-12-17 12:13:00,473  INFO        WT310 25%: Pi=8.471W  PF=0.3454
+2026-12-17 12:13:00,978  INFO        LOAD 50%
+2026-12-17 12:13:01,980  INFO        CH1 load_on (50%)
+2026-12-17 12:13:02,982  INFO        CH3 load_on (50%)
+2026-12-17 12:13:03,987  INFO        Ramp done: 10 steps × 100ms
+2026-12-17 12:13:07,088  INFO        C1 CH1 50%: 4.965V / 1.491A
+2026-12-17 12:13:09,190  INFO        A1 CH3 50%: 4.679V / 1.208A
+2026-12-17 12:13:09,724  INFO        WT310 50%: Pi=16.500W  PF=0.4117
+2026-12-17 12:13:10,229  INFO        LOAD 75%
+2026-12-17 12:13:11,230  INFO        CH1 load_on (75%)
+2026-12-17 12:13:12,231  INFO        CH3 load_on (75%)
+2026-12-17 12:13:13,235  INFO        Ramp done: 10 steps × 100ms
+2026-12-17 12:13:16,336  INFO        C1 CH1 75%: 4.880V / 2.241A
+2026-12-17 12:13:18,439  INFO        A1 CH3 75%: 4.509V / 1.805A
+2026-12-17 12:13:18,945  INFO        WT310 75%: Pi=24.670W  PF=0.4565
+2026-12-17 12:13:19,447  INFO        LOAD 100%
+2026-12-17 12:13:20,448  INFO        CH1 load_on (100%)
+2026-12-17 12:13:21,449  INFO        CH3 load_on (100%)
+2026-12-17 12:13:22,453  INFO        Ramp done: 10 steps × 100ms
+2026-12-17 12:13:25,554  INFO        C1 CH1 100%: 4.805V / 2.991A
+2026-12-17 12:13:27,656  INFO        A1 CH3 100%: 4.367V / 2.408A
+2026-12-17 12:13:28,171  INFO        WT310 100%: Pi=33.280W  PF=0.4884
+2026-12-17 12:13:29,674  INFO      COMBO [2/5]: C1 9V/3.0A + A1 5V/2.4A
+2026-12-17 12:13:29,674  INFO        C1 protocol='PD', checking BC...
+2026-12-17 12:13:32,789  INFO        C1 PD OK: 9.140V  PDO=1
+2026-12-17 12:13:32,790  INFO        A1 protocol='BC1.2', checking BC...
+2026-12-17 12:13:33,791  INFO        A1 BC (5V fixed): 5.000V  PDO=0
+2026-12-17 12:13:34,792  INFO        C1 CH1 check #1: 9.145V (expect 4.5~13.5V)
+2026-12-17 12:13:35,792  INFO        A1 CH3 check #1: 4.939V (expect 2.5~7.5V)
+2026-12-17 12:13:35,793  INFO        Load mode: independent (獨立測試)
+2026-12-17 12:13:35,793  INFO        LOAD 25%
+2026-12-17 12:13:36,794  INFO        CH1 load_on (25%)
+2026-12-17 12:13:37,795  INFO        CH3 load_on (25%)
+2026-12-17 12:13:38,799  INFO        Ramp done: 10 steps × 100ms
+2026-12-17 12:13:41,901  INFO        C1 CH1 25%: 9.055V / 0.741A
+2026-12-17 12:13:44,002  INFO        A1 CH3 25%: 4.718V / 0.603A
+2026-12-17 12:13:44,513  INFO        WT310 25%: Pi=12.108W  PF=0.3752
+2026-12-17 12:13:45,017  INFO        LOAD 50%
+2026-12-17 12:13:46,019  INFO        CH1 load_on (50%)
+2026-12-17 12:13:47,019  INFO        CH3 load_on (50%)
+2026-12-17 12:13:48,023  INFO        Ramp done: 10 steps × 100ms
+2026-12-17 12:13:51,124  INFO        C1 CH1 50%: 8.975V / 1.491A
+2026-12-17 12:13:53,226  INFO        A1 CH3 50%: 4.683V / 1.207A
+2026-12-17 12:13:53,733  INFO        WT310 50%: Pi=23.170W  PF=0.4470
+2026-12-17 12:13:54,234  INFO        LOAD 75%
+2026-12-17 12:13:55,235  INFO        CH1 load_on (75%)
+2026-12-17 12:13:56,235  INFO        CH3 load_on (75%)
+2026-12-17 12:13:57,238  INFO        Ramp done: 10 steps × 100ms
+2026-12-17 12:14:00,340  INFO        C1 CH1 75%: 8.895V / 2.241A
+2026-12-17 12:14:02,442  INFO        A1 CH3 75%: 4.522V / 1.808A
+2026-12-17 12:14:02,948  INFO        WT310 75%: Pi=34.620W  PF=0.4912
+2026-12-17 12:14:03,451  INFO        LOAD 100%
+2026-12-17 12:14:04,452  INFO        CH1 load_on (100%)
+2026-12-17 12:14:05,453  INFO        CH3 load_on (100%)
+2026-12-17 12:14:06,456  INFO        Ramp done: 10 steps × 100ms
+2026-12-17 12:14:09,558  INFO        C1 CH1 100%: 8.820V / 2.989A
+2026-12-17 12:14:11,659  INFO        A1 CH3 100%: 4.379V / 2.409A
+2026-12-17 12:14:12,165  INFO        WT310 100%: Pi=46.440W  PF=0.5267
+2026-12-17 12:14:13,668  INFO      COMBO [3/5]: C1 12V/3.0A + A1 5V/2.4A
+2026-12-17 12:14:13,669  INFO        C1 protocol='PD', checking BC...
+2026-12-17 12:14:16,831  INFO        C1 PD OK: 12.148V  PDO=2
+2026-12-17 12:14:16,832  INFO        A1 protocol='BC1.2', checking BC...
+2026-12-17 12:14:17,833  INFO        A1 BC (5V fixed): 5.000V  PDO=0
+2026-12-17 12:14:18,834  INFO        C1 CH1 check #1: 12.148V (expect 6.0~18.0V)
+2026-12-17 12:14:19,835  INFO        A1 CH3 check #1: 4.938V (expect 2.5~7.5V)
+2026-12-17 12:14:19,835  INFO        Load mode: independent (獨立測試)
+2026-12-17 12:14:19,835  INFO        LOAD 25%
+2026-12-17 12:14:20,836  INFO        CH1 load_on (25%)
+2026-12-17 12:14:21,837  INFO        CH3 load_on (25%)
+2026-12-17 12:14:22,842  INFO        Ramp done: 10 steps × 100ms
+2026-12-17 12:14:25,945  INFO        C1 CH1 25%: 12.057V / 0.743A
+2026-12-17 12:14:28,046  INFO        A1 CH3 25%: 4.720V / 0.602A
+2026-12-17 12:14:28,552  INFO        WT310 25%: Pi=14.480W  PF=0.3866
+2026-12-17 12:14:29,056  INFO        LOAD 50%
+2026-12-17 12:14:30,057  INFO        CH1 load_on (50%)
+2026-12-17 12:14:31,059  INFO        CH3 load_on (50%)
+2026-12-17 12:14:32,065  INFO        Ramp done: 10 steps × 100ms
+2026-12-17 12:14:35,167  INFO        C1 CH1 50%: 11.977V / 1.491A
+2026-12-17 12:14:37,268  INFO        A1 CH3 50%: 4.689V / 1.204A
+2026-12-17 12:14:37,774  INFO        WT310 50%: Pi=28.000W  PF=0.4688
+2026-12-17 12:14:38,281  INFO        LOAD 75%
+2026-12-17 12:14:39,283  INFO        CH1 load_on (75%)
+2026-12-17 12:14:40,285  INFO        CH3 load_on (75%)
+2026-12-17 12:14:41,289  INFO        Ramp done: 10 steps × 100ms
+2026-12-17 12:14:44,391  INFO        C1 CH1 75%: 11.900V / 2.241A
+2026-12-17 12:14:46,492  INFO        A1 CH3 75%: 4.525V / 1.807A
+2026-12-17 12:14:46,999  INFO        WT310 75%: Pi=41.840W  PF=0.5154
+2026-12-17 12:14:47,506  INFO        LOAD 100%
+2026-12-17 12:14:48,508  INFO        CH1 load_on (100%)
+2026-12-17 12:14:49,508  INFO        CH3 load_on (100%)
+2026-12-17 12:14:50,512  INFO        Ramp done: 10 steps × 100ms
+2026-12-17 12:14:53,613  WARNING     C1 CH1 Chroma reading anomaly: 0.000V (expected ~12V, got <50%), retrying...
+2026-12-17 12:14:56,216  INFO        C1 CH1 Chroma retry result: 0.220V / 0.744A
+2026-12-17 12:14:56,217  INFO        C1 CH1 100%: 0.220V / 0.744A
+2026-12-17 12:14:58,321  INFO        A1 CH3 100%: 4.405V / 2.405A
+2026-12-17 12:14:58,827  INFO        WT310 100%: Pi=14.950W  PF=0.3975
+2026-12-17 12:15:00,330  INFO      COMBO [4/5]: C1 15V/3.0A + A1 5V/2.4A
+2026-12-17 12:15:00,330  INFO        C1 protocol='PD', checking BC...
+2026-12-17 12:15:03,446  INFO        C1 PD OK: 15.139V  PDO=3
+2026-12-17 12:15:03,447  INFO        A1 protocol='BC1.2', checking BC...
+2026-12-17 12:15:04,448  INFO        A1 BC (5V fixed): 5.000V  PDO=0
+2026-12-17 12:15:05,449  INFO        C1 CH1 check #1: 15.152V (expect 7.5~22.5V)
+2026-12-17 12:15:06,449  INFO        A1 CH3 check #1: 4.939V (expect 2.5~7.5V)
+2026-12-17 12:15:06,450  INFO        Load mode: independent (獨立測試)
+2026-12-17 12:15:06,450  INFO        LOAD 25%
+2026-12-17 12:15:07,451  INFO        CH1 load_on (25%)
+2026-12-17 12:15:08,452  INFO        CH3 load_on (25%)
+2026-12-17 12:15:09,457  INFO        Ramp done: 10 steps × 100ms
+2026-12-17 12:15:12,559  INFO        C1 CH1 25%: 15.057V / 0.741A
+2026-12-17 12:15:14,661  INFO        A1 CH3 25%: 4.721V / 0.604A
+2026-12-17 12:15:15,176  INFO        WT310 25%: Pi=16.670W  PF=0.4149
+2026-12-17 12:15:15,681  INFO        LOAD 50%
+2026-12-17 12:15:16,682  INFO        CH1 load_on (50%)
+2026-12-17 12:15:17,683  INFO        CH3 load_on (50%)
+2026-12-17 12:15:18,689  INFO        Ramp done: 10 steps × 100ms
+2026-12-17 12:15:21,791  INFO        C1 CH1 50%: 14.977V / 1.491A
+2026-12-17 12:15:23,893  INFO        A1 CH3 50%: 4.689V / 1.206A
+2026-12-17 12:15:24,406  INFO        WT310 50%: Pi=32.560W  PF=0.4839
+2026-12-17 12:15:24,910  INFO        LOAD 75%
+2026-12-17 12:15:25,912  INFO        CH1 load_on (75%)
+2026-12-17 12:15:26,914  INFO        CH3 load_on (75%)
+2026-12-17 12:15:27,920  INFO        Ramp done: 10 steps × 100ms
+2026-12-17 12:15:31,021  WARNING     C1 CH1 Chroma reading anomaly: 0.000V (expected ~15V, got <50%), retrying...
+2026-12-17 12:15:33,623  INFO        C1 CH1 Chroma retry result: 4.293V / 0.000A
+2026-12-17 12:15:33,624  INFO        C1 CH1 75%: 4.293V / 0.000A
+2026-12-17 12:15:35,726  INFO        A1 CH3 75%: 4.531V / 1.806A
+2026-12-17 12:15:36,266  INFO        WT310 75%: Pi=48.810W  PF=0.5325
+2026-12-17 12:15:36,771  INFO        LOAD 100%
+2026-12-17 12:15:37,772  INFO        CH1 load_on (100%)
+2026-12-17 12:15:38,772  INFO        CH3 load_on (100%)
+2026-12-17 12:15:39,776  INFO        Ramp done: 10 steps × 100ms
+2026-12-17 12:15:42,878  WARNING     C1 CH1 Chroma reading anomaly: 1.198V (expected ~15V, got <50%), retrying...
+2026-12-17 12:15:45,480  INFO        C1 CH1 Chroma retry result: 14.822V / 2.989A
+2026-12-17 12:15:45,480  INFO        C1 CH1 100%: 14.822V / 2.989A
+2026-12-17 12:15:47,582  INFO        A1 CH3 100%: 4.391V / 2.407A
+2026-12-17 12:15:48,088  INFO        WT310 100%: Pi=65.430W  PF=0.5719
+2026-12-17 12:15:49,591  INFO      COMBO [5/5]: C1 20V/2.25A + A1 5V/2.4A
+2026-12-17 12:15:49,592  INFO        C1 protocol='PD', checking BC...
+2026-12-17 12:16:51,057  WARNING     C1 20V attempt 1 failed: No accepted Lua MISO result for 'PD_20V' before timeout, retrying...
+2026-12-17 12:16:56,172  INFO        C1 PD OK: 20.132V  PDO=4 (retry 1)
+2026-12-17 12:16:56,172  INFO        A1 protocol='BC1.2', checking BC...
+2026-12-17 12:16:57,173  INFO        A1 BC (5V fixed): 5.000V  PDO=0
+2026-12-17 12:16:58,174  INFO        C1 CH1 check #1: 20.140V (expect 10.0~30.0V)
+2026-12-17 12:16:59,175  INFO        A1 CH3 check #1: 4.936V (expect 2.5~7.5V)
+2026-12-17 12:16:59,176  INFO        Load mode: independent (獨立測試)
+2026-12-17 12:16:59,177  INFO        LOAD 25%
+2026-12-17 12:17:00,178  INFO        CH1 load_on (25%)
+2026-12-17 12:17:01,180  INFO        CH3 load_on (25%)
+2026-12-17 12:17:02,184  INFO        Ramp done: 10 steps × 100ms
+2026-12-17 12:17:05,285  WARNING     C1 CH1 Chroma reading anomaly: 2.475V (expected ~20V, got <50%), retrying...
+2026-12-17 12:17:07,887  INFO        C1 CH1 Chroma retry result: 5.070V / 0.547A
+2026-12-17 12:17:07,888  INFO        C1 CH1 25%: 5.070V / 0.547A
+2026-12-17 12:17:09,990  INFO        A1 CH3 25%: 4.724V / 0.603A
+2026-12-17 12:17:10,496  INFO        WT310 25%: Pi=7.369W  PF=0.3367
+2026-12-17 12:17:11,000  INFO        LOAD 50%
+2026-12-17 12:17:12,001  INFO        CH1 load_on (50%)
+2026-12-17 12:17:13,002  INFO        CH3 load_on (50%)
+2026-12-17 12:17:14,005  INFO        Ramp done: 10 steps × 100ms
+2026-12-17 12:17:17,108  WARNING     C1 CH1 Chroma reading anomaly: 5.008V (expected ~20V, got <50%), retrying...
+2026-12-17 12:17:19,709  INFO        C1 CH1 Chroma retry result: 5.008V / 1.116A
+2026-12-17 12:17:19,710  INFO        C1 CH1 50%: 5.008V / 1.116A
+2026-12-17 12:17:21,811  INFO        A1 CH3 50%: 4.697V / 1.205A
+2026-12-17 12:17:22,317  INFO        WT310 50%: Pi=14.295W  PF=0.3909
+2026-12-17 12:17:22,821  INFO        LOAD 75%
+2026-12-17 12:17:23,823  INFO        CH1 load_on (75%)
+2026-12-17 12:17:24,825  INFO        CH3 load_on (75%)
+2026-12-17 12:17:25,829  INFO        Ramp done: 10 steps × 100ms
+2026-12-17 12:17:28,930  WARNING     C1 CH1 Chroma reading anomaly: 4.947V (expected ~20V, got <50%), retrying...
+2026-12-17 12:17:31,532  INFO        C1 CH1 Chroma retry result: 4.947V / 1.671A
+2026-12-17 12:17:31,533  INFO        C1 CH1 75%: 4.947V / 1.671A
+2026-12-17 12:17:33,635  INFO        A1 CH3 75%: 4.539V / 1.807A
+2026-12-17 12:17:34,141  INFO        WT310 75%: Pi=21.260W  PF=0.4407
+2026-12-17 12:17:34,645  INFO        LOAD 100%
+2026-12-17 12:17:35,646  INFO        CH1 load_on (100%)
+2026-12-17 12:17:36,647  INFO        CH3 load_on (100%)
+2026-12-17 12:17:37,650  INFO        Ramp done: 10 steps × 100ms
+2026-12-17 12:17:40,752  WARNING     C1 CH1 Chroma reading anomaly: 4.890V (expected ~20V, got <50%), retrying...
+2026-12-17 12:17:43,353  INFO        C1 CH1 Chroma retry result: 4.888V / 2.241A
+2026-12-17 12:17:43,353  INFO        C1 CH1 100%: 4.888V / 2.241A
+2026-12-17 12:17:45,455  INFO        A1 CH3 100%: 4.400V / 2.409A
+2026-12-17 12:17:45,961  INFO        WT310 100%: Pi=28.640W  PF=0.4717
+2026-12-17 12:17:47,753  INFO      CHROMA DISCONNECTED /dev/ttyUSB1
+2026-12-17 12:17:48,779  INFO      CHROMA DISCONNECTED /dev/ttyUSB0
+2026-12-17 12:17:54,780  INFO      KT002 CLOSED KT002_B
+2026-12-17 12:18:01,781  INFO      KT002 CLOSED KT002_D
+2026-12-17 12:18:08,782  INFO      KT002 CLOSED KT002_C
+2026-12-17 12:18:15,783  INFO      KT002 CLOSED KT002_A
+2026-12-17 12:18:17,784  INFO      WT310 DISCONNECTED
+2026-12-17 12:18:17,785  INFO      EXECUTE END
+2026-12-17 12:18:17,791  INFO      CSV report: /home/pi/Documents/github/DoE6/reports/20261217_121817_C1_A1_A2_PD45_BC5_BC5.csv
+2026-12-17 12:18:18,173  INFO      Excel report: /home/pi/Documents/github/DoE6/reports/20261217_121817_C1_A1_A2_PD45_BC5_BC5.xlsx
+2026-12-17 12:18:18,174  INFO      ✅ SUCCESS: [C1+A1+A2] PD45+BC5+BC5
+2026-12-17 12:18:18,174  INFO      🔧 Deep cleanup between jobs (10s)...
+2026-12-17 12:18:28,174  INFO      execute_by_name: scenario=C1+C2+A1+A2 allocation=PD5+PD5+BC5+PD5
+2026-12-17 12:18:28,175  INFO      ============================================================
+2026-12-17 12:18:28,175  INFO      EXECUTE START  allocation={'C1': 'PD5', 'C2': 'PD5', 'A1': 'BC5', 'A2': 'PD5'}
+2026-12-17 12:18:28,175  INFO      (LOAD_MODE: independent)
+2026-12-17 12:18:28,175  INFO      (MODE: Use provided NO_LOAD data)
+2026-12-17 12:18:28,176  INFO      ============================================================
+2026-12-17 12:18:28,176  INFO      Pre-cleanup: closing any existing connections...
+2026-12-17 12:18:28,176  INFO      CHROMA DISCONNECTED /dev/ttyUSB1
+2026-12-17 12:18:29,177  INFO      CHROMA DISCONNECTED /dev/ttyUSB0
+2026-12-17 12:18:31,178  INFO      Waiting for serial ports to fully release (15s)...
+2026-12-17 12:18:46,178  INFO      Attempting to initialize WT310 before execution...
+2026-12-17 12:18:46,182  INFO      ✅ WT310 initialized: /dev/usbtmc0
+2026-12-17 12:18:46,183  INFO      ============================================================
+2026-12-17 12:18:46,184  INFO      ADDING PROVIDED NO_LOAD DATA (at beginning)
+2026-12-17 12:18:46,184  INFO      ============================================================
+2026-12-17 12:18:46,185  INFO        ✅ NO_LOAD record added: 0.224W
+2026-12-17 12:18:46,185  WARNING   Port C1: allocation value 'PD5' is not a profile name, using port profile 'PD65'
+2026-12-17 12:18:46,185  WARNING   Port C2: allocation value 'PD5' is not a profile name, using port profile 'PD65'
+2026-12-17 12:18:46,186  WARNING   Port A1: allocation value 'BC5' is not a profile name, using port profile 'BC12'
+2026-12-17 12:18:46,186  WARNING   Port A2 not in ports list, skip
+2026-12-17 12:18:46,187  INFO      Ports: ['C1', 'C2', 'A1'] | Combinations: 25
+2026-12-17 12:18:46,187  INFO      Building fresh controllers (after cleanup delay)...
+2026-12-17 12:18:48,188  INFO      Built 4 controllers
+2026-12-17 12:18:48,188  INFO      Extra cleanup delay for Lua state (15s)...
+2026-12-17 12:19:03,189  INFO      Waiting for device reset (5s)...
+2026-12-17 12:19:08,189  INFO      KT002 CONNECT KT002_B (1/4)
+2026-12-17 12:19:35,621  INFO      KT002 RESET KT002_B
+2026-12-17 12:19:43,674  INFO      KT002 DRAIN KT002_B
+2026-12-17 12:19:45,225  INFO      KT002 LUA REGISTERED KT002_B (timeout=5.0s, attempts=3)
+2026-12-17 12:19:45,226  INFO      KT002 CONNECTED KT002_B
+2026-12-17 12:19:45,227  INFO      KT002 CONNECT KT002_D (2/4)
+2026-12-17 12:20:10,203  INFO      KT002 RESET KT002_D
+2026-12-17 12:20:19,406  INFO      KT002 DRAIN KT002_D
+2026-12-17 12:20:20,957  INFO      KT002 LUA REGISTERED KT002_D (timeout=5.0s, attempts=3)
+2026-12-17 12:20:20,957  INFO      KT002 CONNECTED KT002_D
+2026-12-17 12:20:20,958  INFO      KT002 CONNECT KT002_C (3/4)
+2026-12-17 12:20:48,393  INFO      KT002 RESET KT002_C
+2026-12-17 12:20:53,696  INFO      KT002 DRAIN KT002_C
+2026-12-17 12:20:55,248  INFO      KT002 LUA REGISTERED KT002_C (timeout=5.0s, attempts=3)
+2026-12-17 12:20:55,249  INFO      KT002 CONNECTED KT002_C
+2026-12-17 12:20:55,250  INFO      KT002 CONNECT KT002_A (4/4)
+2026-12-17 12:20:55,250  INFO      Device KT002_A is #4, using extended delay (3s)
+2026-12-17 12:21:04,934  INFO      KT002 RESET KT002_A
+2026-12-17 12:21:07,187  INFO      KT002 DRAIN KT002_A
+2026-12-17 12:21:51,450  WARNING   KT002 LUA REGISTER failed, retrying binary protocol: Lua putchar setup ACK 0x80010003 was not received after 5 attempts; recent_headers=[]
+2026-12-17 12:21:56,502  WARNING   KT002 RESET attempt 1/3 failed: expected KT002 acknowledgement 0x80000009 was not received before timeout
+2026-12-17 12:22:04,503  INFO      Device KT002_A is #4, using extended delay (3s)
+2026-12-17 12:22:14,201  INFO      KT002 RESET KT002_A
+2026-12-17 12:22:16,457  INFO      KT002 DRAIN KT002_A
+2026-12-17 12:23:00,720  WARNING   KT002 LUA REGISTER failed, retrying binary protocol: Lua putchar setup ACK 0x80010003 was not received after 5 attempts; recent_headers=[]
+2026-12-17 12:23:05,774  WARNING   KT002 RESET attempt 2/3 failed: expected KT002 acknowledgement 0x80000009 was not received before timeout
+2026-12-17 12:23:13,774  INFO      Device KT002_A is #4, using extended delay (3s)
+2026-12-17 12:23:23,467  INFO      KT002 RESET KT002_A
+2026-12-17 12:23:25,722  INFO      KT002 DRAIN KT002_A
+2026-12-17 12:24:09,984  WARNING   KT002 LUA REGISTER failed, retrying binary protocol: Lua putchar setup ACK 0x80010003 was not received after 5 attempts; recent_headers=[]
+2026-12-17 12:24:15,037  WARNING   KT002 RESET attempt 3/3 failed: expected KT002 acknowledgement 0x80000009 was not received before timeout
+2026-12-17 12:24:20,037  ERROR     KT002 CONNECT FAILED KT002_A: expected KT002 acknowledgement 0x80000009 was not received before timeout
+2026-12-17 12:24:20,038  INFO      CHROMA DISCONNECTED /dev/ttyUSB1
+2026-12-17 12:24:21,038  INFO      CHROMA DISCONNECTED /dev/ttyUSB0
+2026-12-17 12:24:27,039  INFO      KT002 CLOSED KT002_B
+2026-12-17 12:24:34,041  INFO      KT002 CLOSED KT002_D
+2026-12-17 12:24:41,042  INFO      KT002 CLOSED KT002_C
+2026-12-17 12:24:43,043  INFO      KT002 CLOSED KT002_A
+2026-12-17 12:24:45,043  INFO      WT310 DISCONNECTED
+2026-12-17 12:24:45,044  INFO      EXECUTE END
+2026-12-17 12:24:45,044  WARNING   [C1+C2+A1+A2] PD5+PD5+BC5+PD5: Attempt 1 failed: expected KT002 acknowledgement 0x80000009 was not received before timeout
+2026-12-17 12:24:45,045  INFO      🔄 RETRY 1/2: [C1+C2+A1+A2] PD5+PD5+BC5+PD5
+2026-12-17 12:24:47,045  INFO      execute_by_name: scenario=C1+C2+A1+A2 allocation=PD5+PD5+BC5+PD5
+2026-12-17 12:24:47,045  INFO      ============================================================
+2026-12-17 12:24:47,046  INFO      EXECUTE START  allocation={'C1': 'PD5', 'C2': 'PD5', 'A1': 'BC5', 'A2': 'PD5'}
+2026-12-17 12:24:47,046  INFO      (LOAD_MODE: independent)
+2026-12-17 12:24:47,046  INFO      (MODE: Use provided NO_LOAD data)
+2026-12-17 12:24:47,046  INFO      ============================================================
+2026-12-17 12:24:47,046  INFO      Pre-cleanup: closing any existing connections...
+2026-12-17 12:24:47,046  INFO      CHROMA DISCONNECTED /dev/ttyUSB1
+2026-12-17 12:24:48,047  INFO      CHROMA DISCONNECTED /dev/ttyUSB0
+2026-12-17 12:24:50,048  INFO      Waiting for serial ports to fully release (15s)...
+2026-12-17 12:25:05,049  INFO      Attempting to initialize WT310 before execution...
+2026-12-17 12:25:05,054  INFO      ✅ WT310 initialized: /dev/usbtmc0
+2026-12-17 12:25:05,055  INFO      ============================================================
+2026-12-17 12:25:05,056  INFO      ADDING PROVIDED NO_LOAD DATA (at beginning)
+2026-12-17 12:25:05,056  INFO      ============================================================
+2026-12-17 12:25:05,057  INFO        ✅ NO_LOAD record added: 0.224W
+2026-12-17 12:25:05,058  WARNING   Port C1: allocation value 'PD5' is not a profile name, using port profile 'PD65'
+2026-12-17 12:25:05,058  WARNING   Port C2: allocation value 'PD5' is not a profile name, using port profile 'PD65'
+2026-12-17 12:25:05,059  WARNING   Port A1: allocation value 'BC5' is not a profile name, using port profile 'BC12'
+2026-12-17 12:25:05,059  WARNING   Port A2 not in ports list, skip
+2026-12-17 12:25:05,060  INFO      Ports: ['C1', 'C2', 'A1'] | Combinations: 25
+2026-12-17 12:25:05,061  INFO      Building fresh controllers (after cleanup delay)...
+2026-12-17 12:25:07,062  INFO      Built 4 controllers
+2026-12-17 12:25:07,062  INFO      Extra cleanup delay for Lua state (15s)...
+2026-12-17 12:25:22,063  INFO      Waiting for device reset (5s)...
+2026-12-17 12:25:27,063  INFO      KT002 CONNECT KT002_B (1/4)
+2026-12-17 12:25:49,741  INFO      KT002 RESET KT002_B
+2026-12-17 12:25:58,994  INFO      KT002 DRAIN KT002_B
+2026-12-17 12:26:00,545  INFO      KT002 LUA REGISTERED KT002_B (timeout=5.0s, attempts=3)
+2026-12-17 12:26:00,545  INFO      KT002 CONNECTED KT002_B
+2026-12-17 12:26:00,546  INFO      KT002 CONNECT KT002_D (2/4)
+2026-12-17 12:26:09,225  INFO      KT002 RESET KT002_D
+2026-12-17 12:26:11,479  INFO      KT002 DRAIN KT002_D
+2026-12-17 12:26:28,636  WARNING   KT002 LUA REGISTER failed, retrying binary protocol: Lua putchar setup ACK 0x80010003 was not received after 3 attempts; recent_headers=[]
+2026-12-17 12:26:33,687  WARNING   KT002 RESET attempt 1/3 failed: expected KT002 acknowledgement 0x80000009 was not received before timeout
+2026-12-17 12:26:50,364  INFO      KT002 RESET KT002_D
+2026-12-17 12:26:52,618  INFO      KT002 DRAIN KT002_D
+2026-12-17 12:27:09,775  WARNING   KT002 LUA REGISTER failed, retrying binary protocol: Lua putchar setup ACK 0x80010003 was not received after 3 attempts; recent_headers=[]
+2026-12-17 12:27:14,827  WARNING   KT002 RESET attempt 2/3 failed: expected KT002 acknowledgement 0x80000009 was not received before timeout
+2026-12-17 12:27:31,514  INFO      KT002 RESET KT002_D
+2026-12-17 12:27:33,768  INFO      KT002 DRAIN KT002_D
+2026-12-17 12:27:50,926  WARNING   KT002 LUA REGISTER failed, retrying binary protocol: Lua putchar setup ACK 0x80010003 was not received after 3 attempts; recent_headers=[]
+2026-12-17 12:27:55,977  WARNING   KT002 RESET attempt 3/3 failed: expected KT002 acknowledgement 0x80000009 was not received before timeout
+2026-12-17 12:28:00,978  ERROR     KT002 CONNECT FAILED KT002_D: expected KT002 acknowledgement 0x80000009 was not received before timeout
+2026-12-17 12:28:00,979  INFO      CHROMA DISCONNECTED /dev/ttyUSB1
+2026-12-17 12:28:01,980  INFO      CHROMA DISCONNECTED /dev/ttyUSB0
+2026-12-17 12:28:07,980  INFO      KT002 CLOSED KT002_B
+2026-12-17 12:28:09,981  INFO      KT002 CLOSED KT002_D
+2026-12-17 12:28:11,982  INFO      KT002 CLOSED KT002_C
+2026-12-17 12:28:13,982  INFO      KT002 CLOSED KT002_A
+2026-12-17 12:28:15,983  INFO      WT310 DISCONNECTED
+2026-12-17 12:28:15,984  INFO      EXECUTE END
+2026-12-17 12:28:15,985  WARNING   [C1+C2+A1+A2] PD5+PD5+BC5+PD5: Attempt 2 failed: expected KT002 acknowledgement 0x80000009 was not received before timeout
+2026-12-17 12:28:15,985  INFO      🔄 RETRY 2/2: [C1+C2+A1+A2] PD5+PD5+BC5+PD5
+2026-12-17 12:28:17,986  INFO      execute_by_name: scenario=C1+C2+A1+A2 allocation=PD5+PD5+BC5+PD5
+2026-12-17 12:28:17,986  INFO      ============================================================
+2026-12-17 12:28:17,987  INFO      EXECUTE START  allocation={'C1': 'PD5', 'C2': 'PD5', 'A1': 'BC5', 'A2': 'PD5'}
+2026-12-17 12:28:17,987  INFO      (LOAD_MODE: independent)
+2026-12-17 12:28:17,987  INFO      (MODE: Use provided NO_LOAD data)
+2026-12-17 12:28:17,987  INFO      ============================================================
+2026-12-17 12:28:17,987  INFO      Pre-cleanup: closing any existing connections...
+2026-12-17 12:28:17,988  INFO      CHROMA DISCONNECTED /dev/ttyUSB1
+2026-12-17 12:28:18,988  INFO      CHROMA DISCONNECTED /dev/ttyUSB0
+2026-12-17 12:28:20,989  INFO      Waiting for serial ports to fully release (15s)...
+2026-12-17 12:28:35,989  INFO      Attempting to initialize WT310 before execution...
+2026-12-17 12:28:35,991  INFO      ✅ WT310 initialized: /dev/usbtmc0
+2026-12-17 12:28:35,992  INFO      ============================================================
+2026-12-17 12:28:35,992  INFO      ADDING PROVIDED NO_LOAD DATA (at beginning)
+2026-12-17 12:28:35,992  INFO      ============================================================
+2026-12-17 12:28:35,993  INFO        ✅ NO_LOAD record added: 0.224W
+2026-12-17 12:28:35,993  WARNING   Port C1: allocation value 'PD5' is not a profile name, using port profile 'PD65'
+2026-12-17 12:28:35,993  WARNING   Port C2: allocation value 'PD5' is not a profile name, using port profile 'PD65'
+2026-12-17 12:28:35,993  WARNING   Port A1: allocation value 'BC5' is not a profile name, using port profile 'BC12'
+2026-12-17 12:28:35,993  WARNING   Port A2 not in ports list, skip
+2026-12-17 12:28:35,994  INFO      Ports: ['C1', 'C2', 'A1'] | Combinations: 25
+2026-12-17 12:28:35,994  INFO      Building fresh controllers (after cleanup delay)...
+2026-12-17 12:28:37,994  INFO      Built 4 controllers
+2026-12-17 12:28:37,995  INFO      Extra cleanup delay for Lua state (15s)...
+2026-12-17 12:28:52,995  INFO      Waiting for device reset (5s)...
+2026-12-17 12:28:57,995  INFO      KT002 CONNECT KT002_B (1/4)
+2026-12-17 12:29:23,672  INFO      KT002 RESET KT002_B
+2026-12-17 12:29:32,875  INFO      KT002 DRAIN KT002_B
+2026-12-17 12:29:33,776  INFO      KT002 LUA REGISTERED KT002_B (timeout=5.0s, attempts=3)
+2026-12-17 12:29:33,777  INFO      KT002 CONNECTED KT002_B
+2026-12-17 12:29:33,777  INFO      KT002 CONNECT KT002_D (2/4)
+2026-12-17 12:29:42,455  INFO      KT002 RESET KT002_D
+2026-12-17 12:29:44,709  INFO      KT002 DRAIN KT002_D
+2026-12-17 12:30:01,865  WARNING   KT002 LUA REGISTER failed, retrying binary protocol: Lua putchar setup ACK 0x80010003 was not received after 3 attempts; recent_headers=[]
+2026-12-17 12:30:06,918  WARNING   KT002 RESET attempt 1/3 failed: expected KT002 acknowledgement 0x80000009 was not received before timeout
+2026-12-17 12:30:23,596  INFO      KT002 RESET KT002_D
+2026-12-17 12:30:25,849  INFO      KT002 DRAIN KT002_D
+2026-12-17 12:30:43,005  WARNING   KT002 LUA REGISTER failed, retrying binary protocol: Lua putchar setup ACK 0x80010003 was not received after 3 attempts; recent_headers=[]
+2026-12-17 12:30:48,059  WARNING   KT002 RESET attempt 2/3 failed: expected KT002 acknowledgement 0x80000009 was not received before timeout
+2026-12-17 12:31:04,736  INFO      KT002 RESET KT002_D
+2026-12-17 12:31:06,990  INFO      KT002 DRAIN KT002_D
+2026-12-17 12:31:24,147  WARNING   KT002 LUA REGISTER failed, retrying binary protocol: Lua putchar setup ACK 0x80010003 was not received after 3 attempts; recent_headers=[]
+2026-12-17 12:31:29,200  WARNING   KT002 RESET attempt 3/3 failed: expected KT002 acknowledgement 0x80000009 was not received before timeout
+2026-12-17 12:31:34,200  ERROR     KT002 CONNECT FAILED KT002_D: expected KT002 acknowledgement 0x80000009 was not received before timeout
+2026-12-17 12:31:34,201  INFO      CHROMA DISCONNECTED /dev/ttyUSB1
+2026-12-17 12:31:35,202  INFO      CHROMA DISCONNECTED /dev/ttyUSB0
+2026-12-17 12:31:41,202  INFO      KT002 CLOSED KT002_B
+2026-12-17 12:31:43,203  INFO      KT002 CLOSED KT002_D
+2026-12-17 12:31:45,203  INFO      KT002 CLOSED KT002_C
+2026-12-17 12:31:47,204  INFO      KT002 CLOSED KT002_A
+2026-12-17 12:31:49,205  INFO      WT310 DISCONNECTED
+2026-12-17 12:31:49,205  INFO      EXECUTE END
+2026-12-17 12:31:49,206  ERROR     ❌ FAILED after 3 attempts: expected KT002 acknowledgement 0x80000009 was not received before timeout
+2026-12-17 12:31:49,206  INFO      🔧 Deep cleanup between jobs (10s)...
+2026-12-17 12:31:59,206  INFO      execute_by_name: scenario=C3+A1 allocation=BC5v1.5A+BC5v1.5A
+2026-12-17 12:31:59,207  INFO      ============================================================
+2026-12-17 12:31:59,207  INFO      EXECUTE START  allocation={'C3': 'BC5v1.5A', 'A1': 'BC5v1.5A'}
+2026-12-17 12:31:59,207  INFO      (LOAD_MODE: independent)
+2026-12-17 12:31:59,208  INFO      (MODE: Use provided NO_LOAD data)
+2026-12-17 12:31:59,208  INFO      ============================================================
+2026-12-17 12:31:59,208  INFO      Pre-cleanup: closing any existing connections...
+2026-12-17 12:31:59,208  INFO      CHROMA DISCONNECTED /dev/ttyUSB1
+2026-12-17 12:32:00,209  INFO      CHROMA DISCONNECTED /dev/ttyUSB0
+2026-12-17 12:32:02,209  INFO      Waiting for serial ports to fully release (15s)...
+2026-12-17 12:32:17,210  INFO      Attempting to initialize WT310 before execution...
+2026-12-17 12:32:17,214  INFO      ✅ WT310 initialized: /dev/usbtmc0
+2026-12-17 12:32:17,215  INFO      ============================================================
+2026-12-17 12:32:17,216  INFO      ADDING PROVIDED NO_LOAD DATA (at beginning)
+2026-12-17 12:32:17,216  INFO      ============================================================
+2026-12-17 12:32:17,224  INFO        ✅ NO_LOAD record added: 0.224W
+2026-12-17 12:32:17,230  INFO      Ports: ['C3', 'A1'] | Combinations: 1
+2026-12-17 12:32:17,231  INFO      Building fresh controllers (after cleanup delay)...
+2026-12-17 12:32:19,231  INFO      Built 4 controllers
+2026-12-17 12:32:19,232  INFO      Extra cleanup delay for Lua state (15s)...
+2026-12-17 12:32:34,232  INFO      Waiting for device reset (5s)...
+2026-12-17 12:32:39,233  INFO      KT002 CONNECT KT002_B (1/4)
+2026-12-17 12:33:04,457  INFO      KT002 RESET KT002_B
+2026-12-17 12:33:13,661  INFO      KT002 DRAIN KT002_B
+2026-12-17 12:33:14,461  INFO      KT002 LUA REGISTERED KT002_B (timeout=5.0s, attempts=3)
+2026-12-17 12:33:14,462  INFO      KT002 CONNECTED KT002_B
+2026-12-17 12:33:14,462  INFO      KT002 CONNECT KT002_D (2/4)
+2026-12-17 12:33:23,148  INFO      KT002 RESET KT002_D
+2026-12-17 12:33:25,404  INFO      KT002 DRAIN KT002_D
+2026-12-17 12:33:42,563  WARNING   KT002 LUA REGISTER failed, retrying binary protocol: Lua putchar setup ACK 0x80010003 was not received after 3 attempts; recent_headers=[]
+2026-12-17 12:33:47,615  WARNING   KT002 RESET attempt 1/3 failed: expected KT002 acknowledgement 0x80000009 was not received before timeout
+2026-12-17 12:34:04,294  INFO      KT002 RESET KT002_D
+2026-12-17 12:34:06,548  INFO      KT002 DRAIN KT002_D
+2026-12-17 12:34:23,705  WARNING   KT002 LUA REGISTER failed, retrying binary protocol: Lua putchar setup ACK 0x80010003 was not received after 3 attempts; recent_headers=[]
+2026-12-17 12:34:28,756  WARNING   KT002 RESET attempt 2/3 failed: expected KT002 acknowledgement 0x80000009 was not received before timeout
+2026-12-17 12:34:45,434  INFO      KT002 RESET KT002_D
+2026-12-17 12:34:47,688  INFO      KT002 DRAIN KT002_D
+2026-12-17 12:35:04,847  WARNING   KT002 LUA REGISTER failed, retrying binary protocol: Lua putchar setup ACK 0x80010003 was not received after 3 attempts; recent_headers=[]
+2026-12-17 12:35:09,900  WARNING   KT002 RESET attempt 3/3 failed: expected KT002 acknowledgement 0x80000009 was not received before timeout
+2026-12-17 12:35:14,901  ERROR     KT002 CONNECT FAILED KT002_D: expected KT002 acknowledgement 0x80000009 was not received before timeout
+2026-12-17 12:35:14,902  INFO      CHROMA DISCONNECTED /dev/ttyUSB1
+2026-12-17 12:35:15,903  INFO      CHROMA DISCONNECTED /dev/ttyUSB0
+2026-12-17 12:35:21,904  INFO      KT002 CLOSED KT002_B
+2026-12-17 12:35:23,905  INFO      KT002 CLOSED KT002_D
+2026-12-17 12:35:25,905  INFO      KT002 CLOSED KT002_C
+2026-12-17 12:35:27,906  INFO      KT002 CLOSED KT002_A
+2026-12-17 12:35:29,906  INFO      WT310 DISCONNECTED
+2026-12-17 12:35:29,907  INFO      EXECUTE END
+2026-12-17 12:35:29,909  WARNING   [C3+A1] BC5v1.5A+BC5v1.5A: Attempt 1 failed: expected KT002 acknowledgement 0x80000009 was not received before timeout
+2026-12-17 12:35:29,909  INFO      🔄 RETRY 1/2: [C3+A1] BC5v1.5A+BC5v1.5A
+2026-12-17 12:35:31,910  INFO      execute_by_name: scenario=C3+A1 allocation=BC5v1.5A+BC5v1.5A
+2026-12-17 12:35:31,910  INFO      ============================================================
+2026-12-17 12:35:31,911  INFO      EXECUTE START  allocation={'C3': 'BC5v1.5A', 'A1': 'BC5v1.5A'}
+2026-12-17 12:35:31,911  INFO      (LOAD_MODE: independent)
+2026-12-17 12:35:31,911  INFO      (MODE: Use provided NO_LOAD data)
+2026-12-17 12:35:31,911  INFO      ============================================================
+2026-12-17 12:35:31,911  INFO      Pre-cleanup: closing any existing connections...
+2026-12-17 12:35:31,912  INFO      CHROMA DISCONNECTED /dev/ttyUSB1
+2026-12-17 12:35:32,912  INFO      CHROMA DISCONNECTED /dev/ttyUSB0
+2026-12-17 12:35:34,913  INFO      Waiting for serial ports to fully release (15s)...
+2026-12-17 12:35:49,913  INFO      Attempting to initialize WT310 before execution...
+2026-12-17 12:35:49,915  INFO      ✅ WT310 initialized: /dev/usbtmc0
+2026-12-17 12:35:49,916  INFO      ============================================================
+2026-12-17 12:35:49,916  INFO      ADDING PROVIDED NO_LOAD DATA (at beginning)
+2026-12-17 12:35:49,916  INFO      ============================================================
+2026-12-17 12:35:49,922  INFO        ✅ NO_LOAD record added: 0.224W
+2026-12-17 12:35:49,922  INFO      Ports: ['C3', 'A1'] | Combinations: 1
+2026-12-17 12:35:49,923  INFO      Building fresh controllers (after cleanup delay)...
+2026-12-17 12:35:51,924  INFO      Built 4 controllers
+2026-12-17 12:35:51,924  INFO      Extra cleanup delay for Lua state (15s)...
+2026-12-17 12:36:06,925  INFO      Waiting for device reset (5s)...
+2026-12-17 12:36:11,926  INFO      KT002 CONNECT KT002_B (1/4)
+2026-12-17 12:36:38,801  INFO      KT002 RESET KT002_B
+2026-12-17 12:36:45,403  INFO      KT002 DRAIN KT002_B
+2026-12-17 12:36:46,954  INFO      KT002 LUA REGISTERED KT002_B (timeout=5.0s, attempts=3)
+2026-12-17 12:36:46,955  INFO      KT002 CONNECTED KT002_B
+2026-12-17 12:36:46,955  INFO      KT002 CONNECT KT002_D (2/4)
+2026-12-17 12:36:55,630  INFO      KT002 RESET KT002_D
+2026-12-17 12:36:57,884  INFO      KT002 DRAIN KT002_D
+2026-12-17 12:37:15,040  WARNING   KT002 LUA REGISTER failed, retrying binary protocol: Lua putchar setup ACK 0x80010003 was not received after 3 attempts; recent_headers=[]
+2026-12-17 12:37:20,092  WARNING   KT002 RESET attempt 1/3 failed: expected KT002 acknowledgement 0x80000009 was not received before timeout
+2026-12-17 12:37:36,770  INFO      KT002 RESET KT002_D
+2026-12-17 12:37:39,024  INFO      KT002 DRAIN KT002_D
+2026-12-17 12:37:56,180  WARNING   KT002 LUA REGISTER failed, retrying binary protocol: Lua putchar setup ACK 0x80010003 was not received after 3 attempts; recent_headers=[]
+2026-12-17 12:38:01,233  WARNING   KT002 RESET attempt 2/3 failed: expected KT002 acknowledgement 0x80000009 was not received before timeout
+2026-12-17 12:38:17,910  INFO      KT002 RESET KT002_D
+2026-12-17 12:38:20,165  INFO      KT002 DRAIN KT002_D
+2026-12-17 12:38:37,324  WARNING   KT002 LUA REGISTER failed, retrying binary protocol: Lua putchar setup ACK 0x80010003 was not received after 3 attempts; recent_headers=[]
+2026-12-17 12:38:42,377  WARNING   KT002 RESET attempt 3/3 failed: expected KT002 acknowledgement 0x80000009 was not received before timeout
+2026-12-17 12:38:47,378  ERROR     KT002 CONNECT FAILED KT002_D: expected KT002 acknowledgement 0x80000009 was not received before timeout
+2026-12-17 12:38:47,378  INFO      CHROMA DISCONNECTED /dev/ttyUSB1
+2026-12-17 12:38:48,379  INFO      CHROMA DISCONNECTED /dev/ttyUSB0
+2026-12-17 12:38:54,379  INFO      KT002 CLOSED KT002_B
+2026-12-17 12:38:56,380  INFO      KT002 CLOSED KT002_D
+2026-12-17 12:38:58,380  INFO      KT002 CLOSED KT002_C
+2026-12-17 12:39:00,381  INFO      KT002 CLOSED KT002_A
+2026-12-17 12:39:02,382  INFO      WT310 DISCONNECTED
+2026-12-17 12:39:02,382  INFO      EXECUTE END
+2026-12-17 12:39:02,383  WARNING   [C3+A1] BC5v1.5A+BC5v1.5A: Attempt 2 failed: expected KT002 acknowledgement 0x80000009 was not received before timeout
+2026-12-17 12:39:02,383  INFO      🔄 RETRY 2/2: [C3+A1] BC5v1.5A+BC5v1.5A
+2026-12-17 12:39:04,384  INFO      execute_by_name: scenario=C3+A1 allocation=BC5v1.5A+BC5v1.5A
+2026-12-17 12:39:04,384  INFO      ============================================================
+2026-12-17 12:39:04,384  INFO      EXECUTE START  allocation={'C3': 'BC5v1.5A', 'A1': 'BC5v1.5A'}
+2026-12-17 12:39:04,385  INFO      (LOAD_MODE: independent)
+2026-12-17 12:39:04,385  INFO      (MODE: Use provided NO_LOAD data)
+2026-12-17 12:39:04,385  INFO      ============================================================
+2026-12-17 12:39:04,385  INFO      Pre-cleanup: closing any existing connections...
+2026-12-17 12:39:04,385  INFO      CHROMA DISCONNECTED /dev/ttyUSB1
+2026-12-17 12:39:05,386  INFO      CHROMA DISCONNECTED /dev/ttyUSB0
+2026-12-17 12:39:07,386  INFO      Waiting for serial ports to fully release (15s)...
+2026-12-17 12:39:22,387  INFO      Attempting to initialize WT310 before execution...
+2026-12-17 12:39:22,391  INFO      ✅ WT310 initialized: /dev/usbtmc0
+2026-12-17 12:39:22,392  INFO      ============================================================
+2026-12-17 12:39:22,392  INFO      ADDING PROVIDED NO_LOAD DATA (at beginning)
+2026-12-17 12:39:22,393  INFO      ============================================================
+2026-12-17 12:39:22,393  INFO        ✅ NO_LOAD record added: 0.224W
+2026-12-17 12:39:22,394  INFO      Ports: ['C3', 'A1'] | Combinations: 1
+2026-12-17 12:39:22,394  INFO      Building fresh controllers (after cleanup delay)...
+2026-12-17 12:39:24,395  INFO      Built 4 controllers
+2026-12-17 12:39:24,396  INFO      Extra cleanup delay for Lua state (15s)...
+2026-12-17 12:39:39,397  INFO      Waiting for device reset (5s)...
+2026-12-17 12:39:44,398  INFO      KT002 CONNECT KT002_B (1/4)
+2026-12-17 12:39:53,079  INFO      KT002 RESET KT002_B
+2026-12-17 12:39:55,335  INFO      KT002 DRAIN KT002_B
+2026-12-17 12:40:12,497  WARNING   KT002 LUA REGISTER failed, retrying binary protocol: Lua putchar setup ACK 0x80010003 was not received after 3 attempts; recent_headers=[]
+2026-12-17 12:40:17,549  WARNING   KT002 RESET attempt 1/3 failed: expected KT002 acknowledgement 0x80000009 was not received before timeout
+2026-12-17 12:40:34,223  INFO      KT002 RESET KT002_B
+2026-12-17 12:40:36,477  INFO      KT002 DRAIN KT002_B
+2026-12-17 12:40:53,636  WARNING   KT002 LUA REGISTER failed, retrying binary protocol: Lua putchar setup ACK 0x80010003 was not received after 3 attempts; recent_headers=[]
+2026-12-17 12:40:58,688  WARNING   KT002 RESET attempt 2/3 failed: expected KT002 acknowledgement 0x80000009 was not received before timeout
+2026-12-17 12:41:15,364  INFO      KT002 RESET KT002_B
+2026-12-17 12:41:17,618  INFO      KT002 DRAIN KT002_B
+2026-12-17 12:41:34,772  WARNING   KT002 LUA REGISTER failed, retrying binary protocol: Lua putchar setup ACK 0x80010003 was not received after 3 attempts; recent_headers=[]
+2026-12-17 12:41:39,825  WARNING   KT002 RESET attempt 3/3 failed: expected KT002 acknowledgement 0x80000009 was not received before timeout
+2026-12-17 12:41:44,826  ERROR     KT002 CONNECT FAILED KT002_B: expected KT002 acknowledgement 0x80000009 was not received before timeout
+2026-12-17 12:41:44,827  INFO      CHROMA DISCONNECTED /dev/ttyUSB1
+2026-12-17 12:41:45,836  INFO      CHROMA DISCONNECTED /dev/ttyUSB0
+2026-12-17 12:41:46,837  INFO      KT002 CLOSED KT002_B
+2026-12-17 12:41:48,837  INFO      KT002 CLOSED KT002_D
+2026-12-17 12:41:50,838  INFO      KT002 CLOSED KT002_C
+2026-12-17 12:41:52,839  INFO      KT002 CLOSED KT002_A
+2026-12-17 12:41:54,840  INFO      WT310 DISCONNECTED
+2026-12-17 12:41:54,840  INFO      EXECUTE END
+2026-12-17 12:41:54,840  ERROR     ❌ FAILED after 3 attempts: expected KT002 acknowledgement 0x80000009 was not received before timeout
+2026-12-17 12:41:54,841  INFO      🔧 Deep cleanup between jobs (10s)...
+2026-12-17 12:42:04,841  INFO      execute_by_name: scenario=C2+C3+A1 allocation=PD45+BC5v1.5A+BC5v1.5A
+2026-12-17 12:42:04,842  INFO      ============================================================
+2026-12-17 12:42:04,842  INFO      EXECUTE START  allocation={'C2': 'PD45', 'C3': 'BC5v1.5A', 'A1': 'BC5v1.5A'}
+2026-12-17 12:42:04,842  INFO      (LOAD_MODE: independent)
+2026-12-17 12:42:04,842  INFO      (MODE: Use provided NO_LOAD data)
+2026-12-17 12:42:04,843  INFO      ============================================================
+2026-12-17 12:42:04,843  INFO      Pre-cleanup: closing any existing connections...
+2026-12-17 12:42:04,843  INFO      CHROMA DISCONNECTED /dev/ttyUSB1
+2026-12-17 12:42:05,843  INFO      CHROMA DISCONNECTED /dev/ttyUSB0
+2026-12-17 12:42:07,844  INFO      Waiting for serial ports to fully release (15s)...
+2026-12-17 12:42:22,844  INFO      Attempting to initialize WT310 before execution...
+2026-12-17 12:42:22,849  INFO      ✅ WT310 initialized: /dev/usbtmc0
+2026-12-17 12:42:22,849  INFO      ============================================================
+2026-12-17 12:42:22,849  INFO      ADDING PROVIDED NO_LOAD DATA (at beginning)
+2026-12-17 12:42:22,849  INFO      ============================================================
+2026-12-17 12:42:22,850  INFO        ✅ NO_LOAD record added: 0.224W
+2026-12-17 12:42:22,850  INFO      Ports: ['C2', 'C3', 'A1'] | Combinations: 5
+2026-12-17 12:42:22,851  INFO      Building fresh controllers (after cleanup delay)...
+2026-12-17 12:42:24,851  INFO      Built 4 controllers
+2026-12-17 12:42:24,852  INFO      Extra cleanup delay for Lua state (15s)...
+2026-12-17 12:42:39,852  INFO      Waiting for device reset (5s)...
+2026-12-17 12:42:44,853  INFO      KT002 CONNECT KT002_B (1/4)
+2026-12-17 12:42:53,526  INFO      KT002 RESET KT002_B
+2026-12-17 12:42:55,780  INFO      KT002 DRAIN KT002_B
+2026-12-17 12:43:12,936  WARNING   KT002 LUA REGISTER failed, retrying binary protocol: Lua putchar setup ACK 0x80010003 was not received after 3 attempts; recent_headers=[]
+2026-12-17 12:43:17,989  WARNING   KT002 RESET attempt 1/3 failed: expected KT002 acknowledgement 0x80000009 was not received before timeout
+2026-12-17 12:43:34,670  INFO      KT002 RESET KT002_B
+2026-12-17 12:43:36,926  INFO      KT002 DRAIN KT002_B
+2026-12-17 12:43:54,084  WARNING   KT002 LUA REGISTER failed, retrying binary protocol: Lua putchar setup ACK 0x80010003 was not received after 3 attempts; recent_headers=[]
+2026-12-17 12:43:59,137  WARNING   KT002 RESET attempt 2/3 failed: expected KT002 acknowledgement 0x80000009 was not received before timeout
+2026-12-17 12:44:15,819  INFO      KT002 RESET KT002_B
+2026-12-17 12:44:18,074  INFO      KT002 DRAIN KT002_B
+2026-12-17 12:44:35,231  WARNING   KT002 LUA REGISTER failed, retrying binary protocol: Lua putchar setup ACK 0x80010003 was not received after 3 attempts; recent_headers=[]
+2026-12-17 12:44:40,283  WARNING   KT002 RESET attempt 3/3 failed: expected KT002 acknowledgement 0x80000009 was not received before timeout
+2026-12-17 12:44:45,284  ERROR     KT002 CONNECT FAILED KT002_B: expected KT002 acknowledgement 0x80000009 was not received before timeout
+2026-12-17 12:44:45,284  INFO      CHROMA DISCONNECTED /dev/ttyUSB1
+2026-12-17 12:44:46,285  INFO      CHROMA DISCONNECTED /dev/ttyUSB0
+2026-12-17 12:44:47,286  INFO      KT002 CLOSED KT002_B
+2026-12-17 12:44:49,287  INFO      KT002 CLOSED KT002_D
+2026-12-17 12:44:51,287  INFO      KT002 CLOSED KT002_C
+2026-12-17 12:44:53,288  INFO      KT002 CLOSED KT002_A
+2026-12-17 12:44:55,289  INFO      WT310 DISCONNECTED
+2026-12-17 12:44:55,290  INFO      EXECUTE END
+2026-12-17 12:44:55,290  WARNING   [C2+C3+A1] PD45+BC5v1.5A+BC5v1.5A: Attempt 1 failed: expected KT002 acknowledgement 0x80000009 was not received before timeout
+2026-12-17 12:44:55,291  INFO      🔄 RETRY 1/2: [C2+C3+A1] PD45+BC5v1.5A+BC5v1.5A
+2026-12-17 12:44:57,292  INFO      execute_by_name: scenario=C2+C3+A1 allocation=PD45+BC5v1.5A+BC5v1.5A
+2026-12-17 12:44:57,292  INFO      ============================================================
+2026-12-17 12:44:57,292  INFO      EXECUTE START  allocation={'C2': 'PD45', 'C3': 'BC5v1.5A', 'A1': 'BC5v1.5A'}
+2026-12-17 12:44:57,293  INFO      (LOAD_MODE: independent)
+2026-12-17 12:44:57,293  INFO      (MODE: Use provided NO_LOAD data)
+2026-12-17 12:44:57,293  INFO      ============================================================
+2026-12-17 12:44:57,293  INFO      Pre-cleanup: closing any existing connections...
+2026-12-17 12:44:57,293  INFO      CHROMA DISCONNECTED /dev/ttyUSB1
+2026-12-17 12:44:58,294  INFO      CHROMA DISCONNECTED /dev/ttyUSB0
+2026-12-17 12:45:00,294  INFO      Waiting for serial ports to fully release (15s)...
+2026-12-17 12:45:15,295  INFO      Attempting to initialize WT310 before execution...
+2026-12-17 12:45:15,297  INFO      ✅ WT310 initialized: /dev/usbtmc0
+2026-12-17 12:45:15,298  INFO      ============================================================
+2026-12-17 12:45:15,298  INFO      ADDING PROVIDED NO_LOAD DATA (at beginning)
+2026-12-17 12:45:15,298  INFO      ============================================================
+2026-12-17 12:45:15,298  INFO        ✅ NO_LOAD record added: 0.224W
+2026-12-17 12:45:15,299  INFO      Ports: ['C2', 'C3', 'A1'] | Combinations: 5
+2026-12-17 12:45:15,299  INFO      Building fresh controllers (after cleanup delay)...
+2026-12-17 12:45:17,299  INFO      Built 4 controllers
+2026-12-17 12:45:17,300  INFO      Extra cleanup delay for Lua state (15s)...
+2026-12-17 12:45:32,301  INFO      Waiting for device reset (5s)...
+2026-12-17 12:45:37,302  INFO      KT002 CONNECT KT002_B (1/4)
+2026-12-17 12:45:45,976  INFO      KT002 RESET KT002_B
+2026-12-17 12:45:48,230  INFO      KT002 DRAIN KT002_B
+2026-12-17 12:46:05,386  WARNING   KT002 LUA REGISTER failed, retrying binary protocol: Lua putchar setup ACK 0x80010003 was not received after 3 attempts; recent_headers=[]
+2026-12-17 12:46:10,439  WARNING   KT002 RESET attempt 1/3 failed: expected KT002 acknowledgement 0x80000009 was not received before timeout
+2026-12-17 12:46:27,113  INFO      KT002 RESET KT002_B
+2026-12-17 12:46:29,367  INFO      KT002 DRAIN KT002_B
+2026-12-17 12:46:46,522  WARNING   KT002 LUA REGISTER failed, retrying binary protocol: Lua putchar setup ACK 0x80010003 was not received after 3 attempts; recent_headers=[]
+2026-12-17 12:46:51,574  WARNING   KT002 RESET attempt 2/3 failed: expected KT002 acknowledgement 0x80000009 was not received before timeout
+2026-12-17 12:47:08,248  INFO      KT002 RESET KT002_B
+2026-12-17 12:47:10,503  INFO      KT002 DRAIN KT002_B
+2026-12-17 12:47:27,658  WARNING   KT002 LUA REGISTER failed, retrying binary protocol: Lua putchar setup ACK 0x80010003 was not received after 3 attempts; recent_headers=[]
+2026-12-17 12:47:32,711  WARNING   KT002 RESET attempt 3/3 failed: expected KT002 acknowledgement 0x80000009 was not received before timeout
+2026-12-17 12:47:37,712  ERROR     KT002 CONNECT FAILED KT002_B: expected KT002 acknowledgement 0x80000009 was not received before timeout
+2026-12-17 12:47:37,713  INFO      CHROMA DISCONNECTED /dev/ttyUSB1
+2026-12-17 12:47:38,714  INFO      CHROMA DISCONNECTED /dev/ttyUSB0
+2026-12-17 12:47:39,715  INFO      KT002 CLOSED KT002_B
+2026-12-17 12:47:41,716  INFO      KT002 CLOSED KT002_D
+2026-12-17 12:47:43,716  INFO      KT002 CLOSED KT002_C
+2026-12-17 12:47:45,717  INFO      KT002 CLOSED KT002_A
+2026-12-17 12:47:47,718  INFO      WT310 DISCONNECTED
+2026-12-17 12:47:47,718  INFO      EXECUTE END
+2026-12-17 12:47:47,719  WARNING   [C2+C3+A1] PD45+BC5v1.5A+BC5v1.5A: Attempt 2 failed: expected KT002 acknowledgement 0x80000009 was not received before timeout
+2026-12-17 12:47:47,719  INFO      🔄 RETRY 2/2: [C2+C3+A1] PD45+BC5v1.5A+BC5v1.5A
+2026-12-17 12:47:49,719  INFO      execute_by_name: scenario=C2+C3+A1 allocation=PD45+BC5v1.5A+BC5v1.5A
+2026-12-17 12:47:49,720  INFO      ============================================================
+2026-12-17 12:47:49,720  INFO      EXECUTE START  allocation={'C2': 'PD45', 'C3': 'BC5v1.5A', 'A1': 'BC5v1.5A'}
+2026-12-17 12:47:49,720  INFO      (LOAD_MODE: independent)
+2026-12-17 12:47:49,721  INFO      (MODE: Use provided NO_LOAD data)
+2026-12-17 12:47:49,721  INFO      ============================================================
+2026-12-17 12:47:49,721  INFO      Pre-cleanup: closing any existing connections...
+2026-12-17 12:47:49,721  INFO      CHROMA DISCONNECTED /dev/ttyUSB1
+2026-12-17 12:47:50,722  INFO      CHROMA DISCONNECTED /dev/ttyUSB0
+2026-12-17 12:47:52,722  INFO      Waiting for serial ports to fully release (15s)...
+2026-12-17 12:48:07,723  INFO      Attempting to initialize WT310 before execution...
+2026-12-17 12:48:07,725  INFO      ✅ WT310 initialized: /dev/usbtmc0
+2026-12-17 12:48:07,726  INFO      ============================================================
+2026-12-17 12:48:07,726  INFO      ADDING PROVIDED NO_LOAD DATA (at beginning)
+2026-12-17 12:48:07,726  INFO      ============================================================
+2026-12-17 12:48:07,726  INFO        ✅ NO_LOAD record added: 0.224W
+2026-12-17 12:48:07,727  INFO      Ports: ['C2', 'C3', 'A1'] | Combinations: 5
+2026-12-17 12:48:07,727  INFO      Building fresh controllers (after cleanup delay)...
+2026-12-17 12:48:09,727  INFO      Built 4 controllers
+2026-12-17 12:48:09,728  INFO      Extra cleanup delay for Lua state (15s)...
+2026-12-17 12:48:24,729  INFO      Waiting for device reset (5s)...
+2026-12-17 12:48:29,730  INFO      KT002 CONNECT KT002_B (1/4)
+2026-12-17 12:48:38,411  INFO      KT002 RESET KT002_B
+2026-12-17 12:48:40,667  INFO      KT002 DRAIN KT002_B
+2026-12-17 12:48:57,826  WARNING   KT002 LUA REGISTER failed, retrying binary protocol: Lua putchar setup ACK 0x80010003 was not received after 3 attempts; recent_headers=[]
+2026-12-17 12:49:02,877  WARNING   KT002 RESET attempt 1/3 failed: expected KT002 acknowledgement 0x80000009 was not received before timeout
+2026-12-17 12:49:19,552  INFO      KT002 RESET KT002_B
+2026-12-17 12:49:21,807  INFO      KT002 DRAIN KT002_B
+2026-12-17 12:49:38,962  WARNING   KT002 LUA REGISTER failed, retrying binary protocol: Lua putchar setup ACK 0x80010003 was not received after 3 attempts; recent_headers=[]
+2026-12-17 12:49:44,015  WARNING   KT002 RESET attempt 2/3 failed: expected KT002 acknowledgement 0x80000009 was not received before timeout
+2026-12-17 12:50:00,698  INFO      KT002 RESET KT002_B
+2026-12-17 12:50:02,954  INFO      KT002 DRAIN KT002_B
+2026-12-17 12:50:20,111  WARNING   KT002 LUA REGISTER failed, retrying binary protocol: Lua putchar setup ACK 0x80010003 was not received after 3 attempts; recent_headers=[]
+2026-12-17 12:50:25,163  WARNING   KT002 RESET attempt 3/3 failed: expected KT002 acknowledgement 0x80000009 was not received before timeout
+2026-12-17 12:50:30,164  ERROR     KT002 CONNECT FAILED KT002_B: expected KT002 acknowledgement 0x80000009 was not received before timeout
+2026-12-17 12:50:30,165  INFO      CHROMA DISCONNECTED /dev/ttyUSB1
+2026-12-17 12:50:31,165  INFO      CHROMA DISCONNECTED /dev/ttyUSB0
+2026-12-17 12:50:32,166  INFO      KT002 CLOSED KT002_B
+2026-12-17 12:50:34,166  INFO      KT002 CLOSED KT002_D
+2026-12-17 12:50:36,167  INFO      KT002 CLOSED KT002_C
+2026-12-17 12:50:38,168  INFO      KT002 CLOSED KT002_A
+2026-12-17 12:50:40,169  INFO      WT310 DISCONNECTED
+2026-12-17 12:50:40,170  INFO      EXECUTE END
+2026-12-17 12:50:40,170  ERROR     ❌ FAILED after 3 attempts: expected KT002 acknowledgement 0x80000009 was not received before timeout
+2026-12-17 12:50:40,173  INFO      ✅ CSV report: reports/20261217_125040_A1_BC12_BC12_BC15_BC15_PD45_BC5_BC5_PD5_PD5_BC5_PD5_BC5v1.5A_BC5v1.5A_PD45_BC5v1.5A_BC5v1.5A.csv
+2026-12-17 12:50:40,938  INFO      ✅ Excel report: reports/20261217_125040_A1_AllScenarios.xlsx

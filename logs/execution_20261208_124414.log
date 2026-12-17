@@ -1,0 +1,33 @@
+2026-12-08 12:44:14,282  INFO      Log file: /home/pi/Documents/github/DoE6/logs/execution_20261208_124414.log
+2026-12-08 12:44:14,330  INFO      Loaded 18 power profiles
+2026-12-08 12:44:14,337  INFO      Using fallback port /dev/ttyUSB1 for CHROMA_1
+2026-12-08 12:44:14,337  INFO      Using fallback port /dev/ttyUSB0 for CHROMA_2
+2026-12-08 12:44:14,338  INFO      Chroma port map: ['C1', 'C2', 'C3', 'A1']
+2026-12-08 12:44:14,341  INFO      WT310 connected: /dev/usbtmc0
+2026-12-08 12:47:10,029  INFO      execute_by_name: scenario=C1+A1 allocation=PD45+BC12
+2026-12-08 12:47:10,032  INFO      ============================================================
+2026-12-08 12:47:10,033  INFO      EXECUTE START  allocation={'C1': 'PD45', 'A1': 'BC12'}
+2026-12-08 12:47:10,034  INFO      ============================================================
+2026-12-08 12:47:10,035  INFO      Pre-cleanup: closing any existing connections...
+2026-12-08 12:47:10,036  INFO      CHROMA DISCONNECTED /dev/ttyUSB1
+2026-12-08 12:47:11,037  INFO      CHROMA DISCONNECTED /dev/ttyUSB0
+2026-12-08 12:47:13,040  INFO      WT310 DISCONNECTED
+2026-12-08 12:47:13,541  INFO      Waiting for serial ports to fully release (15s)...
+2026-12-08 12:47:28,543  INFO      Ports: ['C1', 'A1'] | Combinations: 5
+2026-12-08 12:47:28,544  INFO      Building fresh controllers (after cleanup delay)...
+2026-12-08 12:47:30,545  INFO      Built 4 controllers
+2026-12-08 12:47:30,546  INFO      Extra cleanup delay for Lua state (15s)...
+2026-12-08 12:47:45,548  INFO      Waiting for device reset (5s)...
+2026-12-08 12:47:50,549  INFO      KT002 CONNECT KT002_A (1/4)
+2026-12-08 12:47:57,558  WARNING   KT002 RESET attempt 1/3 failed: Unable to claim KT002 interface 1: [Errno 16] Resource busy
+2026-12-08 12:48:07,570  WARNING   KT002 RESET attempt 2/3 failed: Unable to claim KT002 interface 1: [Errno 16] Resource busy
+2026-12-08 12:48:17,577  WARNING   KT002 RESET attempt 3/3 failed: Unable to claim KT002 interface 1: [Errno 16] Resource busy
+2026-12-08 12:48:17,581  ERROR     KT002 CONNECT FAILED KT002_A: Unable to claim KT002 interface 1: [Errno 16] Resource busy
+2026-12-08 12:48:17,584  INFO      CHROMA DISCONNECTED /dev/ttyUSB1
+2026-12-08 12:48:18,588  INFO      CHROMA DISCONNECTED /dev/ttyUSB0
+2026-12-08 12:48:19,589  INFO      KT002 CLOSED KT002_A
+2026-12-08 12:48:21,590  INFO      KT002 CLOSED KT002_D
+2026-12-08 12:48:23,591  INFO      KT002 CLOSED KT002_C
+2026-12-08 12:48:25,594  INFO      KT002 CLOSED KT002_B
+2026-12-08 12:48:27,596  INFO      WT310 DISCONNECTED
+2026-12-08 12:48:27,598  INFO      EXECUTE END

@@ -1,0 +1,91 @@
+2026-12-02 10:52:15,135  INFO      Log file: /home/pi/Documents/github/DoE6/logs/execution_20261202_105215.log
+2026-12-02 10:52:15,184  INFO      Loaded 20 power profiles
+2026-12-02 10:52:15,190  INFO      Chroma port map: ['A1', 'A2', 'C1', 'C2']
+2026-12-02 10:52:15,193  INFO      WT310 connected: /dev/usbtmc0
+2026-12-02 11:01:17,325  INFO      execute_by_name: scenario=C1+C2 allocation=PD20+PD45
+2026-12-02 11:01:17,326  INFO      ============================================================
+2026-12-02 11:01:17,326  INFO      EXECUTE START  allocation={'C1': 'PD20', 'C2': 'PD45'}
+2026-12-02 11:01:17,327  INFO      ============================================================
+2026-12-02 11:01:17,327  INFO      Ports: ['C1', 'C2'] | Combinations: 15
+2026-12-02 11:01:17,327  INFO      KT002 CONNECT KT002_A
+2026-12-02 11:01:17,449  INFO      KT002 CONNECTED KT002_A
+2026-12-02 11:01:17,449  INFO      KT002 CONNECT KT002_D
+2026-12-02 11:01:17,565  INFO      KT002 CONNECTED KT002_D
+2026-12-02 11:01:17,566  INFO      KT002 CONNECT KT002_C
+2026-12-02 11:01:17,687  INFO      KT002 CONNECTED KT002_C
+2026-12-02 11:01:17,688  INFO      KT002 CONNECT KT002_B
+2026-12-02 11:01:17,813  INFO      KT002 CONNECTED KT002_B
+2026-12-02 11:01:17,813  INFO      CHROMA CONNECT /dev/ttyUSB0
+2026-12-02 11:01:17,820  INFO      CHROMA CONNECTED /dev/ttyUSB0
+2026-12-02 11:01:17,820  INFO      CHROMA CONNECT /dev/ttyUSB1
+2026-12-02 11:01:17,829  INFO      CHROMA CONNECTED /dev/ttyUSB1
+2026-12-02 11:01:17,829  INFO      COMBO [1/15]: C1 5V/3.0A + C2 5V/3.0A
+2026-12-02 11:01:18,002  WARNING     C1 5V attempt 1 failed: No USB-PD source is attached, retrying...
+2026-12-02 11:01:20,061  WARNING     C1 5V attempt 2 failed: 0:/lua/user/onBoot_261118.lua:235: fastChgTrig is already open., retrying...
+2026-12-02 11:01:23,570  WARNING     C1 5V attempt 3 failed: 0:/lua/user/onBoot_261118.lua:235: ERROR:LUA:0:/lua/user/onBoot_261118.lua:235: fastChgTrig is alrfastChgTrig is already open., retrying...
+2026-12-02 11:01:27,031  ERROR       C1 ERROR 5V: all 4 attempts failed: 0:/lua/usERROR:LUA:0:/lua/user/onBoot_261118.lua:235: fastChgTrig is alrer/onBoot_261118.lua:235: fastChgTrig is already open.
+2026-12-02 11:01:27,184  WARNING     C2 5V attempt 1 failed: No USB-PD source is attached, retrying...
+2026-12-02 11:01:29,248  WARNING     C2 5V attempt 2 failed: 0:/lua/user/onBoot_261118.lua:235: fastChgTrig is alrLUA ERROR: 0:/lua/user/onBoot_261118.lua:235: fastChgTrig is already open., retrying...
+2026-12-02 11:01:32,758  WARNING     C2 5V attempt 3 failed: 0:/lua/user/onBoot_261118.lua:235: fastChgTrig isERROR:LUA:0:/lua/user/onBoot_261118.lua:235: fastChgTrig is alr already open., retrying...
+2026-12-02 11:01:34,818  ERROR       C2 ERROR 5V: all 4 attempts failed: 0:/lua/user/onBoot_261118.lERROR:LUA:0:/lua/user/onBoot_261118.lua:235: fastChgTrig is alrua:235: fastChgTrig is already open.
+2026-12-02 11:01:34,819  INFO      COMBO [2/15]: C1 5V/3.0A + C2 9V/3.0A
+2026-12-02 11:01:34,881  WARNING     C1 5V attempt 1 failed: 0:/lua/user/onBoot_261118.lua:235: fastChgTrig is alrLUA ERROR: 0:/lua/user/onBoot_261118.lua:235: fastChgTrig is already open., retrying...
+2026-12-02 11:01:36,940  WARNING     C1 5V attempt 2 failed: 0:/lua/user/onBoot_261118.lua:235: fastChgTrig is already open., retrying...
+2026-12-02 11:01:40,444  WARNING     C1 5V attempt 3 failed: 0:/lua/user/onBoot_261118.lua:235: fastChgTrig is already open., retrying...
+2026-12-02 11:01:43,952  ERROR       C1 ERROR 5V: all 4 attempts failed: 0:/lua/user/onBoot_261118.lua:235: fastChgTrig is already open.
+2026-12-02 11:01:44,015  WARNING     C2 9V attempt 1 failed: 0:/lua/user/onBoot_261118.lua:235: fastChgTrig is alrLUA ERROR: 0:/lua/user/onBoot_261118.lua:235: fastChgTrig is already open., retrying...
+2026-12-02 11:01:46,121  WARNING     C2 9V attempt 2 failed: 0:/lua/user/onBoot_261118.lua:235: fastChgTrig is already open., retrying...
+2026-12-02 11:01:49,631  WARNING     C2 9V attempt 3 failed: 0:/lua/user/onBoot_261118.lua:235: fastChgTrig is already open., retrying...
+2026-12-02 11:01:51,692  ERROR       C2 ERROR 9V: all 4 attempts failed: 0:/lua/user/onBoot_261118.lua:235: fastChgTrig is already open.
+2026-12-02 11:01:51,694  INFO      COMBO [3/15]: C1 5V/3.0A + C2 12V/3.0A
+2026-12-02 11:01:52,853  WARNING     C1 5V attempt 1 failed: 0:/lua/user/onBoot_261118.lua:235: fastChgTrig iPD initialization starting, retrying...
+2026-12-02 11:01:56,315  WARNING     C1 5V attempt 2 failed: 0:/lua/user/onBoot_261118.lua:235: fastChgTrig is alrLUA ERROR: 0:/lua/user/onBoot_261118.lua:235: fastChgTrig is already open., retrying...
+2026-12-02 11:01:59,828  WARNING     C1 5V attempt 3 failed: 0:/lua/user/onBoot_261118.lua:235: fastChgTrig is already open., retrying...
+2026-12-02 11:02:03,289  ERROR       C1 ERROR 5V: all 4 attempts failed: 0:/lua/user/onBoot_261118.lua:235: fastChgTrig is alrLUA ERROR: 0:/lua/user/onBoot_261118.lua:235: fastChgTrig is already open.
+2026-12-02 11:02:04,792  WARNING     C2 12V attempt 1 failed: 0:/lua/user/onBoot_261118.lua:235: fastChgTrig is already open., retrying...
+2026-12-02 11:02:05,049  INFO      execute_by_name: scenario=C1+C2 allocation=PD20+PD45
+2026-12-02 11:02:05,049  INFO      ============================================================
+2026-12-02 11:02:05,049  INFO      EXECUTE START  allocation={'C1': 'PD20', 'C2': 'PD45'}
+2026-12-02 11:02:05,050  INFO      ============================================================
+2026-12-02 11:02:05,050  INFO      Ports: ['C1', 'C2'] | Combinations: 15
+2026-12-02 11:02:05,050  INFO      KT002 CONNECT KT002_A
+2026-12-02 11:02:08,303  WARNING     C2 12V attempt 2 failed: 0:/lua/user/onBoot_261118.lua:235: fastChgTrig is already open., retrying...
+2026-12-02 11:02:10,058  ERROR     KT002 CONNECT FAILED KT002_A: Unable to claim KT002 interface 1: [Errno 16] Resource busy
+2026-12-02 11:02:10,083  INFO      CHROMA DISCONNECTED /dev/ttyUSB0
+2026-12-02 11:02:10,357  INFO      CHROMA DISCONNECTED /dev/ttyUSB1
+2026-12-02 11:02:10,358  INFO      KT002 CLOSED KT002_A
+2026-12-02 11:02:10,358  INFO      KT002 CLOSED KT002_D
+2026-12-02 11:02:10,358  INFO      KT002 CLOSED KT002_C
+2026-12-02 11:02:10,358  INFO      KT002 CLOSED KT002_B
+2026-12-02 11:02:10,358  INFO      WT310 DISCONNECTED
+2026-12-02 11:02:10,358  INFO      EXECUTE END
+2026-12-02 11:02:11,761  WARNING     C2 12V attempt 3 failed: 0:/lua/user/onBoot_261118.lua:235: fastChgTrig is already open., retrying...
+2026-12-02 11:02:15,269  ERROR       C2 ERROR 12V: all 4 attempts failed: 0:/lua/user/onBoot_261118.lua:235: fastChgTrig is alrLUA ERROR: 0:/lua/user/onBoot_261118.lua:235: fastChgTrig is already open.
+2026-12-02 11:02:15,274  INFO      COMBO [4/15]: C1 5V/3.0A + C2 15V/3.0A
+2026-12-02 11:02:15,340  WARNING     C1 5V attempt 1 failed: 0:/lua/user/onBoot_261118.lua:235: fastChgTrig is alrLUA ERROR: 0:/lua/user/onBoot_261118.lua:235: fastChgTrig is already open., retrying...
+2026-12-02 11:02:18,802  WARNING     C1 5V attempt 2 failed: 0:/lua/user/onBoot_261118.lua:235: fastChgTrig is alERROR:LUA:0:/lua/user/onBoot_261118.lua:235: fastChgTrig is alrready open., retrying...
+2026-12-02 11:02:20,862  WARNING     C1 5V attempt 3 failed: 0:/lua/user/onBoot_261118.lua:235: fastChgTrig is alreERROR:LUA:0:/lua/user/onBoot_261118.lua:235: fastChgTrig is alrady open., retrying...
+2026-12-02 11:02:22,925  ERROR       C1 ERROR 5V: all 4 attempts failed: 0:/lua/user/onBoot_261118.lua:235: fastChgTrig is alrLUA ERROR: 0:/lua/user/onBoot_261118.lua:235: fastChgTrig is already open.
+2026-12-02 11:02:22,988  WARNING     C2 15V attempt 1 failed: 0:/lua/user/onBoot_261118.lua:235: fastChgTrig is aERROR:LUA:0:/lua/user/onBoot_261118.lua:235: fastChgTrig is alrlready open., retrying...
+2026-12-02 11:02:25,098  WARNING     C2 15V attempt 2 failed: 0:/lua/user/onBoot_261118.lua:235: fastChgTrig is alrLUA ERROR: 0:/lua/user/onBoot_261118.lua:235: fastChgTrig is already open., retrying...
+2026-12-02 11:02:28,558  WARNING     C2 15V attempt 3 failed: 0:/lua/user/onBoot_261118.lua:235: fastChgTrig is alrLUA ERROR: 0:/lua/user/onBoot_261118.lua:235: fastChgTrig is already open., retrying...
+2026-12-02 11:02:30,618  ERROR       C2 ERROR 15V: all 4 attempts failed: 0:/lua/user/onBoot_261118.lua:235: fastChgTrig is alrERROR:LUA:0:/lua/user/onBoot_261118.lua:235: fastChgTrig is already open.
+2026-12-02 11:02:30,620  INFO      COMBO [5/15]: C1 5V/3.0A + C2 20V/2.25A
+2026-12-02 11:02:30,685  WARNING     C1 5V attempt 1 failed: 0:/lua/user/onBoot_261118.lua:235: fastChgTrig is alrLUA ERROR: 0:/lua/user/onBoot_261118.lua:235: fastChgTrig is already open., retrying...
+2026-12-02 11:02:53,267  INFO      execute_by_name: scenario=C1+C2 allocation=PD20+PD45
+2026-12-02 11:02:53,268  INFO      ============================================================
+2026-12-02 11:02:53,268  INFO      EXECUTE START  allocation={'C1': 'PD20', 'C2': 'PD45'}
+2026-12-02 11:02:53,269  INFO      ============================================================
+2026-12-02 11:02:53,269  INFO      Ports: ['C1', 'C2'] | Combinations: 15
+2026-12-02 11:02:53,270  INFO      KT002 CONNECT KT002_A
+2026-12-02 11:02:58,280  ERROR     KT002 CONNECT FAILED KT002_A: Unable to claim KT002 interface 1: [Errno 16] Resource busy
+2026-12-02 11:02:58,281  INFO      CHROMA DISCONNECTED /dev/ttyUSB0
+2026-12-02 11:02:58,282  INFO      CHROMA DISCONNECTED /dev/ttyUSB1
+2026-12-02 11:02:58,282  INFO      KT002 CLOSED KT002_A
+2026-12-02 11:02:58,282  INFO      KT002 CLOSED KT002_D
+2026-12-02 11:02:58,283  INFO      KT002 CLOSED KT002_C
+2026-12-02 11:02:58,283  INFO      KT002 CLOSED KT002_B
+2026-12-02 11:02:58,284  INFO      WT310 DISCONNECTED
+2026-12-02 11:02:58,284  INFO      EXECUTE END
+2026-12-02 11:03:04,138  WARNING     C1 5V attempt 2 failed: No accepted Lua MISO result for 'PD_5V' before timeout, retrying...
+2026-12-02 11:03:06,196  WARNING     C1 5V attempt 3 failed: 0:/lua/user/onBoot_261118.lua:235: fastChgTrig is already open., retrying...

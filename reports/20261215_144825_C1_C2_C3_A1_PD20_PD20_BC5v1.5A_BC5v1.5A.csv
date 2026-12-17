@@ -1,0 +1,2 @@
+timestamp,scenario,allocation,port,device,profile,pdo_voltage,pdo_current,load_pct,kt002_voltage,chroma_voltage,chroma_current,chroma_power,wt310_power,wt310_pf,error
+2026-12-15 14:48:25,C1+C2+C3+A1,PD20+PD20+BC5v1.5A+BC5v1.5A,ERROR,N/A,N/A,0,0,0,0,0,0,0,0,0,expected KT002 acknowledgement 0x80000009 was not received before timeout

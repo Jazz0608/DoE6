@@ -1,0 +1,553 @@
+2026-12-03 16:31:42,591  INFO      Log file: /home/pi/Documents/github/DoE6/logs/execution_20261203_163142.log
+2026-12-03 16:31:42,640  INFO      Loaded 20 power profiles
+2026-12-03 16:31:42,645  INFO      Chroma port map: ['C1', 'C2', 'A1', 'A2']
+2026-12-03 16:31:43,141  WARNING   WT310 not found, Pi/PF will be empty: WT310 not found. Checked USB TMC: none, RS-232: ['/dev/ttyUSB0', '/dev/ttyUSB1']
+2026-12-03 16:32:03,509  INFO      execute_by_name: scenario=C1+C2 allocation=PD45+PD20
+2026-12-03 16:32:03,509  INFO      ============================================================
+2026-12-03 16:32:03,510  INFO      EXECUTE START  allocation={'C1': 'PD45', 'C2': 'PD20'}
+2026-12-03 16:32:03,510  INFO      ============================================================
+2026-12-03 16:32:03,511  INFO      Ports: ['C1', 'C2'] | Combinations: 15
+2026-12-03 16:32:03,511  INFO      KT002 CONNECT KT002_A
+2026-12-03 16:32:06,676  INFO      KT002 CONNECTED KT002_A
+2026-12-03 16:32:06,677  INFO      KT002 CONNECT KT002_D
+2026-12-03 16:32:06,903  INFO      KT002 CONNECTED KT002_D
+2026-12-03 16:32:06,903  INFO      KT002 CONNECT KT002_C
+2026-12-03 16:32:09,986  INFO      KT002 CONNECTED KT002_C
+2026-12-03 16:32:09,987  INFO      KT002 CONNECT KT002_B
+2026-12-03 16:32:11,618  INFO      KT002 CONNECTED KT002_B
+2026-12-03 16:32:11,619  INFO      CHROMA CONNECT /dev/ttyUSB0
+2026-12-03 16:32:11,626  INFO      CHROMA CONNECTED /dev/ttyUSB0
+2026-12-03 16:32:11,626  INFO      CHROMA CONNECT /dev/ttyUSB1
+2026-12-03 16:32:11,635  INFO      CHROMA CONNECTED /dev/ttyUSB1
+2026-12-03 16:32:11,636  INFO      COMBO [1/15]: C1 5V/3.0A + C2 5V/3.0A
+2026-12-03 16:32:23,034  INFO        C1 KT002 OK: 5.104V  PDO=0
+2026-12-03 16:32:28,477  INFO        C2 KT002 OK: 5.102V  PDO=0
+2026-12-03 16:32:28,779  INFO        C1 CH1 check #1: 5.085V (expect 4.2~5.8V)
+2026-12-03 16:32:29,080  INFO        C2 CH3 check #1: 5.107V (expect 4.2~5.8V)
+2026-12-03 16:32:29,080  INFO        LOAD 25%
+2026-12-03 16:32:29,381  INFO        CH1 load_on (25%)
+2026-12-03 16:32:29,682  INFO        CH3 load_on (25%)
+2026-12-03 16:32:30,685  INFO        Ramp done: 10 steps × 100ms
+2026-12-03 16:32:31,787  INFO        C1 CH1 25%: 5.000V / 0.737A
+2026-12-03 16:32:32,388  INFO        C2 CH3 25%: 5.027V / 0.750A
+2026-12-03 16:32:32,891  INFO        LOAD 50%
+2026-12-03 16:32:33,192  INFO        CH1 load_on (50%)
+2026-12-03 16:32:33,493  INFO        CH3 load_on (50%)
+2026-12-03 16:32:34,497  INFO        Ramp done: 10 steps × 100ms
+2026-12-03 16:32:35,600  INFO        C1 CH1 50%: 4.928V / 1.487A
+2026-12-03 16:32:36,202  INFO        C2 CH3 50%: 4.933V / 1.498A
+2026-12-03 16:32:36,706  INFO        LOAD 75%
+2026-12-03 16:32:37,008  INFO        CH1 load_on (75%)
+2026-12-03 16:32:37,309  INFO        CH3 load_on (75%)
+2026-12-03 16:32:38,312  INFO        Ramp done: 10 steps × 100ms
+2026-12-03 16:32:39,413  INFO        C1 CH1 75%: 4.857V / 2.237A
+2026-12-03 16:32:40,014  INFO        C2 CH3 75%: 4.845V / 2.246A
+2026-12-03 16:32:40,516  INFO        LOAD 100%
+2026-12-03 16:32:40,817  INFO        CH1 load_on (100%)
+2026-12-03 16:32:41,118  INFO        CH3 load_on (100%)
+2026-12-03 16:32:42,121  INFO        Ramp done: 10 steps × 100ms
+2026-12-03 16:32:43,223  INFO        C1 CH1 100%: 4.780V / 2.987A
+2026-12-03 16:32:43,825  INFO        C2 CH3 100%: 4.758V / 2.996A
+2026-12-03 16:32:45,333  INFO      COMBO [2/15]: C1 5V/3.0A + C2 9V/2.22A
+2026-12-03 16:32:47,993  INFO        C1 KT002 OK: 5.091V  PDO=0
+2026-12-03 16:32:50,606  INFO        C2 KT002 OK: 8.903V  PDO=1
+2026-12-03 16:32:50,907  INFO        C1 CH1 check #1: 5.085V (expect 4.2~5.8V)
+2026-12-03 16:32:51,209  INFO        C2 CH3 check #1: 8.910V (expect 7.7~10.3V)
+2026-12-03 16:32:51,209  INFO        LOAD 25%
+2026-12-03 16:32:51,511  INFO        CH1 load_on (25%)
+2026-12-03 16:32:51,812  INFO        CH3 load_on (25%)
+2026-12-03 16:32:52,818  INFO        Ramp done: 10 steps × 100ms
+2026-12-03 16:32:53,919  INFO        C1 CH1 25%: 5.000V / 0.737A
+2026-12-03 16:32:54,520  INFO        C2 CH3 25%: 8.850V / 0.557A
+2026-12-03 16:32:55,023  INFO        LOAD 50%
+2026-12-03 16:32:55,324  INFO        CH1 load_on (50%)
+2026-12-03 16:32:55,625  INFO        CH3 load_on (50%)
+2026-12-03 16:32:56,628  INFO        Ramp done: 10 steps × 100ms
+2026-12-03 16:32:57,729  INFO        C1 CH1 50%: 4.928V / 1.487A
+2026-12-03 16:32:58,330  INFO        C2 CH3 50%: 8.787V / 1.110A
+2026-12-03 16:32:58,834  INFO        LOAD 75%
+2026-12-03 16:32:59,135  INFO        CH1 load_on (75%)
+2026-12-03 16:32:59,435  INFO        CH3 load_on (75%)
+2026-12-03 16:33:00,438  INFO        Ramp done: 10 steps × 100ms
+2026-12-03 16:33:01,539  INFO        C1 CH1 75%: 4.855V / 2.237A
+2026-12-03 16:33:02,140  INFO        C2 CH3 75%: 8.725V / 1.663A
+2026-12-03 16:33:02,641  INFO        LOAD 100%
+2026-12-03 16:33:02,942  INFO        CH1 load_on (100%)
+2026-12-03 16:33:03,243  INFO        CH3 load_on (100%)
+2026-12-03 16:33:04,246  INFO        Ramp done: 10 steps × 100ms
+2026-12-03 16:33:05,347  INFO        C1 CH1 100%: 4.780V / 2.985A
+2026-12-03 16:33:05,948  INFO        C2 CH3 100%: 8.660V / 2.216A
+2026-12-03 16:33:07,451  INFO      COMBO [3/15]: C1 5V/3.0A + C2 12V/1.67A
+2026-12-03 16:33:10,062  INFO        C1 KT002 OK: 5.090V  PDO=0
+2026-12-03 16:33:11,264  INFO        C2 KT002 OK: 11.892V  PDO=2
+2026-12-03 16:33:11,565  INFO        C1 CH1 check #1: 5.085V (expect 4.2~5.8V)
+2026-12-03 16:33:11,866  INFO        C2 CH3 check #1: 11.902V (expect 10.2~13.8V)
+2026-12-03 16:33:11,866  INFO        LOAD 25%
+2026-12-03 16:33:12,167  INFO        CH1 load_on (25%)
+2026-12-03 16:33:12,468  INFO        CH3 load_on (25%)
+2026-12-03 16:33:13,471  INFO        Ramp done: 10 steps × 100ms
+2026-12-03 16:33:14,572  INFO        C1 CH1 25%: 5.000V / 0.739A
+2026-12-03 16:33:15,173  INFO        C2 CH3 25%: 11.860V / 0.407A
+2026-12-03 16:33:15,677  INFO        LOAD 50%
+2026-12-03 16:33:15,978  INFO        CH1 load_on (50%)
+2026-12-03 16:33:16,279  INFO        CH3 load_on (50%)
+2026-12-03 16:33:17,285  INFO        Ramp done: 10 steps × 100ms
+2026-12-03 16:33:18,387  INFO        C1 CH1 50%: 4.930V / 1.487A
+2026-12-03 16:33:18,988  INFO        C2 CH3 50%: 11.812V / 0.825A
+2026-12-03 16:33:19,492  INFO        LOAD 75%
+2026-12-03 16:33:19,794  INFO        CH1 load_on (75%)
+2026-12-03 16:33:20,095  INFO        CH3 load_on (75%)
+2026-12-03 16:33:21,098  INFO        Ramp done: 10 steps × 100ms
+2026-12-03 16:33:22,199  INFO        C1 CH1 75%: 4.853V / 2.237A
+2026-12-03 16:33:22,800  INFO        C2 CH3 75%: 11.762V / 1.245A
+2026-12-03 16:33:23,302  INFO        LOAD 100%
+2026-12-03 16:33:23,603  INFO        CH1 load_on (100%)
+2026-12-03 16:33:23,904  INFO        CH3 load_on (100%)
+2026-12-03 16:33:24,908  INFO        Ramp done: 10 steps × 100ms
+2026-12-03 16:33:26,010  INFO        C1 CH1 100%: 4.777V / 2.985A
+2026-12-03 16:33:26,612  INFO        C2 CH3 100%: 11.715V / 1.663A
+2026-12-03 16:33:28,120  INFO      COMBO [4/15]: C1 9V/3.0A + C2 5V/3.0A
+2026-12-03 16:33:30,779  INFO        C1 KT002 OK: 9.094V  PDO=1
+2026-12-03 16:33:32,089  INFO        C2 KT002 OK: 5.094V  PDO=0
+2026-12-03 16:33:32,390  INFO        C1 CH1 check #1: 9.075V (expect 7.7~10.3V)
+2026-12-03 16:33:32,691  INFO        C2 CH3 check #1: 5.100V (expect 4.2~5.8V)
+2026-12-03 16:33:32,691  INFO        LOAD 25%
+2026-12-03 16:33:32,992  INFO        CH1 load_on (25%)
+2026-12-03 16:33:33,293  INFO        CH3 load_on (25%)
+2026-12-03 16:33:34,298  INFO        Ramp done: 10 steps × 100ms
+2026-12-03 16:33:35,400  INFO        C1 CH1 25%: 8.998V / 0.737A
+2026-12-03 16:33:36,002  INFO        C2 CH3 25%: 5.020V / 0.750A
+2026-12-03 16:33:36,507  INFO        LOAD 50%
+2026-12-03 16:33:36,808  INFO        CH1 load_on (50%)
+2026-12-03 16:33:37,109  INFO        CH3 load_on (50%)
+2026-12-03 16:33:38,112  INFO        Ramp done: 10 steps × 100ms
+2026-12-03 16:33:39,214  INFO        C1 CH1 50%: 8.922V / 1.489A
+2026-12-03 16:33:39,815  INFO        C2 CH3 50%: 4.930V / 1.498A
+2026-12-03 16:33:40,319  INFO        LOAD 75%
+2026-12-03 16:33:40,619  INFO        CH1 load_on (75%)
+2026-12-03 16:33:40,920  INFO        CH3 load_on (75%)
+2026-12-03 16:33:41,925  INFO        Ramp done: 10 steps × 100ms
+2026-12-03 16:33:43,027  INFO        C1 CH1 75%: 8.845V / 2.237A
+2026-12-03 16:33:43,629  INFO        C2 CH3 75%: 4.843V / 2.246A
+2026-12-03 16:33:44,133  INFO        LOAD 100%
+2026-12-03 16:33:44,434  INFO        CH1 load_on (100%)
+2026-12-03 16:33:44,734  INFO        CH3 load_on (100%)
+2026-12-03 16:33:45,737  INFO        Ramp done: 10 steps × 100ms
+2026-12-03 16:33:46,839  INFO        C1 CH1 100%: 8.770V / 2.985A
+2026-12-03 16:33:47,440  INFO        C2 CH3 100%: 4.758V / 2.994A
+2026-12-03 16:33:48,944  INFO      COMBO [5/15]: C1 9V/3.0A + C2 9V/2.22A
+2026-12-03 16:33:51,605  INFO        C1 KT002 OK: 9.091V  PDO=1
+2026-12-03 16:33:54,264  INFO        C2 KT002 OK: 8.900V  PDO=1
+2026-12-03 16:33:54,566  INFO        C1 CH1 check #1: 9.075V (expect 7.7~10.3V)
+2026-12-03 16:33:54,867  INFO        C2 CH3 check #1: 8.910V (expect 7.7~10.3V)
+2026-12-03 16:33:54,868  INFO        LOAD 25%
+2026-12-03 16:33:55,169  INFO        CH1 load_on (25%)
+2026-12-03 16:33:55,470  INFO        CH3 load_on (25%)
+2026-12-03 16:33:56,476  INFO        Ramp done: 10 steps × 100ms
+2026-12-03 16:33:57,578  INFO        C1 CH1 25%: 8.995V / 0.737A
+2026-12-03 16:33:58,179  INFO        C2 CH3 25%: 8.850V / 0.555A
+2026-12-03 16:33:58,680  INFO        LOAD 50%
+2026-12-03 16:33:58,981  INFO        CH1 load_on (50%)
+2026-12-03 16:33:59,282  INFO        CH3 load_on (50%)
+2026-12-03 16:34:00,284  INFO        Ramp done: 10 steps × 100ms
+2026-12-03 16:34:01,386  INFO        C1 CH1 50%: 8.920V / 1.487A
+2026-12-03 16:34:01,987  INFO        C2 CH3 50%: 8.785V / 1.110A
+2026-12-03 16:34:02,491  INFO        LOAD 75%
+2026-12-03 16:34:02,792  INFO        CH1 load_on (75%)
+2026-12-03 16:34:03,093  INFO        CH3 load_on (75%)
+2026-12-03 16:34:04,099  INFO        Ramp done: 10 steps × 100ms
+2026-12-03 16:34:05,201  INFO        C1 CH1 75%: 8.850V / 2.237A
+2026-12-03 16:34:05,803  INFO        C2 CH3 75%: 8.723V / 1.663A
+2026-12-03 16:34:06,307  INFO        LOAD 100%
+2026-12-03 16:34:06,608  INFO        CH1 load_on (100%)
+2026-12-03 16:34:06,909  INFO        CH3 load_on (100%)
+2026-12-03 16:34:07,912  INFO        Ramp done: 10 steps × 100ms
+2026-12-03 16:34:09,013  INFO        C1 CH1 100%: 8.775V / 2.985A
+2026-12-03 16:34:09,614  INFO        C2 CH3 100%: 8.658V / 2.218A
+2026-12-03 16:34:11,117  INFO      COMBO [6/15]: C1 9V/3.0A + C2 12V/1.67A
+2026-12-03 16:34:41,231  WARNING     C1 9V attempt 1 failed: No accepted Lua MISO result for 'PD_9V' before timeout, retrying...
+2026-12-03 16:34:45,840  INFO        C1 KT002 OK: 9.094V  PDO=1 (retry 1)
+2026-12-03 16:34:48,490  INFO        C2 KT002 OK: 11.889V  PDO=2
+2026-12-03 16:34:48,791  INFO        C1 CH1 check #1: 9.078V (expect 7.7~10.3V)
+2026-12-03 16:34:49,092  INFO        C2 CH3 check #1: 11.902V (expect 10.2~13.8V)
+2026-12-03 16:34:49,092  INFO        LOAD 25%
+2026-12-03 16:34:49,393  INFO        CH1 load_on (25%)
+2026-12-03 16:34:49,694  INFO        CH3 load_on (25%)
+2026-12-03 16:34:50,697  INFO        Ramp done: 10 steps × 100ms
+2026-12-03 16:34:51,798  INFO        C1 CH1 25%: 9.000V / 0.739A
+2026-12-03 16:34:52,399  INFO        C2 CH3 25%: 11.863V / 0.407A
+2026-12-03 16:34:52,903  INFO        LOAD 50%
+2026-12-03 16:34:53,204  INFO        CH1 load_on (50%)
+2026-12-03 16:34:53,505  INFO        CH3 load_on (50%)
+2026-12-03 16:34:54,508  INFO        Ramp done: 10 steps × 100ms
+2026-12-03 16:34:55,609  INFO        C1 CH1 50%: 8.922V / 1.487A
+2026-12-03 16:34:56,210  INFO        C2 CH3 50%: 11.810V / 0.825A
+2026-12-03 16:34:56,712  INFO        LOAD 75%
+2026-12-03 16:34:57,013  INFO        CH1 load_on (75%)
+2026-12-03 16:34:57,314  INFO        CH3 load_on (75%)
+2026-12-03 16:34:58,317  INFO        Ramp done: 10 steps × 100ms
+2026-12-03 16:34:59,419  INFO        C1 CH1 75%: 8.855V / 2.237A
+2026-12-03 16:35:00,020  INFO        C2 CH3 75%: 11.760V / 1.243A
+2026-12-03 16:35:00,523  INFO        LOAD 100%
+2026-12-03 16:35:00,824  INFO        CH1 load_on (100%)
+2026-12-03 16:35:01,125  INFO        CH3 load_on (100%)
+2026-12-03 16:35:02,128  INFO        Ramp done: 10 steps × 100ms
+2026-12-03 16:35:03,230  INFO        C1 CH1 100%: 8.775V / 2.985A
+2026-12-03 16:35:03,832  INFO        C2 CH3 100%: 11.715V / 1.663A
+2026-12-03 16:35:05,339  INFO      COMBO [7/15]: C1 12V/3.0A + C2 5V/3.0A
+2026-12-03 16:35:07,999  INFO        C1 KT002 OK: 12.074V  PDO=2
+2026-12-03 16:35:10,710  INFO        C2 KT002 OK: 5.091V  PDO=0
+2026-12-03 16:35:11,011  INFO        C1 CH1 check #1: 12.068V (expect 10.2~13.8V)
+2026-12-03 16:35:11,313  INFO        C2 CH3 check #1: 5.100V (expect 4.2~5.8V)
+2026-12-03 16:35:11,314  INFO        LOAD 25%
+2026-12-03 16:35:11,615  INFO        CH1 load_on (25%)
+2026-12-03 16:35:11,917  INFO        CH3 load_on (25%)
+2026-12-03 16:35:12,922  INFO        Ramp done: 10 steps × 100ms
+2026-12-03 16:35:14,024  INFO        C1 CH1 25%: 11.992V / 0.737A
+2026-12-03 16:35:14,625  INFO        C2 CH3 25%: 5.018V / 0.750A
+2026-12-03 16:35:15,128  INFO        LOAD 50%
+2026-12-03 16:35:15,429  INFO        CH1 load_on (50%)
+2026-12-03 16:35:15,730  INFO        CH3 load_on (50%)
+2026-12-03 16:35:16,733  INFO        Ramp done: 10 steps × 100ms
+2026-12-03 16:35:17,834  INFO        C1 CH1 50%: 11.910V / 1.487A
+2026-12-03 16:35:18,435  INFO        C2 CH3 50%: 4.933V / 1.498A
+2026-12-03 16:35:18,939  INFO        LOAD 75%
+2026-12-03 16:35:19,241  INFO        CH1 load_on (75%)
+2026-12-03 16:35:19,543  INFO        CH3 load_on (75%)
+2026-12-03 16:35:20,548  INFO        Ramp done: 10 steps × 100ms
+2026-12-03 16:35:21,650  INFO        C1 CH1 75%: 11.835V / 2.237A
+2026-12-03 16:35:22,252  INFO        C2 CH3 75%: 4.845V / 2.246A
+2026-12-03 16:35:22,756  INFO        LOAD 100%
+2026-12-03 16:35:23,056  INFO        CH1 load_on (100%)
+2026-12-03 16:35:23,357  INFO        CH3 load_on (100%)
+2026-12-03 16:35:24,360  INFO        Ramp done: 10 steps × 100ms
+2026-12-03 16:35:25,461  INFO        C1 CH1 100%: 11.755V / 2.985A
+2026-12-03 16:35:26,062  INFO        C2 CH3 100%: 4.758V / 2.996A
+2026-12-03 16:35:27,565  INFO      COMBO [8/15]: C1 12V/3.0A + C2 9V/2.22A
+2026-12-03 16:35:57,769  WARNING     C1 12V attempt 1 failed: No accepted Lua MISO result for 'PD_12V' before timeout, retrying...
+2026-12-03 16:36:31,223  WARNING     C1 12V attempt 2 failed: No accepted Lua MISO result for 'PD_12V' before timeout, retrying...
+2026-12-03 16:37:04,627  WARNING     C1 12V attempt 3 failed: No accepted Lua MISO result for 'PD_12V' before timeout, retrying...
+2026-12-03 16:37:09,237  INFO        C1 KT002 OK: 12.079V  PDO=2 (retry 3)
+2026-12-03 16:37:11,847  INFO        C2 KT002 OK: 8.903V  PDO=1
+2026-12-03 16:37:12,147  INFO        C1 CH1 check #1: 12.068V (expect 10.2~13.8V)
+2026-12-03 16:37:12,448  INFO        C2 CH3 check #1: 8.912V (expect 7.7~10.3V)
+2026-12-03 16:37:12,449  INFO        LOAD 25%
+2026-12-03 16:37:12,749  INFO        CH1 load_on (25%)
+2026-12-03 16:37:13,050  INFO        CH3 load_on (25%)
+2026-12-03 16:37:14,053  INFO        Ramp done: 10 steps × 100ms
+2026-12-03 16:37:15,155  INFO        C1 CH1 25%: 11.988V / 0.737A
+2026-12-03 16:37:15,756  INFO        C2 CH3 25%: 8.852V / 0.555A
+2026-12-03 16:37:16,259  INFO        LOAD 50%
+2026-12-03 16:37:16,560  INFO        CH1 load_on (50%)
+2026-12-03 16:37:16,861  INFO        CH3 load_on (50%)
+2026-12-03 16:37:17,868  INFO        Ramp done: 10 steps × 100ms
+2026-12-03 16:37:18,970  INFO        C1 CH1 50%: 11.912V / 1.485A
+2026-12-03 16:37:19,572  INFO        C2 CH3 50%: 8.787V / 1.110A
+2026-12-03 16:37:20,078  INFO        LOAD 75%
+2026-12-03 16:37:20,379  INFO        CH1 load_on (75%)
+2026-12-03 16:37:20,680  INFO        CH3 load_on (75%)
+2026-12-03 16:37:21,683  INFO        Ramp done: 10 steps × 100ms
+2026-12-03 16:37:22,784  INFO        C1 CH1 75%: 11.835V / 2.235A
+2026-12-03 16:37:23,385  INFO        C2 CH3 75%: 8.725V / 1.663A
+2026-12-03 16:37:23,888  INFO        LOAD 100%
+2026-12-03 16:37:24,189  INFO        CH1 load_on (100%)
+2026-12-03 16:37:24,489  INFO        CH3 load_on (100%)
+2026-12-03 16:37:25,494  INFO        Ramp done: 10 steps × 100ms
+2026-12-03 16:37:26,596  INFO        C1 CH1 100%: 11.768V / 2.985A
+2026-12-03 16:37:27,198  INFO        C2 CH3 100%: 8.660V / 2.216A
+2026-12-03 16:37:28,703  INFO      COMBO [9/15]: C1 12V/3.0A + C2 12V/1.67A
+2026-12-03 16:37:30,319  INFO        C1 KT002 OK: 12.081V  PDO=2
+2026-12-03 16:37:32,969  INFO        C2 KT002 OK: 11.891V  PDO=2
+2026-12-03 16:37:33,270  INFO        C1 CH1 check #1: 12.068V (expect 10.2~13.8V)
+2026-12-03 16:37:33,572  INFO        C2 CH3 check #1: 11.902V (expect 10.2~13.8V)
+2026-12-03 16:37:33,572  INFO        LOAD 25%
+2026-12-03 16:37:33,874  INFO        CH1 load_on (25%)
+2026-12-03 16:37:34,175  INFO        CH3 load_on (25%)
+2026-12-03 16:37:35,182  INFO        Ramp done: 10 steps × 100ms
+2026-12-03 16:37:36,284  INFO        C1 CH1 25%: 11.992V / 0.739A
+2026-12-03 16:37:36,886  INFO        C2 CH3 25%: 11.857V / 0.405A
+2026-12-03 16:37:37,389  INFO        LOAD 50%
+2026-12-03 16:37:37,690  INFO        CH1 load_on (50%)
+2026-12-03 16:37:37,991  INFO        CH3 load_on (50%)
+2026-12-03 16:37:38,994  INFO        Ramp done: 10 steps × 100ms
+2026-12-03 16:37:40,095  INFO        C1 CH1 50%: 11.912V / 1.487A
+2026-12-03 16:37:40,696  INFO        C2 CH3 50%: 11.810V / 0.825A
+2026-12-03 16:37:41,200  INFO        LOAD 75%
+2026-12-03 16:37:41,501  INFO        CH1 load_on (75%)
+2026-12-03 16:37:41,802  INFO        CH3 load_on (75%)
+2026-12-03 16:37:42,807  INFO        Ramp done: 10 steps × 100ms
+2026-12-03 16:37:43,909  INFO        C1 CH1 75%: 11.835V / 2.237A
+2026-12-03 16:37:44,511  INFO        C2 CH3 75%: 11.760V / 1.245A
+2026-12-03 16:37:45,016  INFO        LOAD 100%
+2026-12-03 16:37:45,317  INFO        CH1 load_on (100%)
+2026-12-03 16:37:45,618  INFO        CH3 load_on (100%)
+2026-12-03 16:37:46,620  INFO        Ramp done: 10 steps × 100ms
+2026-12-03 16:37:47,722  INFO        C1 CH1 100%: 11.762V / 2.985A
+2026-12-03 16:37:48,323  INFO        C2 CH3 100%: 11.713V / 1.663A
+2026-12-03 16:37:49,826  INFO      COMBO [10/15]: C1 15V/3.0A + C2 5V/3.0A
+2026-12-03 16:37:52,488  INFO        C1 KT002 OK: 15.069V  PDO=3
+2026-12-03 16:37:53,748  INFO        C2 KT002 OK: 5.095V  PDO=0
+2026-12-03 16:37:54,049  INFO        C1 CH1 check #1: 15.057V (expect 12.8~17.2V)
+2026-12-03 16:37:54,350  INFO        C2 CH3 check #1: 5.100V (expect 4.2~5.8V)
+2026-12-03 16:37:54,350  INFO        LOAD 25%
+2026-12-03 16:37:54,650  INFO        CH1 load_on (25%)
+2026-12-03 16:37:54,951  INFO        CH3 load_on (25%)
+2026-12-03 16:37:55,954  INFO        Ramp done: 10 steps × 100ms
+2026-12-03 16:37:57,055  INFO        C1 CH1 25%: 14.973V / 0.737A
+2026-12-03 16:37:57,656  INFO        C2 CH3 25%: 5.018V / 0.750A
+2026-12-03 16:37:58,160  INFO        LOAD 50%
+2026-12-03 16:37:58,461  INFO        CH1 load_on (50%)
+2026-12-03 16:37:58,762  INFO        CH3 load_on (50%)
+2026-12-03 16:37:59,768  INFO        Ramp done: 10 steps × 100ms
+2026-12-03 16:38:00,870  INFO        C1 CH1 50%: 14.898V / 1.487A
+2026-12-03 16:38:01,472  INFO        C2 CH3 50%: 4.930V / 1.498A
+2026-12-03 16:38:01,978  INFO        LOAD 75%
+2026-12-03 16:38:02,279  INFO        CH1 load_on (75%)
+2026-12-03 16:38:02,580  INFO        CH3 load_on (75%)
+2026-12-03 16:38:03,583  INFO        Ramp done: 10 steps × 100ms
+2026-12-03 16:38:04,684  INFO        C1 CH1 75%: 14.825V / 2.235A
+2026-12-03 16:38:05,285  INFO        C2 CH3 75%: 4.845V / 2.248A
+2026-12-03 16:38:05,788  INFO        LOAD 100%
+2026-12-03 16:38:06,089  INFO        CH1 load_on (100%)
+2026-12-03 16:38:06,390  INFO        CH3 load_on (100%)
+2026-12-03 16:38:07,395  INFO        Ramp done: 10 steps × 100ms
+2026-12-03 16:38:08,497  INFO        C1 CH1 100%: 14.758V / 2.987A
+2026-12-03 16:38:09,099  INFO        C2 CH3 100%: 4.755V / 2.996A
+2026-12-03 16:38:10,606  INFO      COMBO [11/15]: C1 15V/3.0A + C2 9V/2.22A
+2026-12-03 16:38:42,013  WARNING     C1 15V attempt 1 failed: No accepted Lua MISO result for 'PD_15V' before timeout, retrying...
+2026-12-03 16:38:46,623  INFO        C1 KT002 OK: 15.079V  PDO=3 (retry 1)
+2026-12-03 16:38:47,831  INFO        C2 KT002 OK: 8.900V  PDO=1
+2026-12-03 16:38:48,132  INFO        C1 CH1 check #1: 15.057V (expect 12.8~17.2V)
+2026-12-03 16:38:48,433  INFO        C2 CH3 check #1: 8.912V (expect 7.7~10.3V)
+2026-12-03 16:38:48,433  INFO        LOAD 25%
+2026-12-03 16:38:48,734  INFO        CH1 load_on (25%)
+2026-12-03 16:38:49,035  INFO        CH3 load_on (25%)
+2026-12-03 16:38:50,041  INFO        Ramp done: 10 steps × 100ms
+2026-12-03 16:38:51,143  INFO        C1 CH1 25%: 14.980V / 0.737A
+2026-12-03 16:38:51,745  INFO        C2 CH3 25%: 8.850V / 0.555A
+2026-12-03 16:38:52,252  INFO        LOAD 50%
+2026-12-03 16:38:52,553  INFO        CH1 load_on (50%)
+2026-12-03 16:38:52,854  INFO        CH3 load_on (50%)
+2026-12-03 16:38:53,857  INFO        Ramp done: 10 steps × 100ms
+2026-12-03 16:38:54,958  INFO        C1 CH1 50%: 14.895V / 1.487A
+2026-12-03 16:38:55,559  INFO        C2 CH3 50%: 8.790V / 1.110A
+2026-12-03 16:38:56,062  INFO        LOAD 75%
+2026-12-03 16:38:56,363  INFO        CH1 load_on (75%)
+2026-12-03 16:38:56,664  INFO        CH3 load_on (75%)
+2026-12-03 16:38:57,668  INFO        Ramp done: 10 steps × 100ms
+2026-12-03 16:38:58,770  INFO        C1 CH1 75%: 14.822V / 2.237A
+2026-12-03 16:38:59,372  INFO        C2 CH3 75%: 8.727V / 1.665A
+2026-12-03 16:38:59,877  INFO        LOAD 100%
+2026-12-03 16:39:00,179  INFO        CH1 load_on (100%)
+2026-12-03 16:39:00,480  INFO        CH3 load_on (100%)
+2026-12-03 16:39:01,483  INFO        Ramp done: 10 steps × 100ms
+2026-12-03 16:39:02,585  INFO        C1 CH1 100%: 14.752V / 2.985A
+2026-12-03 16:39:03,186  INFO        C2 CH3 100%: 8.660V / 2.216A
+2026-12-03 16:39:04,688  INFO      COMBO [12/15]: C1 15V/3.0A + C2 12V/1.67A
+2026-12-03 16:39:36,145  WARNING     C1 15V attempt 1 failed: No accepted Lua MISO result for 'PD_15V' before timeout, retrying...
+2026-12-03 16:40:08,649  WARNING     C1 15V attempt 2 failed: No accepted Lua MISO result for 'PD_15V' before timeout, retrying...
+2026-12-03 16:40:13,260  INFO        C1 KT002 OK: 15.066V  PDO=3 (retry 2)
+2026-12-03 16:40:14,462  INFO        C2 KT002 OK: 11.894V  PDO=2
+2026-12-03 16:40:14,764  INFO        C1 CH1 check #1: 15.060V (expect 12.8~17.2V)
+2026-12-03 16:40:15,065  INFO        C2 CH3 check #1: 11.902V (expect 10.2~13.8V)
+2026-12-03 16:40:15,066  INFO        LOAD 25%
+2026-12-03 16:40:15,367  INFO        CH1 load_on (25%)
+2026-12-03 16:40:15,669  INFO        CH3 load_on (25%)
+2026-12-03 16:40:16,673  INFO        Ramp done: 10 steps × 100ms
+2026-12-03 16:40:17,774  INFO        C1 CH1 25%: 14.982V / 0.737A
+2026-12-03 16:40:18,375  INFO        C2 CH3 25%: 11.857V / 0.405A
+2026-12-03 16:40:18,877  INFO        LOAD 50%
+2026-12-03 16:40:19,178  INFO        CH1 load_on (50%)
+2026-12-03 16:40:19,478  INFO        CH3 load_on (50%)
+2026-12-03 16:40:20,482  INFO        Ramp done: 10 steps × 100ms
+2026-12-03 16:40:21,584  INFO        C1 CH1 50%: 14.902V / 1.487A
+2026-12-03 16:40:22,185  INFO        C2 CH3 50%: 11.812V / 0.825A
+2026-12-03 16:40:22,689  INFO        LOAD 75%
+2026-12-03 16:40:22,991  INFO        CH1 load_on (75%)
+2026-12-03 16:40:23,292  INFO        CH3 load_on (75%)
+2026-12-03 16:40:24,298  INFO        Ramp done: 10 steps × 100ms
+2026-12-03 16:40:25,399  INFO        C1 CH1 75%: 14.835V / 2.237A
+2026-12-03 16:40:26,000  INFO        C2 CH3 75%: 11.765V / 1.245A
+2026-12-03 16:40:26,503  INFO        LOAD 100%
+2026-12-03 16:40:26,804  INFO        CH1 load_on (100%)
+2026-12-03 16:40:27,105  INFO        CH3 load_on (100%)
+2026-12-03 16:40:28,108  INFO        Ramp done: 10 steps × 100ms
+2026-12-03 16:40:29,209  INFO        C1 CH1 100%: 14.748V / 2.985A
+2026-12-03 16:40:29,810  INFO        C2 CH3 100%: 11.713V / 1.663A
+2026-12-03 16:40:31,313  INFO      COMBO [13/15]: C1 20V/2.25A + C2 5V/3.0A
+2026-12-03 16:40:33,972  INFO        C1 KT002 OK: 20.059V  PDO=4
+2026-12-03 16:40:35,231  INFO        C2 KT002 OK: 5.094V  PDO=0
+2026-12-03 16:40:35,532  INFO        C1 CH1 check #1: 20.043V (expect 17.0~23.0V)
+2026-12-03 16:40:35,834  INFO        C2 CH3 check #1: 5.100V (expect 4.2~5.8V)
+2026-12-03 16:40:35,834  INFO        LOAD 25%
+2026-12-03 16:40:36,136  INFO        CH1 load_on (25%)
+2026-12-03 16:40:36,437  INFO        CH3 load_on (25%)
+2026-12-03 16:40:37,441  INFO        Ramp done: 10 steps × 100ms
+2026-12-03 16:40:38,542  INFO        C1 CH1 25%: 19.980V / 0.544A
+2026-12-03 16:40:39,143  INFO        C2 CH3 25%: 5.018V / 0.750A
+2026-12-03 16:40:39,647  INFO        LOAD 50%
+2026-12-03 16:40:39,948  INFO        CH1 load_on (50%)
+2026-12-03 16:40:40,248  INFO        CH3 load_on (50%)
+2026-12-03 16:40:41,252  INFO        Ramp done: 10 steps × 100ms
+2026-12-03 16:40:42,354  INFO        C1 CH1 50%: 19.920V / 1.112A
+2026-12-03 16:40:42,956  INFO        C2 CH3 50%: 4.930V / 1.498A
+2026-12-03 16:40:43,460  INFO        LOAD 75%
+2026-12-03 16:40:43,762  INFO        CH1 load_on (75%)
+2026-12-03 16:40:44,063  INFO        CH3 load_on (75%)
+2026-12-03 16:40:45,070  INFO        Ramp done: 10 steps × 100ms
+2026-12-03 16:40:46,171  INFO        C1 CH1 75%: 19.870V / 1.667A
+2026-12-03 16:40:46,772  INFO        C2 CH3 75%: 4.843V / 2.246A
+2026-12-03 16:40:47,276  INFO        LOAD 100%
+2026-12-03 16:40:47,577  INFO        CH1 load_on (100%)
+2026-12-03 16:40:47,877  INFO        CH3 load_on (100%)
+2026-12-03 16:40:48,880  INFO        Ramp done: 10 steps × 100ms
+2026-12-03 16:40:49,982  INFO        C1 CH1 100%: 19.810V / 2.237A
+2026-12-03 16:40:50,583  INFO        C2 CH3 100%: 4.755V / 2.996A
+2026-12-03 16:40:52,088  INFO      COMBO [14/15]: C1 20V/2.25A + C2 9V/2.22A
+2026-12-03 16:41:23,543  WARNING     C1 20V attempt 1 failed: No accepted Lua MISO result for 'PD_20V' before timeout, retrying...
+2026-12-03 16:41:26,953  INFO        C1 KT002 OK: 20.055V  PDO=4 (retry 1)
+2026-12-03 16:41:28,161  INFO        C2 KT002 OK: 8.899V  PDO=1
+2026-12-03 16:41:28,463  INFO        C1 CH1 check #1: 20.040V (expect 17.0~23.0V)
+2026-12-03 16:41:28,765  INFO        C2 CH3 check #1: 8.912V (expect 7.7~10.3V)
+2026-12-03 16:41:28,765  INFO        LOAD 25%
+2026-12-03 16:41:29,067  INFO        CH1 load_on (25%)
+2026-12-03 16:41:29,368  INFO        CH3 load_on (25%)
+2026-12-03 16:41:30,374  INFO        Ramp done: 10 steps × 100ms
+2026-12-03 16:41:31,476  INFO        C1 CH1 25%: 19.975V / 0.544A
+2026-12-03 16:41:32,077  INFO        C2 CH3 25%: 8.852V / 0.555A
+2026-12-03 16:41:32,579  INFO        LOAD 50%
+2026-12-03 16:41:32,880  INFO        CH1 load_on (50%)
+2026-12-03 16:41:33,181  INFO        CH3 load_on (50%)
+2026-12-03 16:41:34,184  INFO        Ramp done: 10 steps × 100ms
+2026-12-03 16:41:35,285  INFO        C1 CH1 50%: 19.918V / 1.112A
+2026-12-03 16:41:35,886  INFO        C2 CH3 50%: 8.787V / 1.108A
+2026-12-03 16:41:36,388  INFO        LOAD 75%
+2026-12-03 16:41:36,690  INFO        CH1 load_on (75%)
+2026-12-03 16:41:36,991  INFO        CH3 load_on (75%)
+2026-12-03 16:41:37,997  INFO        Ramp done: 10 steps × 100ms
+2026-12-03 16:41:39,098  INFO        C1 CH1 75%: 19.867V / 1.667A
+2026-12-03 16:41:39,699  INFO        C2 CH3 75%: 8.723V / 1.665A
+2026-12-03 16:41:40,201  INFO        LOAD 100%
+2026-12-03 16:41:40,502  INFO        CH1 load_on (100%)
+2026-12-03 16:41:40,803  INFO        CH3 load_on (100%)
+2026-12-03 16:41:41,805  INFO        Ramp done: 10 steps × 100ms
+2026-12-03 16:41:42,907  INFO        C1 CH1 100%: 19.812V / 2.237A
+2026-12-03 16:41:43,509  INFO        C2 CH3 100%: 8.660V / 2.216A
+2026-12-03 16:41:45,016  INFO      COMBO [15/15]: C1 20V/2.25A + C2 12V/1.67A
+2026-12-03 16:41:47,680  INFO        C1 KT002 OK: 20.060V  PDO=4
+2026-12-03 16:42:17,783  WARNING     C2 12V attempt 1 failed: No accepted Lua MISO result for 'PD_12V' before timeout, retrying...
+2026-12-03 16:42:49,836  WARNING     C2 12V attempt 2 failed: No accepted Lua MISO result for 'PD_12V' before timeout, retrying...
+2026-12-03 16:42:54,526  INFO        C2 KT002 OK: 11.886V  PDO=2 (retry 2)
+2026-12-03 16:42:54,827  INFO        C1 CH1 check #1: 20.040V (expect 17.0~23.0V)
+2026-12-03 16:42:55,128  INFO        C2 CH3 check #1: 11.902V (expect 10.2~13.8V)
+2026-12-03 16:42:55,128  INFO        LOAD 25%
+2026-12-03 16:42:55,429  INFO        CH1 load_on (25%)
+2026-12-03 16:42:55,730  INFO        CH3 load_on (25%)
+2026-12-03 16:42:56,736  INFO        Ramp done: 10 steps × 100ms
+2026-12-03 16:42:57,838  INFO        C1 CH1 25%: 19.980V / 0.544A
+2026-12-03 16:42:58,440  INFO        C2 CH3 25%: 11.860V / 0.405A
+2026-12-03 16:42:58,945  INFO        LOAD 50%
+2026-12-03 16:42:59,247  INFO        CH1 load_on (50%)
+2026-12-03 16:42:59,547  INFO        CH3 load_on (50%)
+2026-12-03 16:43:00,551  INFO        Ramp done: 10 steps × 100ms
+2026-12-03 16:43:01,652  INFO        C1 CH1 50%: 19.920V / 1.112A
+2026-12-03 16:43:02,253  INFO        C2 CH3 50%: 11.810V / 0.825A
+2026-12-03 16:43:02,756  INFO        LOAD 75%
+2026-12-03 16:43:03,057  INFO        CH1 load_on (75%)
+2026-12-03 16:43:03,358  INFO        CH3 load_on (75%)
+2026-12-03 16:43:04,362  INFO        Ramp done: 10 steps × 100ms
+2026-12-03 16:43:05,464  INFO        C1 CH1 75%: 19.865V / 1.667A
+2026-12-03 16:43:06,066  INFO        C2 CH3 75%: 11.760V / 1.245A
+2026-12-03 16:43:06,573  INFO        LOAD 100%
+2026-12-03 16:43:06,875  INFO        CH1 load_on (100%)
+2026-12-03 16:43:07,176  INFO        CH3 load_on (100%)
+2026-12-03 16:43:08,181  INFO        Ramp done: 10 steps × 100ms
+2026-12-03 16:43:09,282  INFO        C1 CH1 100%: 19.810V / 2.237A
+2026-12-03 16:43:09,883  INFO        C2 CH3 100%: 11.715V / 1.663A
+2026-12-03 16:43:11,411  INFO      CHROMA DISCONNECTED /dev/ttyUSB0
+2026-12-03 16:43:11,686  INFO      CHROMA DISCONNECTED /dev/ttyUSB1
+2026-12-03 16:43:16,687  INFO      KT002 CLOSED KT002_A
+2026-12-03 16:43:21,688  INFO      KT002 CLOSED KT002_D
+2026-12-03 16:43:26,688  INFO      KT002 CLOSED KT002_C
+2026-12-03 16:43:31,689  INFO      KT002 CLOSED KT002_B
+2026-12-03 16:43:31,690  INFO      EXECUTE END
+2026-12-03 16:43:31,708  INFO      CSV report: /home/pi/Documents/github/DoE6/reports/20261203_164331_C1_C2_PD45_PD20.csv
+2026-12-03 16:43:32,535  INFO      Excel report: /home/pi/Documents/github/DoE6/reports/20261203_164331_C1_C2_PD45_PD20.xlsx
+2026-12-03 16:43:32,536  INFO      execute_by_name: scenario=C1+C2 allocation=PD20+PD45
+2026-12-03 16:43:32,536  INFO      ============================================================
+2026-12-03 16:43:32,536  INFO      EXECUTE START  allocation={'C1': 'PD20', 'C2': 'PD45'}
+2026-12-03 16:43:32,536  INFO      ============================================================
+2026-12-03 16:43:32,536  INFO      Ports: ['C1', 'C2'] | Combinations: 15
+2026-12-03 16:43:32,537  INFO      KT002 CONNECT KT002_A
+2026-12-03 16:43:32,650  INFO      KT002 CONNECTED KT002_A
+2026-12-03 16:43:32,650  INFO      KT002 CONNECT KT002_D
+2026-12-03 16:43:35,717  INFO      KT002 CONNECTED KT002_D
+2026-12-03 16:43:35,718  INFO      KT002 CONNECT KT002_C
+2026-12-03 16:43:38,786  INFO      KT002 CONNECTED KT002_C
+2026-12-03 16:43:38,787  INFO      KT002 CONNECT KT002_B
+2026-12-03 16:43:41,874  INFO      KT002 CONNECTED KT002_B
+2026-12-03 16:43:41,874  INFO      CHROMA CONNECT /dev/ttyUSB0
+2026-12-03 16:43:41,880  INFO      CHROMA CONNECTED /dev/ttyUSB0
+2026-12-03 16:43:41,880  INFO      CHROMA CONNECT /dev/ttyUSB1
+2026-12-03 16:43:41,887  INFO      CHROMA CONNECTED /dev/ttyUSB1
+2026-12-03 16:43:41,888  INFO      COMBO [1/15]: C1 5V/3.0A + C2 5V/3.0A
+2026-12-03 16:44:01,153  WARNING     C1 5V attempt 1 failed: Lua putchar setup ACK 0x80010003 was not received after 5 attempts; recent_headers=[], retrying...
+2026-12-03 16:44:22,416  WARNING     C1 5V attempt 2 failed: Lua putchar setup ACK 0x80010003 was not received after 5 attempts; recent_headers=[], retrying...
+2026-12-03 16:44:43,676  WARNING     C1 5V attempt 3 failed: Lua putchar setup ACK 0x80010003 was not received after 5 attempts; recent_headers=[], retrying...
+2026-12-03 16:45:04,940  ERROR       C1 ERROR 5V: all 4 attempts failed: Lua putchar setup ACK 0x80010003 was not received after 5 attempts; recent_headers=[]
+2026-12-03 16:45:09,250  INFO        C2 KT002 OK: 5.097V  PDO=0
+2026-12-03 16:45:09,250  INFO      COMBO [2/15]: C1 5V/3.0A + C2 9V/3.0A
+2026-12-03 16:45:28,513  WARNING     C1 5V attempt 1 failed: Lua putchar setup ACK 0x80010003 was not received after 5 attempts; recent_headers=[], retrying...
+2026-12-03 16:45:49,775  WARNING     C1 5V attempt 2 failed: Lua putchar setup ACK 0x80010003 was not received after 5 attempts; recent_headers=[], retrying...
+2026-12-03 16:46:11,036  WARNING     C1 5V attempt 3 failed: Lua putchar setup ACK 0x80010003 was not received after 5 attempts; recent_headers=[], retrying...
+2026-12-03 16:46:32,296  ERROR       C1 ERROR 5V: all 4 attempts failed: Lua putchar setup ACK 0x80010003 was not received after 5 attempts; recent_headers=[]
+2026-12-03 16:46:34,907  INFO        C2 KT002 OK: 8.903V  PDO=1
+2026-12-03 16:46:34,907  INFO      COMBO [3/15]: C1 5V/3.0A + C2 12V/3.0A
+2026-12-03 16:46:54,169  WARNING     C1 5V attempt 1 failed: Lua putchar setup ACK 0x80010003 was not received after 5 attempts; recent_headers=[], retrying...
+2026-12-03 16:47:15,431  WARNING     C1 5V attempt 2 failed: Lua putchar setup ACK 0x80010003 was not received after 5 attempts; recent_headers=[], retrying...
+2026-12-03 16:47:36,694  WARNING     C1 5V attempt 3 failed: Lua putchar setup ACK 0x80010003 was not received after 5 attempts; recent_headers=[], retrying...
+2026-12-03 16:47:57,954  ERROR       C1 ERROR 5V: all 4 attempts failed: Lua putchar setup ACK 0x80010003 was not received after 5 attempts; recent_headers=[]
+2026-12-03 16:48:29,409  WARNING     C2 12V attempt 1 failed: No accepted Lua MISO result for 'PD_12V' before timeout, retrying...
+2026-12-03 16:48:32,704  INFO        C2 KT002 OK: 11.887V  PDO=2 (retry 1)
+2026-12-03 16:48:32,704  INFO      COMBO [4/15]: C1 5V/3.0A + C2 15V/3.0A
+2026-12-03 16:48:51,971  WARNING     C1 5V attempt 1 failed: Lua putchar setup ACK 0x80010003 was not received after 5 attempts; recent_headers=[], retrying...
+2026-12-03 16:49:13,232  WARNING     C1 5V attempt 2 failed: Lua putchar setup ACK 0x80010003 was not received after 5 attempts; recent_headers=[], retrying...
+2026-12-03 16:49:34,493  WARNING     C1 5V attempt 3 failed: Lua putchar setup ACK 0x80010003 was not received after 5 attempts; recent_headers=[], retrying...
+2026-12-03 16:49:55,751  ERROR       C1 ERROR 5V: all 4 attempts failed: Lua putchar setup ACK 0x80010003 was not received after 5 attempts; recent_headers=[]
+2026-12-03 16:49:58,354  INFO        C2 KT002 OK: 14.906V  PDO=3
+2026-12-03 16:49:58,355  INFO      COMBO [5/15]: C1 5V/3.0A + C2 20V/2.25A
+2026-12-03 16:50:17,618  WARNING     C1 5V attempt 1 failed: Lua putchar setup ACK 0x80010003 was not received after 5 attempts; recent_headers=[], retrying...
+2026-12-03 16:50:38,879  WARNING     C1 5V attempt 2 failed: Lua putchar setup ACK 0x80010003 was not received after 5 attempts; recent_headers=[], retrying...
+2026-12-03 16:51:00,139  WARNING     C1 5V attempt 3 failed: Lua putchar setup ACK 0x80010003 was not received after 5 attempts; recent_headers=[], retrying...
+2026-12-03 16:51:21,399  ERROR       C1 ERROR 5V: all 4 attempts failed: Lua putchar setup ACK 0x80010003 was not received after 5 attempts; recent_headers=[]
+2026-12-03 16:51:23,483  INFO        C2 KT002 OK: 20.026V  PDO=4
+2026-12-03 16:51:23,484  INFO      COMBO [6/15]: C1 9V/2.22A + C2 5V/3.0A
+2026-12-03 16:51:42,751  WARNING     C1 9V attempt 1 failed: Lua putchar setup ACK 0x80010003 was not received after 5 attempts; recent_headers=[], retrying...
+2026-12-03 16:52:04,011  WARNING     C1 9V attempt 2 failed: Lua putchar setup ACK 0x80010003 was not received after 5 attempts; recent_headers=[], retrying...
+2026-12-03 16:52:25,272  WARNING     C1 9V attempt 3 failed: Lua putchar setup ACK 0x80010003 was not received after 5 attempts; recent_headers=[], retrying...
+2026-12-03 16:52:46,532  ERROR       C1 ERROR 9V: all 4 attempts failed: Lua putchar setup ACK 0x80010003 was not received after 5 attempts; recent_headers=[]
+2026-12-03 16:52:47,902  INFO        C2 KT002 OK: 5.094V  PDO=0
+2026-12-03 16:52:47,903  INFO      COMBO [7/15]: C1 9V/2.22A + C2 9V/3.0A
+2026-12-03 16:53:07,169  WARNING     C1 9V attempt 1 failed: Lua putchar setup ACK 0x80010003 was not received after 5 attempts; recent_headers=[], retrying...
+2026-12-03 16:53:28,433  WARNING     C1 9V attempt 2 failed: Lua putchar setup ACK 0x80010003 was not received after 5 attempts; recent_headers=[], retrying...
+2026-12-03 16:53:49,696  WARNING     C1 9V attempt 3 failed: Lua putchar setup ACK 0x80010003 was not received after 5 attempts; recent_headers=[], retrying...
+2026-12-03 16:54:10,957  ERROR       C1 ERROR 9V: all 4 attempts failed: Lua putchar setup ACK 0x80010003 was not received after 5 attempts; recent_headers=[]
+2026-12-03 16:54:13,569  INFO        C2 KT002 OK: 8.903V  PDO=1
+2026-12-03 16:54:13,569  INFO      COMBO [8/15]: C1 9V/2.22A + C2 12V/3.0A
+2026-12-03 16:54:32,833  WARNING     C1 9V attempt 1 failed: Lua putchar setup ACK 0x80010003 was not received after 5 attempts; recent_headers=[], retrying...
+2026-12-03 16:54:54,096  WARNING     C1 9V attempt 2 failed: Lua putchar setup ACK 0x80010003 was not received after 5 attempts; recent_headers=[], retrying...
+2026-12-03 16:55:15,355  WARNING     C1 9V attempt 3 failed: Lua putchar setup ACK 0x80010003 was not received after 5 attempts; recent_headers=[], retrying...
+2026-12-03 16:55:36,617  ERROR       C1 ERROR 9V: all 4 attempts failed: Lua putchar setup ACK 0x80010003 was not received after 5 attempts; recent_headers=[]
+2026-12-03 16:56:08,071  WARNING     C2 12V attempt 1 failed: No accepted Lua MISO result for 'PD_12V' before timeout, retrying...
+2026-12-03 16:56:41,524  WARNING     C2 12V attempt 2 failed: No accepted Lua MISO result for 'PD_12V' before timeout, retrying...
+2026-12-03 16:56:46,167  INFO        C2 KT002 OK: 11.900V  PDO=2 (retry 2)
+2026-12-03 16:56:46,168  INFO      COMBO [9/15]: C1 9V/2.22A + C2 15V/3.0A
+2026-12-03 16:57:05,433  WARNING     C1 9V attempt 1 failed: Lua putchar setup ACK 0x80010003 was not received after 5 attempts; recent_headers=[], retrying...
+2026-12-03 16:57:26,695  WARNING     C1 9V attempt 2 failed: Lua putchar setup ACK 0x80010003 was not received after 5 attempts; recent_headers=[], retrying...
+2026-12-03 16:57:47,955  WARNING     C1 9V attempt 3 failed: Lua putchar setup ACK 0x80010003 was not received after 5 attempts; recent_headers=[], retrying...
+2026-12-03 16:58:09,215  ERROR       C1 ERROR 9V: all 4 attempts failed: Lua putchar setup ACK 0x80010003 was not received after 5 attempts; recent_headers=[]
+2026-12-03 16:58:40,669  WARNING     C2 15V attempt 1 failed: No accepted Lua MISO result for 'PD_15V' before timeout, retrying...
+2026-12-03 16:59:14,123  WARNING     C2 15V attempt 2 failed: No accepted Lua MISO result for 'PD_15V' before timeout, retrying...
+2026-12-03 16:59:18,766  INFO        C2 KT002 OK: 14.904V  PDO=3 (retry 2)
+2026-12-03 16:59:18,766  INFO      COMBO [10/15]: C1 9V/2.22A + C2 20V/2.25A
+2026-12-03 16:59:38,028  WARNING     C1 9V attempt 1 failed: Lua putchar setup ACK 0x80010003 was not received after 5 attempts; recent_headers=[], retrying...

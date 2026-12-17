@@ -1,0 +1,65 @@
+2026-12-17 13:57:33,673  INFO      
+
+2026-12-17 13:57:33,674  INFO      ╔════════════════════════════════════════════════════════════╗
+2026-12-17 13:57:33,675  INFO      ║          DoE6 自動診斷系統 - 完整測試套件                 ║
+2026-12-17 13:57:33,675  INFO      ╚════════════════════════════════════════════════════════════╝
+2026-12-17 13:57:33,675  INFO      Start time: 2026-12-17T13:57:33.675747
+2026-12-17 13:57:33,676  INFO      Output: diagnostic_results
+2026-12-17 13:57:33,676  INFO      
+======================================================================
+2026-12-17 13:57:33,676  INFO      TEST 3: USB Hub Health Check
+2026-12-17 13:57:33,677  INFO      ======================================================================
+2026-12-17 13:57:33,721  INFO        KT002 devices: 0
+2026-12-17 13:57:33,721  INFO        Chroma devices: 0
+2026-12-17 13:57:33,722  INFO        USB Hubs: 5
+2026-12-17 13:57:33,731  INFO        Chroma on I2C bus: False
+2026-12-17 13:57:33,732  INFO      
+--- TEST 3 RESULTS ---
+2026-12-17 13:57:33,733  INFO      Status: WARNING
+2026-12-17 13:57:33,733  INFO      
+======================================================================
+2026-12-17 13:57:33,733  INFO      TEST 1: KT002 Lua Timeout Diagnosis
+2026-12-17 13:57:33,733  INFO      ======================================================================
+2026-12-17 13:57:34,839  ERROR     Lua timeout test failed: No module named 'usb'
+2026-12-17 13:57:34,844  ERROR     Traceback (most recent call last):
+  File "/home/pi/Documents/github/DoE6/tests/run_all_diagnostics.py", line 90, in run_lua_timeout_test
+    from core.services.execution_service import ExecutionService
+  File "/home/pi/Documents/github/DoE6/core/services/execution_service.py", line 14, in <module>
+    from drivers.kt002 import KT002Controller
+  File "/home/pi/Documents/github/DoE6/drivers/kt002/__init__.py", line 9, in <module>
+    from drivers.kt002.controller import KT002, KT002Controller
+  File "/home/pi/Documents/github/DoE6/drivers/kt002/controller.py", line 13, in <module>
+    import usb.core
+ModuleNotFoundError: No module named 'usb'
+
+2026-12-17 13:57:34,845  INFO      
+======================================================================
+2026-12-17 13:57:34,845  INFO      TEST 2: Chroma_1 CH1 Voltage Accuracy
+2026-12-17 13:57:34,845  INFO      ======================================================================
+2026-12-17 13:57:34,845  ERROR     Chroma accuracy test failed: No module named 'drivers.chroma6312_driver'
+2026-12-17 13:57:34,846  ERROR     Traceback (most recent call last):
+  File "/home/pi/Documents/github/DoE6/tests/run_all_diagnostics.py", line 180, in run_chroma_accuracy_test
+    from drivers.chroma6312_driver import Chroma6312
+ModuleNotFoundError: No module named 'drivers.chroma6312_driver'
+
+2026-12-17 13:57:34,847  INFO      
+======================================================================
+2026-12-17 13:57:34,847  INFO      DIAGNOSTIC ASSESSMENT REPORT
+2026-12-17 13:57:34,847  INFO      ======================================================================
+2026-12-17 13:57:34,848  INFO      
+--- DIAGNOSIS CONCLUSION ---
+2026-12-17 13:57:34,848  INFO      Primary Issue: Multiple Issues Detected
+2026-12-17 13:57:34,848  INFO      Confidence: 70%
+2026-12-17 13:57:34,848  INFO      
+Recommendations:
+2026-12-17 13:57:34,849  INFO        1. Address both software and hardware issues
+2026-12-17 13:57:34,849  INFO        2. Implement software improvements first (faster)
+2026-12-17 13:57:34,849  INFO        3. Then verify with hardware checks
+2026-12-17 13:57:34,849  INFO      
+Expected Improvement:
+2026-12-17 13:57:34,849  INFO        - Run All success rate: 50% → 95%+
+2026-12-17 13:57:34,849  INFO        - Continuous operation time: unlimited
+2026-12-17 13:57:34,850  INFO        - Estimated improvement: 2-3 hours (combined)
+2026-12-17 13:57:34,851  INFO      
+✅ JSON report saved: diagnostic_results/diagnostic_2026-12-17T13-57-33.673723.json
+2026-12-17 13:57:34,851  ERROR     Failed to save HTML report: Unknown format code 'f' for object of type 'str'

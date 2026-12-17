@@ -1,0 +1,31 @@
+2026-12-16 18:09:08,120  INFO      Log file: /home/pi/Documents/github/DoE6/logs/execution_20261216_180908.log
+2026-12-16 18:09:08,126  INFO      Loaded load_mode from devices.yaml: ramp_up
+2026-12-16 18:09:08,177  INFO      Loaded 17 power profiles
+2026-12-16 18:09:08,182  INFO      Using fallback port /dev/ttyUSB1 for CHROMA_1
+2026-12-16 18:09:08,183  INFO      Using fallback port /dev/ttyUSB0 for CHROMA_2
+2026-12-16 18:09:08,183  INFO      Chroma port map: ['C1', 'C2', 'C3', 'A1']
+2026-12-16 18:09:08,186  INFO      WT310 connected: /dev/usbtmc0
+2026-12-16 18:10:58,447  INFO      ============================================================
+2026-12-16 18:10:58,447  INFO      🔄 Pre-capturing NO_LOAD baseline (once)...
+2026-12-16 18:10:58,448  INFO      ============================================================
+2026-12-16 18:10:58,448  INFO      ============================================================
+2026-12-16 18:10:58,448  INFO      CAPTURING NO_LOAD BASELINE (WT310 only)
+2026-12-16 18:10:58,448  INFO      ============================================================
+2026-12-16 18:10:58,487  INFO      Reading WT310 NO_LOAD data...
+2026-12-16 18:10:58,492  INFO        ✅ WT310 NO_LOAD: Pi=0.223W  PF=0.0000
+2026-12-16 18:10:58,492  INFO      ============================================================
+2026-12-16 18:10:58,492  INFO      NO_LOAD BASELINE CAPTURED
+2026-12-16 18:10:58,492  INFO      ============================================================
+2026-12-16 18:10:58,492  INFO      ✅ NO_LOAD captured: 0.2232W
+2026-12-16 18:10:58,493  WARNING   [A1] BC12: Attempt 1 failed: name 'load_mode' is not defined
+2026-12-16 18:10:58,493  INFO      🔄 RETRY 1/2: [A1] BC12
+2026-12-16 18:11:00,493  WARNING   [A1] BC12: Attempt 2 failed: name 'load_mode' is not defined
+2026-12-16 18:11:00,494  INFO      🔄 RETRY 2/2: [A1] BC12
+2026-12-16 18:11:02,495  ERROR     ❌ FAILED after 3 attempts: name 'load_mode' is not defined
+2026-12-16 18:11:02,495  INFO      🔧 Deep cleanup between jobs (10s)...
+2026-12-16 18:11:12,496  WARNING   [A2] BC12: Attempt 1 failed: name 'load_mode' is not defined
+2026-12-16 18:11:12,496  INFO      🔄 RETRY 1/2: [A2] BC12
+2026-12-16 18:11:14,497  WARNING   [A2] BC12: Attempt 2 failed: name 'load_mode' is not defined
+2026-12-16 18:11:14,497  INFO      🔄 RETRY 2/2: [A2] BC12
+2026-12-16 18:11:16,498  ERROR     ❌ FAILED after 3 attempts: name 'load_mode' is not defined
+2026-12-16 18:11:16,498  INFO      🔧 Deep cleanup between jobs (10s)...

@@ -1,0 +1,3 @@
+2026-11-26 17:44:47,991  INFO      Log file: /home/pi/Documents/github/DoE6/logs/execution_20261126_174447.log
+2026-11-26 17:44:48,040  INFO      Loaded 20 power profiles
+2026-11-26 17:44:48,044  INFO      Chroma port map: ['A1', 'A2', 'C1', 'C2']

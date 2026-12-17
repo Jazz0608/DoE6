@@ -1,0 +1,49 @@
+================ RUN 1 ================
+======================================================================
+Four KT002 Sequential PDO Test
+======================================================================
+
+CONNECT KT002_A
+CONNECTED KT002_A
+SET 5V START KT002_A
+CALL register_lua_miso()
+REGISTER_MISO_PACKET = a50400000001100100105a
+REGISTER_MISO_CALLER_ID = 1
+REGISTER_MISO_ATTEMPT = 1/2
+REGISTER_MISO_ACK TIMEOUT; RETRYING
+REGISTER_MISO_PACKET = a50400000001100100105a
+REGISTER_MISO_CALLER_ID = 1
+REGISTER_MISO_ATTEMPT = 2/2
+REGISTER_MISO ERROR: Lua putchar setup ACK 0x80010003 was not received after 2 attempts; recent_headers=[]
+CLOSE KT002_A
+CLOSED KT002_A
+Traceback (most recent call last):
+  File "<frozen runpy>", line 198, in _run_module_as_main
+  File "<frozen runpy>", line 88, in _run_code
+  File "/home/pi/Documents/github/DoE6/tests/test_four_kt002_sequential_pdo.py", line 96, in <module>
+    main()
+    ~~~~^^
+  File "/home/pi/Documents/github/DoE6/tests/test_four_kt002_sequential_pdo.py", line 54, in main
+    result = controller.set_voltage_result(5)
+  File "/home/pi/Documents/github/DoE6/drivers/kt002/controller.py", line 585, in set_voltage_result
+    result = self.send_command_result(
+        command,
+    ...<4 lines>...
+        timeout=timeout,
+    )
+  File "/home/pi/Documents/github/DoE6/drivers/kt002/controller.py", line 487, in send_command_result
+    line = self._send_command_wait_line(
+        command,
+        accept=accept,
+        timeout=timeout,
+    )
+  File "/home/pi/Documents/github/DoE6/drivers/kt002/controller.py", line 367, in _send_command_wait_line
+    self.register_lua_miso()
+    ~~~~~~~~~~~~~~~~~~~~~~^^
+  File "/home/pi/Documents/github/DoE6/drivers/kt002/controller.py", line 328, in register_lua_miso
+    raise KT002TimeoutError(
+    ...<4 lines>...
+    )
+drivers.kt002.exceptions.KT002TimeoutError: Lua putchar setup ACK 0x80010003 was not received after 2 attempts; recent_headers=[]
+RUN 1 EXIT CODE: 1
+STOP AFTER RUN 1

@@ -1,0 +1,33 @@
+===== RUN 1 =====
+======================================================================
+Dual Chroma Four-Channel 5V / 0.100A Load Test
+======================================================================
+============================================================
+Dual Chroma 6312/6312A Discovery Test
+============================================================
+
+PROBE /dev/ttyUSB0
+IDN: 'Chroma,6312A,0,03.01,46,0'
+RESULT: LOAD_A
+
+PROBE /dev/ttyUSB1
+SERIAL CONNECT RETRY 1/5: /dev/ttyUSB1: SerialException: [Errno 5] could not open port /dev/ttyUSB1: [Errno 5] Input/output error: '/dev/ttyUSB1'
+SERIAL CONNECT RETRY 2/5: /dev/ttyUSB1: SerialException: [Errno 5] could not open port /dev/ttyUSB1: [Errno 5] Input/output error: '/dev/ttyUSB1'
+SERIAL CONNECT RETRY 3/5: /dev/ttyUSB1: SerialException: [Errno 5] could not open port /dev/ttyUSB1: [Errno 5] Input/output error: '/dev/ttyUSB1'
+SERIAL CONNECT RETRY 4/5: /dev/ttyUSB1: SerialException: [Errno 5] could not open port /dev/ttyUSB1: [Errno 5] Input/output error: '/dev/ttyUSB1'
+SERIAL CONNECT RETRY 5/5: /dev/ttyUSB1: SerialException: [Errno 5] could not open port /dev/ttyUSB1: [Errno 5] Input/output error: '/dev/ttyUSB1'
+ERROR: SerialException: Unable to open /dev/ttyUSB1 after 5 attempts: [Errno 5] could not open port /dev/ttyUSB1: [Errno 5] Input/output error: '/dev/ttyUSB1'
+
+FINAL LOAD STATUS
+FINAL LOAD OFF: 0/0
+Traceback (most recent call last):
+  File "<frozen runpy>", line 198, in _run_module_as_main
+  File "<frozen runpy>", line 88, in _run_code
+  File "/home/pi/Documents/github/DoE6/tests/test_dual_6312_four_channel_load.py", line 495, in <module>
+    main()
+    ~~~~^^
+  File "/home/pi/Documents/github/DoE6/tests/test_dual_6312_four_channel_load.py", line 233, in main
+    raise RuntimeError(
+        "LOAD_A or LOAD_B was not discovered"
+    )
+RuntimeError: LOAD_A or LOAD_B was not discovered

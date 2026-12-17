@@ -1,0 +1,68 @@
+2026-12-16 18:11:36,025  INFO      Log file: /home/pi/Documents/github/DoE6/logs/execution_20261216_181136.log
+2026-12-16 18:11:36,030  INFO      Loaded load_mode from devices.yaml: ramp_up
+2026-12-16 18:11:36,077  INFO      Loaded 17 power profiles
+2026-12-16 18:11:36,082  INFO      Using fallback port /dev/ttyUSB1 for CHROMA_1
+2026-12-16 18:11:36,082  INFO      Using fallback port /dev/ttyUSB0 for CHROMA_2
+2026-12-16 18:11:36,083  INFO      Chroma port map: ['C1', 'C2', 'C3', 'A1']
+2026-12-16 18:11:36,086  INFO      WT310 connected: /dev/usbtmc0
+2026-12-16 18:12:51,034  INFO      ============================================================
+2026-12-16 18:12:51,034  INFO      🔄 Pre-capturing NO_LOAD baseline (once)...
+2026-12-16 18:12:51,035  INFO      ============================================================
+2026-12-16 18:12:51,035  INFO      ============================================================
+2026-12-16 18:12:51,035  INFO      CAPTURING NO_LOAD BASELINE (WT310 only)
+2026-12-16 18:12:51,036  INFO      ============================================================
+2026-12-16 18:12:51,037  INFO      Reading WT310 NO_LOAD data...
+2026-12-16 18:12:51,042  INFO        ✅ WT310 NO_LOAD: Pi=0.214W  PF=0.0000
+2026-12-16 18:12:51,044  INFO      ============================================================
+2026-12-16 18:12:51,045  INFO      NO_LOAD BASELINE CAPTURED
+2026-12-16 18:12:51,045  INFO      ============================================================
+2026-12-16 18:12:51,045  INFO      ✅ NO_LOAD captured: 0.214W
+2026-12-16 18:12:51,045  WARNING   [A1] BC12: Attempt 1 failed: name 'load_mode' is not defined
+2026-12-16 18:12:51,046  INFO      🔄 RETRY 1/2: [A1] BC12
+2026-12-16 18:12:53,046  WARNING   [A1] BC12: Attempt 2 failed: name 'load_mode' is not defined
+2026-12-16 18:12:53,047  INFO      🔄 RETRY 2/2: [A1] BC12
+2026-12-16 18:12:55,047  ERROR     ❌ FAILED after 3 attempts: name 'load_mode' is not defined
+2026-12-16 18:12:55,047  INFO      🔧 Deep cleanup between jobs (10s)...
+2026-12-16 18:13:05,048  WARNING   [A2] BC12: Attempt 1 failed: name 'load_mode' is not defined
+2026-12-16 18:13:05,048  INFO      🔄 RETRY 1/2: [A2] BC12
+2026-12-16 18:13:07,049  WARNING   [A2] BC12: Attempt 2 failed: name 'load_mode' is not defined
+2026-12-16 18:13:07,050  INFO      🔄 RETRY 2/2: [A2] BC12
+2026-12-16 18:13:09,050  ERROR     ❌ FAILED after 3 attempts: name 'load_mode' is not defined
+2026-12-16 18:13:09,051  INFO      🔧 Deep cleanup between jobs (10s)...
+2026-12-16 18:13:19,051  WARNING   [A1+A2] BC15+BC15: Attempt 1 failed: name 'load_mode' is not defined
+2026-12-16 18:13:19,052  INFO      🔄 RETRY 1/2: [A1+A2] BC15+BC15
+2026-12-16 18:13:21,052  WARNING   [A1+A2] BC15+BC15: Attempt 2 failed: name 'load_mode' is not defined
+2026-12-16 18:13:21,053  INFO      🔄 RETRY 2/2: [A1+A2] BC15+BC15
+2026-12-16 18:13:23,053  ERROR     ❌ FAILED after 3 attempts: name 'load_mode' is not defined
+2026-12-16 18:13:23,054  INFO      🔧 Deep cleanup between jobs (10s)...
+2026-12-16 18:13:33,054  WARNING   [C1+A1+A2] PD45+BC5+BC5: Attempt 1 failed: name 'load_mode' is not defined
+2026-12-16 18:13:33,054  INFO      🔄 RETRY 1/2: [C1+A1+A2] PD45+BC5+BC5
+2026-12-16 18:13:35,055  WARNING   [C1+A1+A2] PD45+BC5+BC5: Attempt 2 failed: name 'load_mode' is not defined
+2026-12-16 18:13:35,056  INFO      🔄 RETRY 2/2: [C1+A1+A2] PD45+BC5+BC5
+2026-12-16 18:13:37,056  ERROR     ❌ FAILED after 3 attempts: name 'load_mode' is not defined
+2026-12-16 18:13:37,057  INFO      🔧 Deep cleanup between jobs (10s)...
+2026-12-16 18:13:47,057  WARNING   [C1+C2+A1+A2] PD5+PD5+BC5+PD5: Attempt 1 failed: name 'load_mode' is not defined
+2026-12-16 18:13:47,057  INFO      🔄 RETRY 1/2: [C1+C2+A1+A2] PD5+PD5+BC5+PD5
+2026-12-16 18:13:49,058  WARNING   [C1+C2+A1+A2] PD5+PD5+BC5+PD5: Attempt 2 failed: name 'load_mode' is not defined
+2026-12-16 18:13:49,058  INFO      🔄 RETRY 2/2: [C1+C2+A1+A2] PD5+PD5+BC5+PD5
+2026-12-16 18:13:51,059  ERROR     ❌ FAILED after 3 attempts: name 'load_mode' is not defined
+2026-12-16 18:13:51,059  INFO      🔧 Deep cleanup between jobs (10s)...
+2026-12-16 18:14:01,060  WARNING   [C3+A1] BC5v1.5A+BC5v1.5A: Attempt 1 failed: name 'load_mode' is not defined
+2026-12-16 18:14:01,060  INFO      🔄 RETRY 1/2: [C3+A1] BC5v1.5A+BC5v1.5A
+2026-12-16 18:14:03,061  WARNING   [C3+A1] BC5v1.5A+BC5v1.5A: Attempt 2 failed: name 'load_mode' is not defined
+2026-12-16 18:14:03,061  INFO      🔄 RETRY 2/2: [C3+A1] BC5v1.5A+BC5v1.5A
+2026-12-16 18:14:05,062  ERROR     ❌ FAILED after 3 attempts: name 'load_mode' is not defined
+2026-12-16 18:14:05,062  INFO      🔧 Deep cleanup between jobs (10s)...
+2026-12-16 18:14:15,063  WARNING   [C2+C3+A1] PD45+BC5v1.5A+BC5v1.5A: Attempt 1 failed: name 'load_mode' is not defined
+2026-12-16 18:14:15,063  INFO      🔄 RETRY 1/2: [C2+C3+A1] PD45+BC5v1.5A+BC5v1.5A
+2026-12-16 18:14:17,067  WARNING   [C2+C3+A1] PD45+BC5v1.5A+BC5v1.5A: Attempt 2 failed: name 'load_mode' is not defined
+2026-12-16 18:14:17,067  INFO      🔄 RETRY 2/2: [C2+C3+A1] PD45+BC5v1.5A+BC5v1.5A
+2026-12-16 18:14:19,068  ERROR     ❌ FAILED after 3 attempts: name 'load_mode' is not defined
+2026-12-16 18:14:19,068  INFO      🔧 Deep cleanup between jobs (10s)...
+2026-12-16 18:14:29,069  WARNING   [C1+C2+C3+A1] PD20+PD20+BC5v1.5A+BC5v1.5A: Attempt 1 failed: name 'load_mode' is not defined
+2026-12-16 18:14:29,070  INFO      🔄 RETRY 1/2: [C1+C2+C3+A1] PD20+PD20+BC5v1.5A+BC5v1.5A
+2026-12-16 18:14:31,070  WARNING   [C1+C2+C3+A1] PD20+PD20+BC5v1.5A+BC5v1.5A: Attempt 2 failed: name 'load_mode' is not defined
+2026-12-16 18:14:31,071  INFO      🔄 RETRY 2/2: [C1+C2+C3+A1] PD20+PD20+BC5v1.5A+BC5v1.5A
+2026-12-16 18:14:33,071  ERROR     ❌ FAILED after 3 attempts: name 'load_mode' is not defined
+2026-12-16 18:14:33,073  INFO      ✅ CSV report: reports/20261216_181433_A1_BC12_BC12_BC15_BC15_PD45_BC5_BC5_PD5_PD5_BC5_PD5_BC5v1.5A_BC5v1.5A_PD45_BC5v1.5A_BC5v1.5A_PD20_PD20_BC5v1.5A_BC5v1.5A.csv
+2026-12-16 18:14:33,820  INFO      ✅ Excel report: reports/20261216_181433_A1_AllScenarios.xlsx

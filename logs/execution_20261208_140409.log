@@ -1,0 +1,195 @@
+2026-12-08 14:04:09,358  INFO      Log file: /home/pi/Documents/github/DoE6/logs/execution_20261208_140409.log
+2026-12-08 14:04:09,401  INFO      Loaded 18 power profiles
+2026-12-08 14:04:09,406  INFO      Using fallback port /dev/ttyUSB1 for CHROMA_1
+2026-12-08 14:04:09,406  INFO      Using fallback port /dev/ttyUSB0 for CHROMA_2
+2026-12-08 14:04:09,406  INFO      Chroma port map: ['C1', 'C2', 'C3', 'A1']
+2026-12-08 14:04:09,408  INFO      WT310 connected: /dev/usbtmc0
+2026-12-08 14:04:09,409  INFO      ============================================================
+2026-12-08 14:04:09,409  INFO      EXECUTE START  allocation={'C1': 65}
+2026-12-08 14:04:09,409  INFO      ============================================================
+2026-12-08 14:04:09,409  INFO      Pre-cleanup: closing any existing connections...
+2026-12-08 14:04:09,409  INFO      CHROMA DISCONNECTED /dev/ttyUSB1
+2026-12-08 14:04:10,409  INFO      CHROMA DISCONNECTED /dev/ttyUSB0
+2026-12-08 14:04:12,410  INFO      WT310 DISCONNECTED
+2026-12-08 14:04:12,910  INFO      Waiting for serial ports to fully release (15s)...
+2026-12-08 14:04:27,911  WARNING   Port C1: allocation value 65 is not a profile name, using port profile 'PD100'
+2026-12-08 14:04:27,911  INFO      Ports: ['C1'] | Combinations: 5
+2026-12-08 14:04:27,911  INFO      Building fresh controllers (after cleanup delay)...
+2026-12-08 14:04:29,912  INFO      Built 4 controllers
+2026-12-08 14:04:29,912  INFO      Extra cleanup delay for Lua state (15s)...
+2026-12-08 14:04:44,913  INFO      Waiting for device reset (5s)...
+2026-12-08 14:04:49,914  INFO      KT002 CONNECT KT002_A (1/4)
+2026-12-08 14:04:58,696  INFO      KT002 RESET KT002_A
+2026-12-08 14:05:00,950  INFO      KT002 DRAIN KT002_A
+2026-12-08 14:05:01,003  INFO      KT002 LUA REGISTERED KT002_A (timeout=3.0s, attempts=3)
+2026-12-08 14:05:01,004  INFO      KT002 CONNECTED KT002_A
+2026-12-08 14:05:01,004  INFO      KT002 CONNECT KT002_D (2/4)
+2026-12-08 14:05:09,685  INFO      KT002 RESET KT002_D
+2026-12-08 14:05:11,939  INFO      KT002 DRAIN KT002_D
+2026-12-08 14:05:11,991  INFO      KT002 LUA REGISTERED KT002_D (timeout=3.0s, attempts=3)
+2026-12-08 14:05:11,991  INFO      KT002 CONNECTED KT002_D
+2026-12-08 14:05:11,991  INFO      KT002 CONNECT KT002_C (3/4)
+2026-12-08 14:05:20,679  INFO      KT002 RESET KT002_C
+2026-12-08 14:05:22,933  INFO      KT002 DRAIN KT002_C
+2026-12-08 14:05:22,986  INFO      KT002 LUA REGISTERED KT002_C (timeout=3.0s, attempts=3)
+2026-12-08 14:05:22,987  INFO      KT002 CONNECTED KT002_C
+2026-12-08 14:05:22,988  INFO      KT002 CONNECT KT002_B (4/4)
+2026-12-08 14:05:22,988  INFO      Device KT002_B is #4, using extended delay (3s)
+2026-12-08 14:05:32,672  INFO      KT002 RESET KT002_B
+2026-12-08 14:05:34,928  INFO      KT002 DRAIN KT002_B
+2026-12-08 14:05:34,980  INFO      KT002 LUA REGISTERED KT002_B (timeout=5.0s, attempts=5)
+2026-12-08 14:05:34,980  INFO      KT002 CONNECTED KT002_B
+2026-12-08 14:05:35,981  INFO      CHROMA CONNECT /dev/ttyUSB1
+2026-12-08 14:05:35,986  INFO      CHROMA CONNECTED /dev/ttyUSB1
+2026-12-08 14:05:35,987  INFO      CHROMA CONNECT /dev/ttyUSB0
+2026-12-08 14:05:35,993  INFO      CHROMA CONNECTED /dev/ttyUSB0
+2026-12-08 14:05:35,994  INFO      COMBO [1/5]: C1 5V/3.0A
+2026-12-08 14:05:35,994  INFO        C1 protocol='PD', checking BC...
+2026-12-08 14:05:44,769  INFO        C1 PD OK: 5.146V  PDO=0
+2026-12-08 14:05:45,070  INFO        C1 CH1 check #1: 5.135V (expect 4.2~5.8V)
+2026-12-08 14:05:45,070  INFO        LOAD 25%
+2026-12-08 14:05:45,371  INFO        CH1 load_on (25%)
+2026-12-08 14:05:46,374  INFO        Ramp done: 10 steps × 100ms
+2026-12-08 14:05:47,475  INFO        C1 CH1 25%: 5.065V / 0.743A
+2026-12-08 14:05:47,475  WARNING     WT310 connection lost, attempting to reconnect...
+2026-12-08 14:05:47,477  INFO        WT310 reconnected: /dev/usbtmc0
+2026-12-08 14:05:47,482  INFO        WT310 25%: Pi=5.200W  PF=0.3562
+2026-12-08 14:05:47,982  INFO        LOAD 50%
+2026-12-08 14:05:48,283  INFO        CH1 load_on (50%)
+2026-12-08 14:05:49,286  INFO        Ramp done: 10 steps × 100ms
+2026-12-08 14:05:50,388  INFO        C1 CH1 50%: 5.000V / 1.492A
+2026-12-08 14:05:50,395  INFO        WT310 50%: Pi=9.500W  PF=0.4023
+2026-12-08 14:05:50,895  INFO        LOAD 75%
+2026-12-08 14:05:51,197  INFO        CH1 load_on (75%)
+2026-12-08 14:05:52,202  INFO        Ramp done: 10 steps × 100ms
+2026-12-08 14:05:53,303  INFO        C1 CH1 75%: 4.940V / 2.243A
+2026-12-08 14:05:53,309  INFO        WT310 75%: Pi=14.000W  PF=0.4469
+2026-12-08 14:05:53,812  INFO        LOAD 100%
+2026-12-08 14:05:54,112  INFO        CH1 load_on (100%)
+2026-12-08 14:05:55,115  INFO        Ramp done: 10 steps × 100ms
+2026-12-08 14:05:56,216  INFO        C1 CH1 100%: 4.875V / 2.991A
+2026-12-08 14:05:56,222  INFO        WT310 100%: Pi=18.700W  PF=0.4771
+2026-12-08 14:05:56,722  INFO      ============================================================
+2026-12-08 14:05:56,723  INFO      NO LOAD TEST
+2026-12-08 14:05:56,723  INFO      ============================================================
+2026-12-08 14:05:57,727  INFO        WT310 NO LOAD: Pi=0.400W
+2026-12-08 14:05:58,728  INFO      COMBO [2/5]: C1 9V/3.0A
+2026-12-08 14:05:58,729  INFO        C1 protocol='PD', checking BC...
+2026-12-08 14:06:00,450  INFO        C1 PD OK: 9.150V  PDO=1
+2026-12-08 14:06:00,751  INFO        C1 CH1 check #1: 9.145V (expect 7.7~10.3V)
+2026-12-08 14:06:00,752  INFO        LOAD 25%
+2026-12-08 14:06:01,053  INFO        CH1 load_on (25%)
+2026-12-08 14:06:02,058  INFO        Ramp done: 10 steps × 100ms
+2026-12-08 14:06:03,160  INFO        C1 CH1 25%: 9.070V / 0.743A
+2026-12-08 14:06:03,165  INFO        WT310 25%: Pi=8.800W  PF=0.3965
+2026-12-08 14:06:03,666  INFO        LOAD 50%
+2026-12-08 14:06:03,967  INFO        CH1 load_on (50%)
+2026-12-08 14:06:04,969  INFO        Ramp done: 10 steps × 100ms
+2026-12-08 14:06:06,070  INFO        C1 CH1 50%: 9.005V / 1.492A
+2026-12-08 14:06:06,076  INFO        WT310 50%: Pi=16.200W  PF=0.4617
+2026-12-08 14:06:06,576  INFO        LOAD 75%
+2026-12-08 14:06:06,877  INFO        CH1 load_on (75%)
+2026-12-08 14:06:07,881  INFO        Ramp done: 10 steps × 100ms
+2026-12-08 14:06:08,983  INFO        C1 CH1 75%: 8.943V / 2.241A
+2026-12-08 14:06:09,032  INFO        WT310 75%: Pi=24.000W  PF=0.5014
+2026-12-08 14:06:09,533  INFO        LOAD 100%
+2026-12-08 14:06:09,835  INFO        CH1 load_on (100%)
+2026-12-08 14:06:10,839  INFO        Ramp done: 10 steps × 100ms
+2026-12-08 14:06:11,941  INFO        C1 CH1 100%: 8.887V / 2.991A
+2026-12-08 14:06:11,947  INFO        WT310 100%: Pi=31.800W  PF=0.5351
+2026-12-08 14:06:12,447  INFO      ============================================================
+2026-12-08 14:06:12,447  INFO      NO LOAD TEST
+2026-12-08 14:06:12,448  INFO      ============================================================
+2026-12-08 14:06:13,452  INFO        WT310 NO LOAD: Pi=0.400W
+2026-12-08 14:06:14,453  INFO      COMBO [3/5]: C1 12V/3.0A
+2026-12-08 14:06:14,453  INFO        C1 protocol='PD', checking BC...
+2026-12-08 14:06:16,173  INFO        C1 PD OK: 12.156V  PDO=2
+2026-12-08 14:06:16,474  INFO        C1 CH1 check #1: 12.148V (expect 10.2~13.8V)
+2026-12-08 14:06:16,475  INFO        LOAD 25%
+2026-12-08 14:06:16,776  INFO        CH1 load_on (25%)
+2026-12-08 14:06:17,781  INFO        Ramp done: 10 steps × 100ms
+2026-12-08 14:06:18,883  INFO        C1 CH1 25%: 12.072V / 0.741A
+2026-12-08 14:06:18,889  INFO        WT310 25%: Pi=11.200W  PF=0.4178
+2026-12-08 14:06:19,390  INFO        LOAD 50%
+2026-12-08 14:06:19,692  INFO        CH1 load_on (50%)
+2026-12-08 14:06:20,696  INFO        Ramp done: 10 steps × 100ms
+2026-12-08 14:06:21,797  INFO        C1 CH1 50%: 12.010V / 1.491A
+2026-12-08 14:06:21,803  INFO        WT310 50%: Pi=21.000W  PF=0.4887
+2026-12-08 14:06:22,304  INFO        LOAD 75%
+2026-12-08 14:06:22,605  INFO        CH1 load_on (75%)
+2026-12-08 14:06:23,607  INFO        Ramp done: 10 steps × 100ms
+2026-12-08 14:06:24,708  INFO        C1 CH1 75%: 11.945V / 2.241A
+2026-12-08 14:06:24,721  INFO        WT310 75%: Pi=31.200W  PF=0.5280
+2026-12-08 14:06:25,221  INFO        LOAD 100%
+2026-12-08 14:06:25,523  INFO        CH1 load_on (100%)
+2026-12-08 14:06:26,527  INFO        Ramp done: 10 steps × 100ms
+2026-12-08 14:06:27,629  INFO        C1 CH1 100%: 11.883V / 2.991A
+2026-12-08 14:06:27,635  INFO        WT310 100%: Pi=41.400W  PF=0.5579
+2026-12-08 14:06:28,136  INFO      ============================================================
+2026-12-08 14:06:28,137  INFO      NO LOAD TEST
+2026-12-08 14:06:28,137  INFO      ============================================================
+2026-12-08 14:06:29,142  INFO        WT310 NO LOAD: Pi=0.400W
+2026-12-08 14:06:30,143  INFO      COMBO [4/5]: C1 15V/3.0A
+2026-12-08 14:06:30,143  INFO        C1 protocol='PD', checking BC...
+2026-12-08 14:06:33,272  INFO        C1 PD OK: 15.157V  PDO=3
+2026-12-08 14:06:33,572  INFO        C1 CH1 check #1: 15.150V (expect 12.8~17.2V)
+2026-12-08 14:06:33,573  INFO        LOAD 25%
+2026-12-08 14:06:33,873  INFO        CH1 load_on (25%)
+2026-12-08 14:06:34,877  INFO        Ramp done: 10 steps × 100ms
+2026-12-08 14:06:35,979  INFO        C1 CH1 25%: 15.070V / 0.743A
+2026-12-08 14:06:35,985  INFO        WT310 25%: Pi=13.400W  PF=0.4400
+2026-12-08 14:06:36,486  INFO        LOAD 50%
+2026-12-08 14:06:36,788  INFO        CH1 load_on (50%)
+2026-12-08 14:06:37,792  INFO        Ramp done: 10 steps × 100ms
+2026-12-08 14:06:38,894  INFO        C1 CH1 50%: 15.010V / 1.492A
+2026-12-08 14:06:38,899  INFO        WT310 50%: Pi=25.600W  PF=0.5076
+2026-12-08 14:06:39,400  INFO        LOAD 75%
+2026-12-08 14:06:39,701  INFO        CH1 load_on (75%)
+2026-12-08 14:06:40,703  INFO        Ramp done: 10 steps × 100ms
+2026-12-08 14:06:41,804  INFO        C1 CH1 75%: 14.945V / 2.241A
+2026-12-08 14:06:41,810  INFO        WT310 75%: Pi=38.100W  PF=0.5387
+2026-12-08 14:06:42,311  INFO        LOAD 100%
+2026-12-08 14:06:42,611  INFO        CH1 load_on (100%)
+2026-12-08 14:06:43,614  INFO        Ramp done: 10 steps × 100ms
+2026-12-08 14:06:44,716  INFO        C1 CH1 100%: 14.880V / 2.991A
+2026-12-08 14:06:44,722  INFO        WT310 100%: Pi=50.900W  PF=0.5712
+2026-12-08 14:06:45,223  INFO      ============================================================
+2026-12-08 14:06:45,224  INFO      NO LOAD TEST
+2026-12-08 14:06:45,225  INFO      ============================================================
+2026-12-08 14:06:46,229  INFO        WT310 NO LOAD: Pi=0.400W
+2026-12-08 14:06:47,230  INFO      COMBO [5/5]: C1 20V/5.0A
+2026-12-08 14:06:47,231  INFO        C1 protocol='PD', checking BC...
+2026-12-08 14:06:48,954  INFO        C1 PD OK: 20.153V  PDO=4
+2026-12-08 14:06:49,254  INFO        C1 CH1 check #1: 20.145V (expect 17.0~23.0V)
+2026-12-08 14:06:49,255  INFO        LOAD 25%
+2026-12-08 14:06:49,555  INFO        CH1 load_on (25%)
+2026-12-08 14:06:50,558  INFO        Ramp done: 10 steps × 100ms
+2026-12-08 14:06:51,659  INFO        C1 CH1 25%: 20.027V / 1.238A
+2026-12-08 14:06:51,665  INFO        WT310 25%: Pi=27.500W  PF=0.5145
+2026-12-08 14:06:52,165  INFO        LOAD 50%
+2026-12-08 14:06:52,466  INFO        CH1 load_on (50%)
+2026-12-08 14:06:53,470  INFO        Ramp done: 10 steps × 100ms
+2026-12-08 14:06:54,572  WARNING     C1 CH1 Chroma reading anomaly: 1.222V (expected ~20V), retrying...
+2026-12-08 14:06:55,474  INFO        C1 CH1 Chroma retry result: 3.688V / 0.000A
+2026-12-08 14:06:55,475  INFO        C1 CH1 50%: 3.688V / 0.000A
+2026-12-08 14:06:55,480  INFO        WT310 50%: Pi=0.400W  PF=inf
+2026-12-08 14:06:55,980  INFO        LOAD 75%
+2026-12-08 14:06:56,282  INFO        CH1 load_on (75%)
+2026-12-08 14:06:57,286  INFO        Ramp done: 10 steps × 100ms
+2026-12-08 14:06:58,387  WARNING     C1 CH1 Chroma reading anomaly: 0.000V (expected ~20V), retrying...
+2026-12-08 14:06:59,288  INFO        C1 CH1 Chroma retry result: 0.000V / 0.000A
+2026-12-08 14:06:59,288  INFO        C1 CH1 75%: 0.000V / 0.000A
+2026-12-08 14:06:59,293  INFO        WT310 75%: Pi=0.400W  PF=inf
+2026-12-08 14:06:59,793  INFO        LOAD 100%
+2026-12-08 14:07:00,094  INFO        CH1 load_on (100%)
+2026-12-08 14:07:01,096  INFO        Ramp done: 10 steps × 100ms
+2026-12-08 14:07:02,198  WARNING     C1 CH1 Chroma reading anomaly: 0.000V (expected ~20V), retrying...
+2026-12-08 14:07:03,100  INFO        C1 CH1 Chroma retry result: 0.000V / 0.000A
+2026-12-08 14:07:03,101  INFO        C1 CH1 100%: 0.000V / 0.000A
+2026-12-08 14:07:03,106  INFO        WT310 100%: Pi=0.400W  PF=inf
+2026-12-08 14:07:03,607  INFO      ============================================================
+2026-12-08 14:07:03,607  INFO      NO LOAD TEST
+2026-12-08 14:07:03,616  INFO      ============================================================
+2026-12-08 14:07:04,621  INFO        WT310 NO LOAD: Pi=0.500W
+2026-12-08 14:07:05,648  INFO      CHROMA DISCONNECTED /dev/ttyUSB1
+2026-12-08 14:07:06,947  INFO      CHROMA DISCONNECTED /dev/ttyUSB0

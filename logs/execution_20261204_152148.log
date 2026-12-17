@@ -1,0 +1,23 @@
+2026-12-04 15:21:48,370  INFO      Log file: /home/pi/Documents/github/DoE6/logs/execution_20261204_152148.log
+2026-12-04 15:21:48,419  INFO      Loaded 18 power profiles
+2026-12-04 15:21:48,424  INFO      Chroma port map: ['C3', 'A1', 'C1', 'C2']
+2026-12-04 15:21:48,920  WARNING   WT310 not found or failed to connect, Pi/PF will be empty: WT310 not found. Checked USB TMC: ['/dev/usbtmc0'], RS-232: ['/dev/ttyUSB0', '/dev/ttyUSB2']
+2026-12-04 15:21:48,920  DEBUG     WT310 error details: RuntimeError
+2026-12-04 15:22:13,290  INFO      execute_by_name: scenario=A1 allocation=BC12
+2026-12-04 15:22:13,290  INFO      ============================================================
+2026-12-04 15:22:13,291  INFO      EXECUTE START  allocation={'A1': 'BC12'}
+2026-12-04 15:22:13,291  INFO      ============================================================
+2026-12-04 15:22:13,291  INFO      Ports: ['A1'] | Combinations: 1
+2026-12-04 15:22:13,292  INFO      Waiting for device reset...
+2026-12-04 15:22:16,292  INFO      KT002 CONNECT KT002_A
+2026-12-04 15:22:19,456  WARNING   KT002 RESET attempt 1/3 failed: expected_header must be an integer
+2026-12-04 15:22:30,620  WARNING   KT002 RESET attempt 2/3 failed: expected_header must be an integer
+2026-12-04 15:22:41,790  WARNING   KT002 RESET attempt 3/3 failed: expected_header must be an integer
+2026-12-04 15:22:46,791  ERROR     KT002 CONNECT FAILED KT002_A: expected_header must be an integer
+2026-12-04 15:22:46,792  INFO      CHROMA DISCONNECTED /dev/ttyUSB0
+2026-12-04 15:22:46,792  INFO      CHROMA DISCONNECTED /dev/ttyUSB2
+2026-12-04 15:22:46,793  INFO      KT002 CLOSED KT002_A
+2026-12-04 15:22:48,794  INFO      KT002 CLOSED KT002_D
+2026-12-04 15:22:50,795  INFO      KT002 CLOSED KT002_C
+2026-12-04 15:22:52,795  INFO      KT002 CLOSED KT002_B
+2026-12-04 15:22:54,796  INFO      EXECUTE END

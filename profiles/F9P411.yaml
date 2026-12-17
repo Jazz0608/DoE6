@@ -1,0 +1,78 @@
+product_name: F9P411
+total_power: 100
+ports:
+- port_name: C1
+  protocol: PD
+  max_power: 100
+  profile: PD100
+- port_name: C2
+  protocol: PD
+  max_power: 100
+  profile: PD100
+- port_name: A1
+  protocol: BC1.2
+  max_power: 12
+  profile: BC12
+- port_name: A2
+  protocol: BC1.2
+  max_power: 15
+  profile: DCP15
+scenarios:
+- C1
+- C2
+- A1
+- C1+C2
+- C1+A1
+- C2+A1
+- C1+C2+A1
+allocations:
+  C1:
+  - name: '100'
+    ports:
+      C1: 100
+  C2:
+  - name: '100'
+    ports:
+      C2: 100
+  A1:
+  - name: '12'
+    ports:
+      A1: 12
+  C1+C2:
+  - name: 45+45
+    ports:
+      C1: 45
+      C2: 45
+  C1+A1:
+  - name: 80+12
+    ports:
+      C1: 80
+      A1: 12
+  - name: 60+12
+    ports:
+      C1: 60
+      A1: 12
+  - name: 70+12
+    ports:
+      C1: 70
+      A1: 12
+  - name: 50+12
+    ports:
+      C1: 50
+      A1: 12
+  C2+A1:
+  - name: 65+12
+    ports:
+      C2: 65
+      A1: 12
+  C1+C2+A1:
+  - name: 60+20+12
+    ports:
+      C1: 60
+      C2: 20
+      A1: 12
+  - name: 20+60+12
+    ports:
+      C1: 20
+      C2: 60
+      A1: 12

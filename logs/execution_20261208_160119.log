@@ -1,0 +1,140 @@
+2026-12-08 16:01:19,132  INFO      Log file: /home/pi/Documents/github/DoE6/logs/execution_20261208_160119.log
+2026-12-08 16:01:19,181  INFO      Loaded 18 power profiles
+2026-12-08 16:01:19,185  INFO      Using fallback port /dev/ttyUSB1 for CHROMA_1
+2026-12-08 16:01:19,185  INFO      Using fallback port /dev/ttyUSB0 for CHROMA_2
+2026-12-08 16:01:19,186  INFO      Chroma port map: ['C1', 'C2', 'C3', 'A1']
+2026-12-08 16:01:19,189  INFO      WT310 connected: /dev/usbtmc0
+2026-12-08 16:02:05,049  INFO      execute_by_name: scenario=C2+A1 allocation=PD45+BC12
+2026-12-08 16:02:05,054  INFO      ============================================================
+2026-12-08 16:02:05,055  INFO      EXECUTE START  allocation={'C2': 'PD45', 'A1': 'BC12'}
+2026-12-08 16:02:05,056  INFO      ============================================================
+2026-12-08 16:02:05,057  INFO      Pre-cleanup: closing any existing connections...
+2026-12-08 16:02:05,058  INFO      CHROMA DISCONNECTED /dev/ttyUSB1
+2026-12-08 16:02:06,059  INFO      CHROMA DISCONNECTED /dev/ttyUSB0
+2026-12-08 16:02:08,062  INFO      WT310 DISCONNECTED
+2026-12-08 16:02:08,564  INFO      Waiting for serial ports to fully release (15s)...
+2026-12-08 16:02:23,565  INFO      Ports: ['C2', 'A1'] | Combinations: 5
+2026-12-08 16:02:23,568  INFO      Building fresh controllers (after cleanup delay)...
+2026-12-08 16:02:25,573  INFO      Built 4 controllers
+2026-12-08 16:02:25,574  INFO      Extra cleanup delay for Lua state (15s)...
+2026-12-08 16:02:40,576  INFO      Waiting for device reset (5s)...
+2026-12-08 16:02:45,578  INFO      KT002 CONNECT KT002_A (1/4)
+2026-12-08 16:03:09,261  INFO      KT002 RESET KT002_A
+2026-12-08 16:03:18,716  INFO      KT002 DRAIN KT002_A
+2026-12-08 16:03:20,267  INFO      KT002 LUA REGISTERED KT002_A (timeout=3.0s, attempts=3)
+2026-12-08 16:03:20,268  INFO      KT002 CONNECTED KT002_A
+2026-12-08 16:03:20,269  INFO      KT002 CONNECT KT002_D (2/4)
+2026-12-08 16:03:45,899  INFO      KT002 RESET KT002_D
+2026-12-08 16:03:55,354  INFO      KT002 DRAIN KT002_D
+2026-12-08 16:03:56,253  INFO      KT002 LUA REGISTERED KT002_D (timeout=3.0s, attempts=3)
+2026-12-08 16:03:56,255  INFO      KT002 CONNECTED KT002_D
+2026-12-08 16:03:56,257  INFO      KT002 CONNECT KT002_C (3/4)
+2026-12-08 16:04:22,992  INFO      KT002 RESET KT002_C
+2026-12-08 16:04:30,895  INFO      KT002 DRAIN KT002_C
+2026-12-08 16:04:31,196  INFO      KT002 LUA REGISTERED KT002_C (timeout=3.0s, attempts=3)
+2026-12-08 16:04:31,198  INFO      KT002 CONNECTED KT002_C
+2026-12-08 16:04:31,199  INFO      KT002 CONNECT KT002_B (4/4)
+2026-12-08 16:04:31,201  INFO      Device KT002_B is #4, using extended delay (3s)
+2026-12-08 16:04:40,894  INFO      KT002 RESET KT002_B
+2026-12-08 16:04:43,151  INFO      KT002 DRAIN KT002_B
+2026-12-08 16:04:43,209  INFO      KT002 LUA REGISTERED KT002_B (timeout=5.0s, attempts=5)
+2026-12-08 16:04:43,214  INFO      KT002 CONNECTED KT002_B
+2026-12-08 16:04:44,218  INFO      CHROMA CONNECT /dev/ttyUSB1
+2026-12-08 16:04:44,229  INFO      CHROMA CONNECTED /dev/ttyUSB1
+2026-12-08 16:04:44,232  INFO      CHROMA CONNECT /dev/ttyUSB0
+2026-12-08 16:04:44,250  INFO      CHROMA CONNECTED /dev/ttyUSB0
+2026-12-08 16:04:44,253  INFO      COMBO [1/5]: C2 5V/3.0A + A1 5V/2.4A
+2026-12-08 16:04:44,260  INFO        C2 protocol='PD', checking BC...
+2026-12-08 16:04:54,492  INFO        C2 PD OK: 4.995V  PDO=0
+2026-12-08 16:04:54,493  INFO        A1 protocol='BC1.2', checking BC...
+2026-12-08 16:04:55,495  INFO        A1 BC (5V fixed): 5.000V  PDO=0
+2026-12-08 16:04:55,997  INFO        C2 CH3 check #1: 4.845V (expect 4.2~5.8V)
+2026-12-08 16:04:56,501  INFO        A1 CH3 check #1: 4.905V (expect 4.2~5.8V)
+2026-12-08 16:04:56,504  INFO        LOAD 25%
+2026-12-08 16:04:57,509  INFO        CH3 load_on (25%)
+2026-12-08 16:04:58,516  INFO        Ramp done: 10 steps × 100ms
+2026-12-08 16:05:00,020  INFO        C2 CH3 25%: 5.032V / 0.750A
+2026-12-08 16:05:01,022  INFO        A1 CH3 25%: 4.674V / 0.604A
+2026-12-08 16:05:01,524  WARNING     WT310 connection lost, attempting to reconnect...
+2026-12-08 16:05:01,527  INFO        WT310 reconnected: /dev/usbtmc0
+2026-12-08 16:05:01,534  INFO        WT310 25%: Pi=8.300W  PF=0.3906
+2026-12-08 16:05:02,039  INFO        LOAD 50%
+2026-12-08 16:05:02,541  INFO        CH3 load_on (50%)
+2026-12-08 16:05:03,043  INFO        CH3 load_on (50%)
+2026-12-08 16:05:04,047  INFO        Ramp done: 10 steps × 100ms
+2026-12-08 16:05:05,549  INFO        C2 CH3 50%: 4.960V / 1.498A
+2026-12-08 16:05:06,553  INFO        A1 CH3 50%: 4.598V / 1.204A
+2026-12-08 16:05:07,061  INFO        WT310 50%: Pi=16.380W  PF=0.4563
+2026-12-08 16:05:07,565  INFO        LOAD 75%
+2026-12-08 16:05:08,069  INFO        CH3 load_on (75%)
+2026-12-08 16:05:08,572  INFO        CH3 load_on (75%)
+2026-12-08 16:05:09,579  INFO        Ramp done: 10 steps × 100ms
+2026-12-08 16:05:11,081  INFO        C2 CH3 75%: 4.890V / 2.244A
+2026-12-08 16:05:12,083  INFO        A1 CH3 75%: 4.435V / 1.806A
+2026-12-08 16:05:12,590  INFO        WT310 75%: Pi=24.550W  PF=0.5046
+2026-12-08 16:05:13,092  INFO        LOAD 100%
+2026-12-08 16:05:13,594  INFO        CH3 load_on (100%)
+2026-12-08 16:05:14,096  INFO        CH3 load_on (100%)
+2026-12-08 16:05:15,104  INFO        Ramp done: 10 steps × 100ms
+2026-12-08 16:05:16,608  INFO        C2 CH3 100%: 4.825V / 2.996A
+2026-12-08 16:05:17,612  INFO        A1 CH3 100%: 4.285V / 2.408A
+2026-12-08 16:05:18,121  INFO        WT310 100%: Pi=33.160W  PF=0.5317
+2026-12-08 16:05:18,623  INFO      ============================================================
+2026-12-08 16:05:18,624  INFO      NO LOAD TEST
+2026-12-08 16:05:18,626  INFO      ============================================================
+2026-12-08 16:05:19,628  INFO        Waiting for WT310 reading...
+2026-12-08 16:05:19,638  INFO        WT310 NO LOAD: Pi=0.225W
+2026-12-08 16:05:20,643  INFO      COMBO [2/5]: C2 9V/3.0A + A1 5V/2.4A
+2026-12-08 16:05:20,645  INFO        C2 protocol='PD', checking BC...
+2026-12-08 16:05:23,816  INFO        C2 PD OK: 9.104V  PDO=1
+2026-12-08 16:05:23,819  INFO        A1 protocol='BC1.2', checking BC...
+2026-12-08 16:05:24,822  INFO        A1 BC (5V fixed): 5.000V  PDO=0
+2026-12-08 16:05:25,327  INFO        C2 CH3 check #1: 9.115V (expect 7.7~10.3V)
+2026-12-08 16:05:25,831  INFO        A1 CH3 check #1: 4.931V (expect 4.2~5.8V)
+2026-12-08 16:05:25,833  INFO        LOAD 25%
+2026-12-08 16:05:26,337  INFO        CH3 load_on (25%)
+2026-12-08 16:05:26,841  INFO        CH3 load_on (25%)
+2026-12-08 16:05:27,847  INFO        Ramp done: 10 steps × 100ms
+2026-12-08 16:05:29,350  INFO        C2 CH3 25%: 9.035V / 0.748A
+2026-12-08 16:05:30,352  INFO        A1 CH3 25%: 4.670V / 0.603A
+2026-12-08 16:05:30,859  INFO        WT310 25%: Pi=11.720W  PF=0.4163
+2026-12-08 16:05:31,361  INFO        LOAD 50%
+2026-12-08 16:05:31,863  INFO        CH3 load_on (50%)
+2026-12-08 16:05:32,365  INFO        CH3 load_on (50%)
+2026-12-08 16:05:33,373  INFO        Ramp done: 10 steps × 100ms
+2026-12-08 16:05:34,878  INFO        C2 CH3 50%: 8.960V / 1.498A
+2026-12-08 16:05:35,883  INFO        A1 CH3 50%: 4.622V / 1.206A
+2026-12-08 16:05:36,392  INFO        WT310 50%: Pi=23.050W  PF=0.4970
+2026-12-08 16:05:36,907  INFO        LOAD 75%
+2026-12-08 16:05:37,410  INFO        CH3 load_on (75%)
+2026-12-08 16:05:37,914  INFO        CH3 load_on (75%)
+2026-12-08 16:05:38,920  INFO        Ramp done: 10 steps × 100ms
+2026-12-08 16:05:40,423  INFO        C2 CH3 75%: 8.893V / 2.246A
+2026-12-08 16:05:41,427  INFO        A1 CH3 75%: 4.450V / 1.807A
+2026-12-08 16:05:41,935  INFO        WT310 75%: Pi=34.430W  PF=0.5342
+2026-12-08 16:05:42,441  INFO        LOAD 100%
+2026-12-08 16:05:42,949  INFO        CH3 load_on (100%)
+2026-12-08 16:05:43,456  INFO        CH3 load_on (100%)
+2026-12-08 16:05:44,467  INFO        Ramp done: 10 steps × 100ms
+2026-12-08 16:05:45,975  INFO        C2 CH3 100%: 4.820V / 0.002A
+2026-12-08 16:05:46,978  INFO        A1 CH3 100%: 4.332V / 2.408A
+2026-12-08 16:05:47,483  INFO        WT310 100%: Pi=nanW  PF=nan
+2026-12-08 16:05:47,987  INFO      ============================================================
+2026-12-08 16:05:47,989  INFO      NO LOAD TEST
+2026-12-08 16:05:47,993  INFO      ============================================================
+2026-12-08 16:05:48,997  INFO        Waiting for WT310 reading...
+2026-12-08 16:05:49,020  INFO        WT310 NO LOAD: Pi=0.227W
+2026-12-08 16:05:50,024  INFO      COMBO [3/5]: C2 12V/3.0A + A1 5V/2.4A
+2026-12-08 16:05:50,029  INFO        C2 protocol='PD', checking BC...
+2026-12-08 16:05:51,760  INFO        C2 PD OK: 12.096V  PDO=2
+2026-12-08 16:05:51,765  INFO        A1 protocol='BC1.2', checking BC...
+2026-12-08 16:05:52,771  INFO        A1 BC (5V fixed): 5.000V  PDO=0
+2026-12-08 16:05:53,278  INFO        C2 CH3 check #1: 12.115V (expect 10.2~13.8V)
+2026-12-08 16:05:53,785  INFO        A1 CH3 check #1: 4.930V (expect 4.2~5.8V)
+2026-12-08 16:05:53,790  INFO        LOAD 25%
+2026-12-08 16:05:54,297  INFO        CH3 load_on (25%)
+2026-12-08 16:05:54,804  INFO        CH3 load_on (25%)
+2026-12-08 16:05:55,813  INFO        Ramp done: 10 steps × 100ms
+2026-12-08 16:05:57,317  INFO        C2 CH3 25%: 12.035V / 0.750A
+2026-12-08 16:05:58,320  INFO        A1 CH3 25%: 4.679V / 0.604A
+2026-12-08 16:05:58,829  INFO        WT310 25%: Pi=14.130W  PF=0.4375

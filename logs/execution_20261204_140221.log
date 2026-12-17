@@ -1,0 +1,6 @@
+2026-12-04 14:02:21,782  INFO      Log file: /home/pi/Documents/github/DoE6/logs/execution_20261204_140221.log
+2026-12-04 14:02:21,832  INFO      Loaded 18 power profiles
+2026-12-04 14:02:21,844  WARNING   Chroma model 6312A not found, skipping
+2026-12-04 14:02:21,845  WARNING   instruments.yaml load failed: 'int' object has no attribute 'lower'
+2026-12-04 14:02:22,362  WARNING   WT310 not found or failed to connect, Pi/PF will be empty: WT310 not found. Checked USB TMC: ['/dev/usbtmc0'], RS-232: ['/dev/ttyUSB0', '/dev/ttyUSB2']
+2026-12-04 14:02:22,362  DEBUG     WT310 error details: RuntimeError

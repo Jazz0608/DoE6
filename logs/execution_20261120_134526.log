@@ -1,0 +1,179 @@
+2026-11-20 13:45:26,582  INFO      Log file: /home/pi/Documents/github/DoE6/logs/execution_20261120_134526.log
+2026-11-20 13:45:26,636  INFO      Loaded 20 power profiles
+2026-11-20 13:45:26,644  INFO      Chroma port map: ['C1', 'C2', 'A1', 'A2']
+2026-11-20 13:45:49,311  INFO      execute_by_name: scenario=C1 allocation=65
+2026-11-20 13:45:49,311  INFO      ============================================================
+2026-11-20 13:45:49,311  INFO      EXECUTE START  allocation={'C1': 65}
+2026-11-20 13:45:49,311  INFO      ============================================================
+2026-11-20 13:45:49,312  INFO      KT002 CONNECT KT002_A
+2026-11-20 13:45:51,190  INFO      KT002 CONNECTED KT002_A
+2026-11-20 13:45:51,190  INFO      KT002 CONNECT KT002_D
+2026-11-20 13:45:51,308  INFO      KT002 CONNECTED KT002_D
+2026-11-20 13:45:51,308  INFO      KT002 CONNECT KT002_C
+2026-11-20 13:45:51,439  INFO      KT002 CONNECTED KT002_C
+2026-11-20 13:45:51,439  INFO      KT002 CONNECT KT002_B
+2026-11-20 13:45:51,574  INFO      KT002 CONNECTED KT002_B
+2026-11-20 13:45:51,575  INFO      CHROMA CONNECT /dev/ttyUSB0
+2026-11-20 13:45:51,582  INFO      CHROMA CONNECTED /dev/ttyUSB0
+2026-11-20 13:45:51,582  INFO      CHROMA CONNECT /dev/ttyUSB1
+2026-11-20 13:45:51,593  INFO      CHROMA CONNECTED /dev/ttyUSB1
+2026-11-20 13:45:51,593  INFO      PORT C1 | device=KT002_A | profile=PD65 | PDOs=4
+2026-11-20 13:45:51,594  INFO        PDO 5V / 3.0A
+2026-11-20 13:45:54,646  INFO        KT002 OK: 5.094V  PDO=0
+2026-11-20 13:45:54,947  INFO        Chroma CH1 input check #1: 5.100V (expect 4.2~5.8V)
+2026-11-20 13:45:56,048  INFO        Chroma CH1: 4.380V / 2.995A
+2026-11-20 13:45:56,048  INFO        PDO 9V / 3.0A
+2026-11-20 13:45:58,661  INFO        KT002 OK: 9.097V  PDO=1
+2026-11-20 13:45:58,962  INFO        Chroma CH1 input check #1: 5.098V (expect 7.7~10.3V)
+2026-11-20 13:45:59,563  INFO        Chroma CH1 input check #2: 5.103V (expect 7.7~10.3V)
+2026-11-20 13:46:00,164  INFO        Chroma CH1 input check #3: 5.100V (expect 7.7~10.3V)
+2026-11-20 13:46:00,766  INFO        Chroma CH1 input check #4: 5.098V (expect 7.7~10.3V)
+2026-11-20 13:46:01,367  INFO        Chroma CH1 input check #5: 5.098V (expect 7.7~10.3V)
+2026-11-20 13:46:01,968  INFO        Chroma CH1 input check #6: 5.103V (expect 7.7~10.3V)
+2026-11-20 13:46:02,568  INFO        Chroma CH1 input check #7: 5.103V (expect 7.7~10.3V)
+2026-11-20 13:46:03,169  INFO        Chroma CH1 input check #8: 5.100V (expect 7.7~10.3V)
+2026-11-20 13:46:03,770  INFO        Chroma CH1 input check #9: 5.103V (expect 7.7~10.3V)
+2026-11-20 13:46:04,371  INFO        Chroma CH1 input check #10: 5.103V (expect 7.7~10.3V)
+2026-11-20 13:46:04,971  WARNING     Chroma CH1 voltage not stable after 10 checks: 5.100V, skip load
+2026-11-20 13:46:04,972  INFO        PDO 12V / 3.0A
+2026-11-20 13:46:07,582  INFO        KT002 OK: 12.075V  PDO=2
+2026-11-20 13:46:07,884  INFO        Chroma CH1 input check #1: 5.098V (expect 10.2~13.8V)
+2026-11-20 13:46:08,485  INFO        Chroma CH1 input check #2: 5.105V (expect 10.2~13.8V)
+2026-11-20 13:46:09,086  INFO        Chroma CH1 input check #3: 5.100V (expect 10.2~13.8V)
+2026-11-20 13:46:09,687  INFO        Chroma CH1 input check #4: 5.103V (expect 10.2~13.8V)
+2026-11-20 13:46:10,287  INFO        Chroma CH1 input check #5: 5.100V (expect 10.2~13.8V)
+2026-11-20 13:46:10,888  INFO        Chroma CH1 input check #6: 5.100V (expect 10.2~13.8V)
+2026-11-20 13:46:11,489  INFO        Chroma CH1 input check #7: 5.100V (expect 10.2~13.8V)
+2026-11-20 13:46:12,090  INFO        Chroma CH1 input check #8: 5.098V (expect 10.2~13.8V)
+2026-11-20 13:46:12,690  INFO        Chroma CH1 input check #9: 5.098V (expect 10.2~13.8V)
+2026-11-20 13:46:13,291  INFO        Chroma CH1 input check #10: 5.103V (expect 10.2~13.8V)
+2026-11-20 13:46:13,892  WARNING     Chroma CH1 voltage not stable after 10 checks: 5.100V, skip load
+2026-11-20 13:46:13,893  INFO        PDO 20V / 3.25A
+2026-11-20 13:46:15,203  INFO        KT002 OK: 20.054V  PDO=4
+2026-11-20 13:46:15,504  INFO        Chroma CH1 input check #1: 5.103V (expect 17.0~23.0V)
+2026-11-20 13:46:16,106  INFO        Chroma CH1 input check #2: 5.100V (expect 17.0~23.0V)
+2026-11-20 13:46:16,707  INFO        Chroma CH1 input check #3: 5.103V (expect 17.0~23.0V)
+2026-11-20 13:46:17,308  INFO        Chroma CH1 input check #4: 5.103V (expect 17.0~23.0V)
+2026-11-20 13:46:17,908  INFO        Chroma CH1 input check #5: 5.103V (expect 17.0~23.0V)
+2026-11-20 13:46:18,509  INFO        Chroma CH1 input check #6: 5.100V (expect 17.0~23.0V)
+2026-11-20 13:46:19,110  INFO        Chroma CH1 input check #7: 5.105V (expect 17.0~23.0V)
+2026-11-20 13:46:19,711  INFO        Chroma CH1 input check #8: 5.103V (expect 17.0~23.0V)
+2026-11-20 13:46:20,312  INFO        Chroma CH1 input check #9: 5.098V (expect 17.0~23.0V)
+2026-11-20 13:46:20,912  INFO        Chroma CH1 input check #10: 5.100V (expect 17.0~23.0V)
+2026-11-20 13:46:21,513  WARNING     Chroma CH1 voltage not stable after 10 checks: 5.103V, skip load
+2026-11-20 13:46:21,539  INFO      CHROMA DISCONNECTED /dev/ttyUSB0
+2026-11-20 13:46:21,820  INFO      CHROMA DISCONNECTED /dev/ttyUSB1
+2026-11-20 13:46:26,821  INFO      KT002 CLOSED KT002_A
+2026-11-20 13:46:31,822  INFO      KT002 CLOSED KT002_D
+2026-11-20 13:46:36,822  INFO      KT002 CLOSED KT002_C
+2026-11-20 13:46:41,823  INFO      KT002 CLOSED KT002_B
+2026-11-20 13:46:41,824  INFO      EXECUTE END
+2026-11-20 13:53:15,183  INFO      execute_by_name: scenario=C1 allocation=65
+2026-11-20 13:53:15,184  INFO      ============================================================
+2026-11-20 13:53:15,184  INFO      EXECUTE START  allocation={'C1': 65}
+2026-11-20 13:53:15,184  INFO      ============================================================
+2026-11-20 13:53:15,184  INFO      KT002 CONNECT KT002_A
+2026-11-20 13:53:15,300  INFO      KT002 CONNECTED KT002_A
+2026-11-20 13:53:15,300  INFO      KT002 CONNECT KT002_D
+2026-11-20 13:53:15,422  INFO      KT002 CONNECTED KT002_D
+2026-11-20 13:53:15,422  INFO      KT002 CONNECT KT002_C
+2026-11-20 13:53:15,542  INFO      KT002 CONNECTED KT002_C
+2026-11-20 13:53:15,543  INFO      KT002 CONNECT KT002_B
+2026-11-20 13:53:15,668  INFO      KT002 CONNECTED KT002_B
+2026-11-20 13:53:15,668  INFO      CHROMA CONNECT /dev/ttyUSB0
+2026-11-20 13:53:15,675  INFO      CHROMA CONNECTED /dev/ttyUSB0
+2026-11-20 13:53:15,675  INFO      CHROMA CONNECT /dev/ttyUSB1
+2026-11-20 13:53:15,685  INFO      CHROMA CONNECTED /dev/ttyUSB1
+2026-11-20 13:53:15,685  INFO      PORT C1 | device=KT002_A | profile=PD65 | PDOs=4
+2026-11-20 13:53:15,685  INFO        PDO 5V / 3.0A
+2026-11-20 13:53:34,947  ERROR       KT002 ERROR C1 5V: Lua putchar setup ACK 0x80010003 was not received after 5 attempts; recent_headers=[]
+2026-11-20 13:53:34,948  INFO        PDO 9V / 3.0A
+2026-11-20 13:53:54,208  ERROR       KT002 ERROR C1 9V: Lua putchar setup ACK 0x80010003 was not received after 5 attempts; recent_headers=[]
+2026-11-20 13:53:54,209  INFO        PDO 12V / 3.0A
+2026-11-20 13:54:13,469  ERROR       KT002 ERROR C1 12V: Lua putchar setup ACK 0x80010003 was not received after 5 attempts; recent_headers=[]
+2026-11-20 13:54:13,469  INFO        PDO 20V / 3.25A
+2026-11-20 13:54:32,729  ERROR       KT002 ERROR C1 20V: Lua putchar setup ACK 0x80010003 was not received after 5 attempts; recent_headers=[]
+2026-11-20 13:54:32,755  INFO      CHROMA DISCONNECTED /dev/ttyUSB0
+2026-11-20 13:54:33,052  INFO      CHROMA DISCONNECTED /dev/ttyUSB1
+2026-11-20 13:54:38,053  INFO      KT002 CLOSED KT002_A
+2026-11-20 13:54:43,054  INFO      KT002 CLOSED KT002_D
+2026-11-20 13:54:48,054  INFO      KT002 CLOSED KT002_C
+2026-11-20 13:54:53,055  INFO      KT002 CLOSED KT002_B
+2026-11-20 13:54:53,055  INFO      EXECUTE END
+2026-11-20 13:57:37,987  INFO      execute_by_name: scenario=C1 allocation=65
+2026-11-20 13:57:37,988  INFO      ============================================================
+2026-11-20 13:57:37,988  INFO      EXECUTE START  allocation={'C1': 65}
+2026-11-20 13:57:37,988  INFO      ============================================================
+2026-11-20 13:57:37,989  INFO      KT002 CONNECT KT002_A
+2026-11-20 13:57:38,101  INFO      KT002 CONNECTED KT002_A
+2026-11-20 13:57:38,101  INFO      KT002 CONNECT KT002_D
+2026-11-20 13:57:38,220  INFO      KT002 CONNECTED KT002_D
+2026-11-20 13:57:38,221  INFO      KT002 CONNECT KT002_C
+2026-11-20 13:57:38,345  INFO      KT002 CONNECTED KT002_C
+2026-11-20 13:57:38,345  INFO      KT002 CONNECT KT002_B
+2026-11-20 13:57:38,474  INFO      KT002 CONNECTED KT002_B
+2026-11-20 13:57:38,474  INFO      CHROMA CONNECT /dev/ttyUSB0
+2026-11-20 13:57:38,482  INFO      CHROMA CONNECTED /dev/ttyUSB0
+2026-11-20 13:57:38,483  INFO      CHROMA CONNECT /dev/ttyUSB1
+2026-11-20 13:57:38,492  INFO      CHROMA CONNECTED /dev/ttyUSB1
+2026-11-20 13:57:38,493  INFO      PORT C1 | device=KT002_A | profile=PD65 | PDOs=4
+2026-11-20 13:57:38,493  INFO        PDO 5V / 3.0A
+2026-11-20 13:57:57,754  ERROR       KT002 ERROR C1 5V: Lua putchar setup ACK 0x80010003 was not received after 5 attempts; recent_headers=[]
+2026-11-20 13:57:57,755  INFO        PDO 9V / 3.0A
+2026-11-20 13:58:17,018  ERROR       KT002 ERROR C1 9V: Lua putchar setup ACK 0x80010003 was not received after 5 attempts; recent_headers=[]
+2026-11-20 13:58:17,018  INFO        PDO 12V / 3.0A
+2026-11-20 13:58:36,279  ERROR       KT002 ERROR C1 12V: Lua putchar setup ACK 0x80010003 was not received after 5 attempts; recent_headers=[]
+2026-11-20 13:58:36,280  INFO        PDO 20V / 3.25A
+2026-11-20 13:58:55,539  ERROR       KT002 ERROR C1 20V: Lua putchar setup ACK 0x80010003 was not received after 5 attempts; recent_headers=[]
+2026-11-20 13:58:55,566  INFO      CHROMA DISCONNECTED /dev/ttyUSB0
+2026-11-20 13:58:55,836  INFO      CHROMA DISCONNECTED /dev/ttyUSB1
+2026-11-20 13:59:00,837  INFO      KT002 CLOSED KT002_A
+2026-11-20 13:59:05,838  INFO      KT002 CLOSED KT002_D
+2026-11-20 13:59:10,839  INFO      KT002 CLOSED KT002_C
+2026-11-20 13:59:15,840  INFO      KT002 CLOSED KT002_B
+2026-11-20 13:59:15,840  INFO      EXECUTE END
+2026-11-20 14:00:33,441  INFO      execute_by_name: scenario=C1 allocation=65
+2026-11-20 14:00:33,441  INFO      ============================================================
+2026-11-20 14:00:33,442  INFO      EXECUTE START  allocation={'C1': 65}
+2026-11-20 14:00:33,442  INFO      ============================================================
+2026-11-20 14:00:33,442  INFO      KT002 CONNECT KT002_A
+2026-11-20 14:00:36,505  INFO      KT002 CONNECTED KT002_A
+2026-11-20 14:00:36,506  INFO      KT002 CONNECT KT002_D
+2026-11-20 14:00:36,631  INFO      KT002 CONNECTED KT002_D
+2026-11-20 14:00:36,631  INFO      KT002 CONNECT KT002_C
+2026-11-20 14:00:36,758  INFO      KT002 CONNECTED KT002_C
+2026-11-20 14:00:36,758  INFO      KT002 CONNECT KT002_B
+2026-11-20 14:00:36,895  INFO      KT002 CONNECTED KT002_B
+2026-11-20 14:00:36,896  INFO      CHROMA CONNECT /dev/ttyUSB0
+2026-11-20 14:00:36,903  INFO      CHROMA CONNECTED /dev/ttyUSB0
+2026-11-20 14:00:36,904  INFO      CHROMA CONNECT /dev/ttyUSB1
+2026-11-20 14:00:36,914  INFO      CHROMA CONNECTED /dev/ttyUSB1
+2026-11-20 14:00:36,915  INFO      PORT C1 | device=KT002_A | profile=PD65 | PDOs=4
+2026-11-20 14:00:36,915  INFO        PDO 5V / 3.0A
+2026-11-20 14:00:48,291  INFO        KT002 OK: 5.091V  PDO=0
+2026-11-20 14:00:48,591  INFO        Chroma CH1 input check #1: 5.100V (expect 4.2~5.8V)
+2026-11-20 14:00:49,693  INFO        Chroma CH1: 4.402V / 2.995A
+2026-11-20 14:00:49,693  INFO        PDO 9V / 3.0A
+2026-11-20 14:01:21,146  ERROR       KT002 ERROR C1 9V: No accepted Lua MISO result for 'PD_9V' before timeout
+2026-11-20 14:01:21,146  INFO        PDO 12V / 3.0A
+2026-11-20 14:01:23,874  INFO        KT002 OK: 12.081V  PDO=2
+2026-11-20 14:01:24,174  INFO        Chroma CH1 input check #1: 5.098V (expect 10.2~13.8V)
+2026-11-20 14:01:24,776  INFO        Chroma CH1 input check #2: 5.103V (expect 10.2~13.8V)
+2026-11-20 14:01:25,377  INFO        Chroma CH1 input check #3: 5.105V (expect 10.2~13.8V)
+2026-11-20 14:01:25,978  INFO        Chroma CH1 input check #4: 5.103V (expect 10.2~13.8V)
+2026-11-20 14:01:26,580  INFO        Chroma CH1 input check #5: 5.098V (expect 10.2~13.8V)
+2026-11-20 14:01:27,181  INFO        Chroma CH1 input check #6: 5.100V (expect 10.2~13.8V)
+2026-11-20 14:01:27,781  INFO        Chroma CH1 input check #7: 5.103V (expect 10.2~13.8V)
+2026-11-20 14:01:28,382  INFO        Chroma CH1 input check #8: 5.100V (expect 10.2~13.8V)
+2026-11-20 14:01:28,983  INFO        Chroma CH1 input check #9: 5.103V (expect 10.2~13.8V)
+2026-11-20 14:01:29,584  INFO        Chroma CH1 input check #10: 5.100V (expect 10.2~13.8V)
+2026-11-20 14:01:30,184  WARNING     Chroma CH1 voltage not stable after 10 checks: 5.105V, skip load
+2026-11-20 14:01:30,185  INFO        PDO 20V / 3.25A
+2026-11-20 14:02:00,288  ERROR       KT002 ERROR C1 20V: No accepted Lua MISO result for 'PD_20V' before timeout
+2026-11-20 14:02:00,310  INFO      CHROMA DISCONNECTED /dev/ttyUSB0
+2026-11-20 14:02:00,604  INFO      CHROMA DISCONNECTED /dev/ttyUSB1
+2026-11-20 14:02:05,605  INFO      KT002 CLOSED KT002_A
+2026-11-20 14:02:10,605  INFO      KT002 CLOSED KT002_D
+2026-11-20 14:02:15,606  INFO      KT002 CLOSED KT002_C
+2026-11-20 14:02:20,606  INFO      KT002 CLOSED KT002_B
+2026-11-20 14:02:20,607  INFO      EXECUTE END

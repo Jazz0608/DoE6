@@ -1,0 +1,139 @@
+product_name: F0A401
+total_power: 65
+ports:
+- port_name: C1
+  protocol: PD
+  max_power: 65
+  profile: PD65
+  device: KT002_A
+- port_name: C2
+  protocol: PD
+  max_power: 65
+  profile: PD65
+  device: KT002_B
+- port_name: C3
+  protocol: BC1.2
+  max_power: 15
+  profile: BC15
+  device: KT002_C
+- port_name: A1
+  protocol: BC1.2
+  max_power: 12
+  profile: BC12
+  device: KT002_D
+scenarios:
+- C1
+- C2
+- C3
+- A1
+- C1+C2
+- C1+C3
+- C1+A1
+- C2+C3
+- C2+A1
+- C3+A1
+- C1+C2+C3
+- C1+C2+A1
+- C1+C3+A1
+- C2+C3+A1
+- C1+C2+C3+A1
+allocations:
+  C1:
+  - name: PD65
+    ports:
+      C1: PD65
+  C2:
+  - name: PD20
+    ports:
+      C2: PD20
+  A1:
+  - name: BC12
+    ports:
+      A1: BC12
+  A2:
+  - name: BC12
+    ports:
+      A2: BC12
+  C1+C2:
+  - name: PD45+PD20
+    ports:
+      C1: PD45
+      C2: PD20
+  A1+A2:
+  - name: BC15+BC15
+    ports:
+      A1: BC15
+      A2: BC15
+  C1+C2+A1:
+  - name: PD30+PD20+BC12
+    ports:
+      C1: PD30
+      C2: PD20
+      A1: BC12
+  C1+A1+A2:
+  - name: PD45+BC5+BC5
+    ports:
+      C1: PD45
+      A1: BC5
+      A2: BC5
+  C1+C2+A1+A2:
+  - name: PD5+PD5+BC5+PD5
+    ports:
+      C1: PD5
+      C2: PD5
+      A1: BC5
+      A2: PD5
+  C3:
+  - name: BC15
+    ports:
+      C3: BC15
+  C1+C3:
+  - name: PD45+BC15
+    ports:
+      C1: PD45
+      C3: BC15
+  C1+A1:
+  - name: PD45+BC12
+    ports:
+      C1: PD45
+      A1: BC12
+  C2+C3:
+  - name: PD20+BC15
+    ports:
+      C2: PD20
+      C3: BC15
+  C2+A1:
+  - name: PD20+BC12
+    ports:
+      C2: PD20
+      A1: BC12
+  C3+A1:
+  - name: BC5v1.5A+BC5v1.5A
+    ports:
+      C3: BC5v1.5A
+      A1: BC5v1.5A
+  C1+C2+C3:
+  - name: PD30+PD20+BC15
+    ports:
+      C1: PD30
+      C2: PD20
+      C3: BC15
+  C1+C3+A1:
+  - name: PD45+BC5v1.5A+BC5v1.5A
+    ports:
+      C1: PD45
+      C3: BC5v1.5A
+      A1: BC5v1.5A
+  C2+C3+A1:
+  - name: PD45+BC5v1.5A+BC5v1.5A
+    ports:
+      C2: PD45
+      C3: BC5v1.5A
+      A1: BC5v1.5A
+  C1+C2+C3+A1:
+  - name: PD20+PD20+BC5v1.5A+BC5v1.5A
+    ports:
+      C1: PD20
+      C2: PD20
+      C3: BC5v1.5A
+      A1: BC5v1.5A

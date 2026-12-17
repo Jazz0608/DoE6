@@ -1,0 +1,7 @@
+2026-12-09 11:08:16,002  INFO      Log file: /home/pi/Documents/github/DoE6/logs/execution_20261209_110816.log
+2026-12-09 11:08:16,048  INFO      Loaded 18 power profiles
+2026-12-09 11:08:16,052  INFO      Using fallback port /dev/ttyUSB1 for CHROMA_1
+2026-12-09 11:08:16,053  INFO      Using fallback port /dev/ttyUSB0 for CHROMA_2
+2026-12-09 11:08:16,053  INFO      Chroma port map: ['C1', 'C2', 'C3', 'A1']
+2026-12-09 11:08:16,558  WARNING   WT310 not found or failed to connect, Pi/PF will be empty: WT310 not found. Checked USB TMC: none, RS-232: ['/dev/ttyUSB0', '/dev/ttyUSB1']
+2026-12-09 11:08:16,558  DEBUG     WT310 error details: RuntimeError

@@ -1,0 +1,7 @@
+2026-12-15 11:30:49,491  INFO      Log file: /home/pi/Documents/github/DoE6/logs/execution_20261215_113049.log
+2026-12-15 11:30:49,492  INFO      devices.yaml not found, using default load_mode: independent
+2026-12-15 11:30:49,540  INFO      Loaded 17 power profiles
+2026-12-15 11:30:49,546  INFO      Using fallback port /dev/ttyUSB1 for CHROMA_1
+2026-12-15 11:30:49,546  INFO      Using fallback port /dev/ttyUSB0 for CHROMA_2
+2026-12-15 11:30:49,547  INFO      Chroma port map: ['C1', 'C2', 'C3', 'A1']
+2026-12-15 11:30:49,550  INFO      WT310 connected: /dev/usbtmc0

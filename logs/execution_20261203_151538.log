@@ -1,0 +1,4 @@
+2026-12-03 15:15:38,851  INFO      Log file: /home/pi/Documents/github/DoE6/logs/execution_20261203_151538.log
+2026-12-03 15:15:38,903  INFO      Loaded 20 power profiles
+2026-12-03 15:15:38,908  INFO      Chroma port map: ['C1', 'C2', 'A1', 'A2']
+2026-12-03 15:15:39,430  WARNING   WT310 not found, Pi/PF will be empty: WT310 not found. Checked USB TMC: none, RS-232: ['/dev/ttyUSB0', '/dev/ttyUSB1']

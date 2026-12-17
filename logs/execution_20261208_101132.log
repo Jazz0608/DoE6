@@ -1,0 +1,59 @@
+2026-12-08 10:11:32,120  INFO      Log file: /home/pi/Documents/github/DoE6/logs/execution_20261208_101132.log
+2026-12-08 10:11:32,178  INFO      Loaded 18 power profiles
+2026-12-08 10:11:32,184  INFO      Using fallback port /dev/ttyUSB1 for CHROMA_1
+2026-12-08 10:11:32,184  INFO      Using fallback port /dev/ttyUSB0 for CHROMA_2
+2026-12-08 10:11:32,185  INFO      Chroma port map: ['C3', 'A1', 'C1', 'C2']
+2026-12-08 10:11:32,190  INFO      WT310 connected: /dev/usbtmc0
+2026-12-08 10:12:04,534  INFO      execute_by_name: scenario=A1 allocation=BC12
+2026-12-08 10:12:04,534  INFO      ============================================================
+2026-12-08 10:12:04,535  INFO      EXECUTE START  allocation={'A1': 'BC12'}
+2026-12-08 10:12:04,535  INFO      ============================================================
+2026-12-08 10:12:04,535  INFO      Pre-cleanup: closing any existing connections...
+2026-12-08 10:12:04,535  INFO      CHROMA DISCONNECTED /dev/ttyUSB1
+2026-12-08 10:12:05,536  INFO      CHROMA DISCONNECTED /dev/ttyUSB0
+2026-12-08 10:12:07,536  INFO      WT310 DISCONNECTED
+2026-12-08 10:12:08,037  INFO      Waiting for serial ports to fully release (15s)...
+2026-12-08 10:12:23,037  INFO      Ports: ['A1'] | Combinations: 1
+2026-12-08 10:12:23,037  INFO      Building fresh controllers (after cleanup delay)...
+2026-12-08 10:12:25,038  INFO      Built 4 controllers
+2026-12-08 10:12:25,038  INFO      Extra cleanup delay for Lua state (15s)...
+2026-12-08 10:12:40,039  INFO      Waiting for device reset (5s)...
+2026-12-08 10:12:45,039  INFO      KT002 CONNECT KT002_A
+2026-12-08 10:13:00,511  INFO      KT002 RESET KT002_A
+2026-12-08 10:13:09,964  INFO      KT002 DRAIN KT002_A
+2026-12-08 10:13:11,514  INFO      KT002 LUA REGISTERED KT002_A
+2026-12-08 10:13:11,515  INFO      KT002 CONNECTED KT002_A
+2026-12-08 10:13:11,515  INFO      KT002 CONNECT KT002_D
+2026-12-08 10:13:29,539  INFO      KT002 RESET KT002_D
+2026-12-08 10:13:38,992  INFO      KT002 DRAIN KT002_D
+2026-12-08 10:13:40,542  INFO      KT002 LUA REGISTERED KT002_D
+2026-12-08 10:13:40,542  INFO      KT002 CONNECTED KT002_D
+2026-12-08 10:13:40,543  INFO      KT002 CONNECT KT002_C
+2026-12-08 10:13:57,821  INFO      KT002 RESET KT002_C
+2026-12-08 10:14:07,274  INFO      KT002 DRAIN KT002_C
+2026-12-08 10:14:08,825  INFO      KT002 LUA REGISTERED KT002_C
+2026-12-08 10:14:08,825  INFO      KT002 CONNECTED KT002_C
+2026-12-08 10:14:08,826  INFO      KT002 CONNECT KT002_B
+2026-12-08 10:14:26,814  INFO      KT002 RESET KT002_B
+2026-12-08 10:14:36,267  INFO      KT002 DRAIN KT002_B
+2026-12-08 10:14:37,818  INFO      KT002 LUA REGISTERED KT002_B
+2026-12-08 10:14:37,819  INFO      KT002 CONNECTED KT002_B
+2026-12-08 10:14:38,821  INFO      CHROMA CONNECT /dev/ttyUSB1
+2026-12-08 10:14:38,829  INFO      CHROMA CONNECTED /dev/ttyUSB1
+2026-12-08 10:14:38,830  INFO      CHROMA CONNECT /dev/ttyUSB0
+2026-12-08 10:14:38,840  INFO      CHROMA CONNECTED /dev/ttyUSB0
+2026-12-08 10:14:38,841  INFO      COMBO [1/1]: A1 5V/2.4A
+2026-12-08 10:14:50,397  WARNING     A1 5V attempt 1 failed: Timed out waiting for Source Capabilities, retrying...
+2026-12-08 10:14:53,862  WARNING     A1 5V attempt 2 failed: 0:/lua/user/onBoot_261118.lERROR:LUA:0:/lua/user/onBoot_261118.lua:235: fastChgTrig is alrua:235: fastChgTrig is already open., retrying...
+2026-12-08 10:14:57,372  WARNING     A1 5V attempt 3 failed: 0:/lua/user/onBoot_261118.lua:235: fastChgTrig is already open., retrying...
+2026-12-08 10:15:00,833  ERROR       A1 ERROR 5V: all 4 attempts failed: 0:/lua/user/onBoot_261118.lua:235: fastChgTrig is already open.
+2026-12-08 10:15:01,123  INFO      CHROMA DISCONNECTED /dev/ttyUSB1
+2026-12-08 10:15:02,148  INFO      CHROMA DISCONNECTED /dev/ttyUSB0
+2026-12-08 10:15:08,149  INFO      KT002 CLOSED KT002_A
+2026-12-08 10:15:15,150  INFO      KT002 CLOSED KT002_D
+2026-12-08 10:15:22,151  INFO      KT002 CLOSED KT002_C
+2026-12-08 10:15:29,151  INFO      KT002 CLOSED KT002_B
+2026-12-08 10:15:31,152  INFO      WT310 DISCONNECTED
+2026-12-08 10:15:31,152  INFO      EXECUTE END
+2026-12-08 10:15:31,154  INFO      CSV report: /home/pi/Documents/github/DoE6/reports/20261208_101531_A1_BC12.csv
+2026-12-08 10:15:31,330  INFO      Excel report: /home/pi/Documents/github/DoE6/reports/20261208_101531_A1_BC12.xlsx

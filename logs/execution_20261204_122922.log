@@ -1,0 +1,4 @@
+2026-12-04 12:29:22,613  INFO      Log file: /home/pi/Documents/github/DoE6/logs/execution_20261204_122922.log
+2026-12-04 12:29:22,662  INFO      Loaded 18 power profiles
+2026-12-04 12:29:22,667  INFO      Chroma port map: ['C1', 'C2', 'A1', 'A2']
+2026-12-04 12:29:22,671  INFO      WT310 connected: /dev/usbtmc0

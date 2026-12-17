@@ -1,0 +1,97 @@
+2026-12-04 11:57:21,168  INFO      Log file: /home/pi/Documents/github/DoE6/logs/execution_20261204_115721.log
+2026-12-04 11:57:21,218  INFO      Loaded 18 power profiles
+2026-12-04 11:57:21,224  INFO      Chroma port map: ['A1', 'C1', 'C2']
+2026-12-04 11:57:21,727  WARNING   WT310 not found, Pi/PF will be empty: WT310 not found. Checked USB TMC: ['/dev/usbtmc0'], RS-232: ['/dev/ttyUSB0', '/dev/ttyUSB1']
+2026-12-04 11:57:39,524  INFO      execute_by_name: scenario=A1 allocation=BC12
+2026-12-04 11:57:39,525  INFO      ============================================================
+2026-12-04 11:57:39,526  INFO      EXECUTE START  allocation={'A1': 'BC12'}
+2026-12-04 11:57:39,526  INFO      ============================================================
+2026-12-04 11:57:39,527  INFO      Ports: ['A1'] | Combinations: 1
+2026-12-04 11:57:39,528  INFO      KT002 CONNECT KT002_A
+2026-12-04 11:57:39,798  INFO      KT002 CONNECTED KT002_A
+2026-12-04 11:57:39,798  INFO      KT002 CONNECT KT002_D
+2026-12-04 11:57:39,922  INFO      KT002 CONNECTED KT002_D
+2026-12-04 11:57:39,922  INFO      KT002 CONNECT KT002_C
+2026-12-04 11:57:40,051  INFO      KT002 CONNECTED KT002_C
+2026-12-04 11:57:40,051  INFO      KT002 CONNECT KT002_B
+2026-12-04 11:57:40,187  INFO      KT002 CONNECTED KT002_B
+2026-12-04 11:57:40,187  INFO      CHROMA CONNECT /dev/ttyUSB0
+2026-12-04 11:57:40,197  INFO      CHROMA CONNECTED /dev/ttyUSB0
+2026-12-04 11:57:40,198  INFO      CHROMA CONNECT /dev/ttyUSB1
+2026-12-04 11:57:40,207  INFO      CHROMA CONNECTED /dev/ttyUSB1
+2026-12-04 11:57:40,208  INFO      COMBO [1/1]: A1 5V/2.4A
+2026-12-04 11:57:50,364  WARNING     A1 5V attempt 1 failed: Timed out waiting for Source Capabilities, retrying...
+2026-12-04 11:57:52,475  WARNING     A1 5V attempt 2 failed: 0:/lua/user/onBoot_261118.lua:235: fastChgTrig is already open., retrying...
+2026-12-04 11:57:55,979  WARNING     A1 5V attempt 3 failed: 0:/lua/user/onBoot_261118.lua:235: fastChgTrig is already open., retrying...
+2026-12-04 11:57:59,488  ERROR       A1 ERROR 5V: all 4 attempts failed: 0:/lua/user/onBoot_261118.lua:235: fastChgTrig is already open.
+2026-12-04 11:57:59,762  INFO      CHROMA DISCONNECTED /dev/ttyUSB0
+2026-12-04 11:57:59,789  INFO      CHROMA DISCONNECTED /dev/ttyUSB1
+2026-12-04 11:58:04,791  INFO      KT002 CLOSED KT002_A
+2026-12-04 11:58:09,792  INFO      KT002 CLOSED KT002_D
+2026-12-04 11:58:14,793  INFO      KT002 CLOSED KT002_C
+2026-12-04 11:58:19,794  INFO      KT002 CLOSED KT002_B
+2026-12-04 11:58:19,794  INFO      EXECUTE END
+2026-12-04 11:58:19,796  INFO      CSV report: /home/pi/Documents/github/DoE6/reports/20261204_115819_A1_BC12.csv
+2026-12-04 11:58:19,928  INFO      Excel report: /home/pi/Documents/github/DoE6/reports/20261204_115819_A1_BC12.xlsx
+2026-12-04 12:01:31,674  INFO      execute_by_name: scenario=A1 allocation=BC12
+2026-12-04 12:01:31,675  INFO      ============================================================
+2026-12-04 12:01:31,675  INFO      EXECUTE START  allocation={'A1': 'BC12'}
+2026-12-04 12:01:31,675  INFO      ============================================================
+2026-12-04 12:01:31,675  INFO      Ports: ['A1'] | Combinations: 1
+2026-12-04 12:01:31,676  INFO      KT002 CONNECT KT002_A
+2026-12-04 12:01:31,795  INFO      KT002 CONNECTED KT002_A
+2026-12-04 12:01:31,796  INFO      KT002 CONNECT KT002_D
+2026-12-04 12:01:34,863  INFO      KT002 CONNECTED KT002_D
+2026-12-04 12:01:34,863  INFO      KT002 CONNECT KT002_C
+2026-12-04 12:01:34,990  INFO      KT002 CONNECTED KT002_C
+2026-12-04 12:01:34,990  INFO      KT002 CONNECT KT002_B
+2026-12-04 12:01:35,112  INFO      KT002 CONNECTED KT002_B
+2026-12-04 12:01:35,113  INFO      CHROMA CONNECT /dev/ttyUSB0
+2026-12-04 12:01:35,120  INFO      CHROMA CONNECTED /dev/ttyUSB0
+2026-12-04 12:01:35,121  INFO      CHROMA CONNECT /dev/ttyUSB1
+2026-12-04 12:01:35,127  INFO      CHROMA CONNECTED /dev/ttyUSB1
+2026-12-04 12:01:35,127  INFO      COMBO [1/1]: A1 5V/2.4A
+2026-12-04 12:01:48,315  WARNING     A1 5V attempt 1 failed: Timed out waiting for Source Capabilities, retrying...
+2026-12-04 12:01:51,827  WARNING     A1 5V attempt 2 failed: 0:/lua/user/onBoot_261118.lua:235: fastChgTrig is alrLUA ERROR: 0:/lua/user/onBoot_261118.lua:235: fastChgTrig is already open., retrying...
+2026-12-04 12:01:55,287  WARNING     A1 5V attempt 3 failed: 0:/lua/user/onBoot_261118.lua:235: fastChgTrig is already open., retrying...
+2026-12-04 12:01:58,846  ERROR       A1 ERROR 5V: all 4 attempts failed: 0:/lua/user/onBoot_261118.lua:235: fastChgTrig is already openERROR:LUA:0:/lua/user/onBoot_261118.lua:235: fastChgTrig is alr.
+2026-12-04 12:01:59,123  INFO      CHROMA DISCONNECTED /dev/ttyUSB0
+2026-12-04 12:01:59,147  INFO      CHROMA DISCONNECTED /dev/ttyUSB1
+2026-12-04 12:02:04,148  INFO      KT002 CLOSED KT002_A
+2026-12-04 12:02:09,149  INFO      KT002 CLOSED KT002_D
+2026-12-04 12:02:14,149  INFO      KT002 CLOSED KT002_C
+2026-12-04 12:02:19,150  INFO      KT002 CLOSED KT002_B
+2026-12-04 12:02:19,151  INFO      EXECUTE END
+2026-12-04 12:02:19,154  INFO      CSV report: /home/pi/Documents/github/DoE6/reports/20261204_120219_A1_BC12.csv
+2026-12-04 12:02:19,324  INFO      Excel report: /home/pi/Documents/github/DoE6/reports/20261204_120219_A1_BC12.xlsx
+2026-12-04 12:03:02,235  INFO      execute_by_name: scenario=A1 allocation=BC12
+2026-12-04 12:03:02,235  INFO      ============================================================
+2026-12-04 12:03:02,236  INFO      EXECUTE START  allocation={'A1': 'BC12'}
+2026-12-04 12:03:02,236  INFO      ============================================================
+2026-12-04 12:03:02,236  INFO      Ports: ['A1'] | Combinations: 1
+2026-12-04 12:03:02,237  INFO      KT002 CONNECT KT002_A
+2026-12-04 12:03:02,354  INFO      KT002 CONNECTED KT002_A
+2026-12-04 12:03:02,354  INFO      KT002 CONNECT KT002_D
+2026-12-04 12:03:02,474  INFO      KT002 CONNECTED KT002_D
+2026-12-04 12:03:02,474  INFO      KT002 CONNECT KT002_C
+2026-12-04 12:03:02,604  INFO      KT002 CONNECTED KT002_C
+2026-12-04 12:03:02,604  INFO      KT002 CONNECT KT002_B
+2026-12-04 12:03:02,727  INFO      KT002 CONNECTED KT002_B
+2026-12-04 12:03:02,728  INFO      CHROMA CONNECT /dev/ttyUSB0
+2026-12-04 12:03:02,737  INFO      CHROMA CONNECTED /dev/ttyUSB0
+2026-12-04 12:03:02,737  INFO      CHROMA CONNECT /dev/ttyUSB1
+2026-12-04 12:03:02,741  INFO      CHROMA CONNECTED /dev/ttyUSB1
+2026-12-04 12:03:02,742  INFO      COMBO [1/1]: A1 5V/2.4A
+2026-12-04 12:03:04,603  WARNING     A1 5V attempt 1 failed: 0:/lua/user/onBoot_261118.lua:235: fastChgTrig is already open., retrying...
+2026-12-04 12:03:06,963  WARNING     A1 5V attempt 2 failed: 0:/lua/user/onBoot_261118.lua:235ERROR:LUA:0:/lua/user/onBoot_261118.lua:235: fastChgTrig is alr: fastChgTrig is already open., retrying...
+2026-12-04 12:03:10,424  WARNING     A1 5V attempt 3 failed: 0:/lua/user/onBoot_261118.lua:235: fastChgTrig is alrERROR:LUA:0:/lua/user/onBoot_261118.lua:235: fastChgTrig is already open., retrying...
+2026-12-04 12:03:13,884  ERROR       A1 ERROR 5V: all 4 attempts failed: 0:/lua/user/onBoot_261118.lua:235: fastChgTrig is already open.
+2026-12-04 12:03:14,163  INFO      CHROMA DISCONNECTED /dev/ttyUSB0
+2026-12-04 12:03:14,182  INFO      CHROMA DISCONNECTED /dev/ttyUSB1
+2026-12-04 12:03:19,183  INFO      KT002 CLOSED KT002_A
+2026-12-04 12:03:24,184  INFO      KT002 CLOSED KT002_D
+2026-12-04 12:03:29,185  INFO      KT002 CLOSED KT002_C
+2026-12-04 12:03:34,186  INFO      KT002 CLOSED KT002_B
+2026-12-04 12:03:34,186  INFO      EXECUTE END
+2026-12-04 12:03:34,188  INFO      CSV report: /home/pi/Documents/github/DoE6/reports/20261204_120334_A1_BC12.csv
+2026-12-04 12:03:34,295  INFO      Excel report: /home/pi/Documents/github/DoE6/reports/20261204_120334_A1_BC12.xlsx

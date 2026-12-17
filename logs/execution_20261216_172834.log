@@ -1,0 +1,838 @@
+2026-12-16 17:28:34,175  INFO      Log file: /home/pi/Documents/github/DoE6/logs/execution_20261216_172834.log
+2026-12-16 17:28:34,180  INFO      Loaded load_mode from devices.yaml: ramp_up
+2026-12-16 17:28:34,229  INFO      Loaded 17 power profiles
+2026-12-16 17:28:34,234  INFO      Using fallback port /dev/ttyUSB1 for CHROMA_1
+2026-12-16 17:28:34,234  INFO      Using fallback port /dev/ttyUSB0 for CHROMA_2
+2026-12-16 17:28:34,235  INFO      Chroma port map: ['C1', 'C2', 'C3', 'A1']
+2026-12-16 17:28:34,238  INFO      WT310 connected: /dev/usbtmc0
+2026-12-16 17:28:52,623  INFO      Using load mode: ramp_up
+2026-12-16 17:28:52,623  INFO      ============================================================
+2026-12-16 17:28:52,624  INFO      CAPTURING NO_LOAD BASELINE (WT310 only)
+2026-12-16 17:28:52,624  INFO      ============================================================
+2026-12-16 17:28:52,626  INFO      Reading WT310 NO_LOAD data...
+2026-12-16 17:28:52,631  INFO        ✅ WT310 NO_LOAD: Pi=0.199W  PF=0.0000
+2026-12-16 17:28:52,631  INFO      ============================================================
+2026-12-16 17:28:52,632  INFO      NO_LOAD BASELINE CAPTURED
+2026-12-16 17:28:52,632  INFO      ============================================================
+2026-12-16 17:28:52,632  INFO      ✅ NO_LOAD captured: 0.1987W
+2026-12-16 17:28:52,796  INFO      execute_by_name: scenario=C1+C2+C3+A1 allocation=PD20+PD20+BC5v1.5A+BC5v1.5A
+2026-12-16 17:28:52,797  INFO      ============================================================
+2026-12-16 17:28:52,798  INFO      EXECUTE START  allocation={'C1': 'PD20', 'C2': 'PD20', 'C3': 'BC5v1.5A', 'A1': 'BC5v1.5A'}
+2026-12-16 17:28:52,798  INFO      (LOAD_MODE: ramp_up)
+2026-12-16 17:28:52,799  INFO      (MODE: Use provided NO_LOAD data)
+2026-12-16 17:28:52,799  INFO      ============================================================
+2026-12-16 17:28:52,800  INFO      Pre-cleanup: closing any existing connections...
+2026-12-16 17:28:52,800  INFO      CHROMA DISCONNECTED /dev/ttyUSB1
+2026-12-16 17:28:53,801  INFO      CHROMA DISCONNECTED /dev/ttyUSB0
+2026-12-16 17:28:55,801  INFO      Waiting for serial ports to fully release (15s)...
+2026-12-16 17:29:10,803  INFO      ============================================================
+2026-12-16 17:29:10,803  INFO      ADDING PROVIDED NO_LOAD DATA (at beginning)
+2026-12-16 17:29:10,803  INFO      ============================================================
+2026-12-16 17:29:10,803  INFO        ✅ NO_LOAD record added: 0.199W
+2026-12-16 17:29:10,804  INFO      Ports: ['C1', 'C2', 'C3', 'A1'] | Combinations: 9
+2026-12-16 17:29:10,804  INFO      Building fresh controllers (after cleanup delay)...
+2026-12-16 17:29:12,804  INFO      Built 4 controllers
+2026-12-16 17:29:12,805  INFO      Extra cleanup delay for Lua state (15s)...
+2026-12-16 17:29:27,805  INFO      Waiting for device reset (5s)...
+2026-12-16 17:29:32,806  INFO      KT002 CONNECT KT002_B (1/4)
+2026-12-16 17:29:41,480  INFO      KT002 RESET KT002_B
+2026-12-16 17:29:43,734  INFO      KT002 DRAIN KT002_B
+2026-12-16 17:29:43,787  INFO      KT002 LUA REGISTERED KT002_B (timeout=5.0s, attempts=3)
+2026-12-16 17:29:43,788  INFO      KT002 CONNECTED KT002_B
+2026-12-16 17:29:43,788  INFO      KT002 CONNECT KT002_D (2/4)
+2026-12-16 17:29:52,463  INFO      KT002 RESET KT002_D
+2026-12-16 17:29:54,716  INFO      KT002 DRAIN KT002_D
+2026-12-16 17:29:54,770  INFO      KT002 LUA REGISTERED KT002_D (timeout=5.0s, attempts=3)
+2026-12-16 17:29:54,771  INFO      KT002 CONNECTED KT002_D
+2026-12-16 17:29:54,771  INFO      KT002 CONNECT KT002_C (3/4)
+2026-12-16 17:30:03,452  INFO      KT002 RESET KT002_C
+2026-12-16 17:30:05,705  INFO      KT002 DRAIN KT002_C
+2026-12-16 17:30:05,761  INFO      KT002 LUA REGISTERED KT002_C (timeout=5.0s, attempts=3)
+2026-12-16 17:30:05,764  INFO      KT002 CONNECTED KT002_C
+2026-12-16 17:30:05,767  INFO      KT002 CONNECT KT002_A (4/4)
+2026-12-16 17:30:05,770  INFO      Device KT002_A is #4, using extended delay (3s)
+2026-12-16 17:30:15,453  INFO      KT002 RESET KT002_A
+2026-12-16 17:30:17,707  INFO      KT002 DRAIN KT002_A
+2026-12-16 17:30:17,760  INFO      KT002 LUA REGISTERED KT002_A (timeout=8.0s, attempts=5)
+2026-12-16 17:30:17,761  INFO      KT002 CONNECTED KT002_A
+2026-12-16 17:30:18,761  INFO      CHROMA CONNECT /dev/ttyUSB1
+2026-12-16 17:30:18,770  INFO      CHROMA CONNECTED /dev/ttyUSB1
+2026-12-16 17:30:18,771  INFO      CHROMA CONNECT /dev/ttyUSB0
+2026-12-16 17:30:18,782  INFO      CHROMA CONNECTED /dev/ttyUSB0
+2026-12-16 17:30:18,783  INFO      COMBO [1/9]: C1 5V/3.0A + C2 5V/3.0A + C3 5V/1.5A + A1 5V/1.5A
+2026-12-16 17:30:18,784  INFO        C1 protocol='PD', checking BC...
+2026-12-16 17:30:28,910  INFO        C1 PD OK: 5.135V  PDO=0
+2026-12-16 17:30:28,911  INFO        C2 protocol='PD', checking BC...
+2026-12-16 17:31:18,963  WARNING     C2 5V attempt 1 failed: No accepted Lua MISO result for 'PD_5V' before timeout, retrying...
+2026-12-16 17:31:24,082  INFO        C2 PD OK: 5.109V  PDO=0 (retry 1)
+2026-12-16 17:31:24,083  INFO        C3 protocol='BC1.2', checking BC...
+2026-12-16 17:31:25,083  INFO        C3 BC (5V fixed): 5.000V  PDO=0
+2026-12-16 17:31:25,084  INFO        A1 protocol='BC1.2', checking BC...
+2026-12-16 17:31:26,084  INFO        A1 BC (5V fixed): 5.000V  PDO=0
+2026-12-16 17:31:27,085  INFO        C1 CH1 check #1: 5.128V (expect 2.5~7.5V)
+2026-12-16 17:31:28,186  INFO        C2 CH3 check #1: 5.105V (expect 2.5~7.5V)
+2026-12-16 17:31:29,186  INFO        C3 CH1 check #1: 4.934V (expect 2.5~7.5V)
+2026-12-16 17:31:30,287  INFO        A1 CH3 check #1: 4.939V (expect 2.5~7.5V)
+2026-12-16 17:31:30,287  INFO        Load mode: ramp_up (漸進式)
+2026-12-16 17:31:30,288  INFO        LOAD 25%
+2026-12-16 17:31:30,288  INFO          C1 delta: 0.0000A → +0.7500A = 0.7500A
+2026-12-16 17:31:30,288  INFO          C2 delta: 0.0000A → +0.7500A = 0.7500A
+2026-12-16 17:31:30,288  INFO          C3 delta: 0.0000A → +0.3750A = 0.3750A
+2026-12-16 17:31:30,289  INFO          A1 delta: 0.0000A → +0.3750A = 0.3750A
+2026-12-16 17:31:31,289  INFO        CH1 load_on (25%)
+2026-12-16 17:31:32,390  INFO        CH3 load_on (25%)
+2026-12-16 17:31:33,399  INFO        CH1 load_on (25%)
+2026-12-16 17:31:34,499  INFO        CH3 load_on (25%)
+2026-12-16 17:31:35,505  INFO        Ramp done: 10 steps × 100ms
+2026-12-16 17:31:38,606  INFO        C1 CH1 25%: 5.050V / 0.737A
+2026-12-16 17:31:40,807  INFO        C2 CH3 25%: 5.032V / 0.750A
+2026-12-16 17:31:42,908  INFO        C3 CH1 25%: 4.796V / 0.379A
+2026-12-16 17:31:45,109  INFO        A1 CH3 25%: 4.750V / 0.379A
+2026-12-16 17:31:45,615  INFO        WT310 25%: Pi=13.978W  PF=0.3902
+2026-12-16 17:31:45,617  INFO        Updated current_load_pct to 0.25 for next iteration
+2026-12-16 17:31:46,118  INFO        LOAD 50%
+2026-12-16 17:31:46,118  INFO          C1 delta: 0.7500A → +0.7500A = 1.5000A
+2026-12-16 17:31:46,118  INFO          C2 delta: 0.7500A → +0.7500A = 1.5000A
+2026-12-16 17:31:46,119  INFO          C3 delta: 0.3750A → +0.3750A = 0.7500A
+2026-12-16 17:31:46,119  INFO          A1 delta: 0.3750A → +0.3750A = 0.7500A
+2026-12-16 17:31:51,325  INFO        Ramp done: 10 steps × 100ms
+2026-12-16 17:31:54,427  INFO        C1 CH1 50%: 4.975V / 1.487A
+2026-12-16 17:31:56,628  INFO        C2 CH3 50%: 4.965V / 1.500A
+2026-12-16 17:31:58,729  INFO        C3 CH1 50%: 4.974V / 0.755A
+2026-12-16 17:32:00,930  INFO        A1 CH3 50%: 4.883V / 0.754A
+2026-12-16 17:32:01,437  INFO        WT310 50%: Pi=27.330W  PF=0.4702
+2026-12-16 17:32:01,437  INFO        Updated current_load_pct to 0.5 for next iteration
+2026-12-16 17:32:01,944  INFO        LOAD 75%
+2026-12-16 17:32:01,944  INFO          C1 delta: 1.5000A → +0.7500A = 2.2500A
+2026-12-16 17:32:01,945  INFO          C2 delta: 1.5000A → +0.7500A = 2.2500A
+2026-12-16 17:32:01,945  INFO          C3 delta: 0.7500A → +0.3750A = 1.1250A
+2026-12-16 17:32:01,945  INFO          A1 delta: 0.7500A → +0.3750A = 1.1250A
+2026-12-16 17:32:07,151  INFO        Ramp done: 10 steps × 100ms
+2026-12-16 17:32:10,252  INFO        C1 CH1 75%: 4.902V / 2.237A
+2026-12-16 17:32:12,453  INFO        C2 CH3 75%: 4.895V / 2.246A
+2026-12-16 17:32:14,555  INFO        C3 CH1 75%: 4.970V / 1.131A
+2026-12-16 17:32:16,756  INFO        A1 CH3 75%: 4.829V / 1.132A
+2026-12-16 17:32:17,262  INFO        WT310 75%: Pi=41.160W  PF=0.5161
+2026-12-16 17:32:17,267  INFO        Updated current_load_pct to 0.75 for next iteration
+2026-12-16 17:32:17,768  INFO        LOAD 100%
+2026-12-16 17:32:17,768  INFO          C1 delta: 2.2500A → +0.7500A = 3.0000A
+2026-12-16 17:32:17,768  INFO          C2 delta: 2.2500A → +0.7500A = 3.0000A
+2026-12-16 17:32:17,769  INFO          C3 delta: 1.1250A → +0.3750A = 1.5000A
+2026-12-16 17:32:17,769  INFO          A1 delta: 1.1250A → +0.3750A = 1.5000A
+2026-12-16 17:32:22,974  INFO        Ramp done: 10 steps × 100ms
+2026-12-16 17:32:26,076  INFO        C1 CH1 100%: 4.830V / 2.985A
+2026-12-16 17:32:28,276  INFO        C2 CH3 100%: 4.830V / 2.994A
+2026-12-16 17:32:30,378  INFO        C3 CH1 100%: 4.968V / 1.508A
+2026-12-16 17:32:32,578  INFO        A1 CH3 100%: 4.760V / 1.507A
+2026-12-16 17:32:33,084  INFO        WT310 100%: Pi=55.660W  PF=0.5576
+2026-12-16 17:32:33,085  INFO        Unloading after final 100% load point (ramp_up mode)...
+2026-12-16 17:32:33,090  INFO        Updated current_load_pct to 1.0 for next iteration
+2026-12-16 17:32:34,593  INFO      COMBO [2/9]: C1 5V/3.0A + C2 9V/2.22A + C3 5V/1.5A + A1 5V/1.5A
+2026-12-16 17:32:34,593  INFO        C1 protocol='PD', checking BC...
+2026-12-16 17:32:36,317  INFO        C1 PD OK: 5.128V  PDO=0
+2026-12-16 17:32:36,317  INFO        C2 protocol='PD', checking BC...
+2026-12-16 17:32:39,487  INFO        C2 PD OK: 9.116V  PDO=1
+2026-12-16 17:32:39,487  INFO        C3 protocol='BC1.2', checking BC...
+2026-12-16 17:32:40,487  INFO        C3 BC (5V fixed): 5.000V  PDO=0
+2026-12-16 17:32:40,488  INFO        A1 protocol='BC1.2', checking BC...
+2026-12-16 17:32:41,488  INFO        A1 BC (5V fixed): 5.000V  PDO=0
+2026-12-16 17:32:42,489  INFO        C1 CH1 check #1: 5.130V (expect 2.5~7.5V)
+2026-12-16 17:32:43,590  INFO        C2 CH3 check #1: 9.113V (expect 4.5~13.5V)
+2026-12-16 17:32:44,591  INFO        C3 CH1 check #1: 4.933V (expect 2.5~7.5V)
+2026-12-16 17:32:45,691  INFO        A1 CH3 check #1: 4.936V (expect 2.5~7.5V)
+2026-12-16 17:32:45,691  INFO        Load mode: ramp_up (漸進式)
+2026-12-16 17:32:45,692  INFO        LOAD 25%
+2026-12-16 17:32:45,692  INFO          C1 delta: 0.0000A → +0.7500A = 0.7500A
+2026-12-16 17:32:45,693  INFO          C2 delta: 0.0000A → +0.5550A = 0.5550A
+2026-12-16 17:32:45,693  INFO          C3 delta: 0.0000A → +0.3750A = 0.3750A
+2026-12-16 17:32:45,693  INFO          A1 delta: 0.0000A → +0.3750A = 0.3750A
+2026-12-16 17:32:46,694  INFO        CH1 load_on (25%)
+2026-12-16 17:32:47,794  INFO        CH3 load_on (25%)
+2026-12-16 17:32:48,795  INFO        CH1 load_on (25%)
+2026-12-16 17:32:49,896  INFO        CH3 load_on (25%)
+2026-12-16 17:32:50,900  INFO        Ramp done: 10 steps × 100ms
+2026-12-16 17:32:54,001  INFO        C1 CH1 25%: 5.050V / 0.737A
+2026-12-16 17:32:56,202  INFO        C2 CH3 25%: 9.050V / 0.555A
+2026-12-16 17:32:58,303  INFO        C3 CH1 25%: 4.798V / 0.380A
+2026-12-16 17:33:00,505  INFO        A1 CH3 25%: 4.750V / 0.375A
+2026-12-16 17:33:01,011  INFO        WT310 25%: Pi=15.500W  PF=0.3950
+2026-12-16 17:33:01,011  INFO        Updated current_load_pct to 0.25 for next iteration
+2026-12-16 17:33:01,512  INFO        LOAD 50%
+2026-12-16 17:33:01,512  INFO          C1 delta: 0.7500A → +0.7500A = 1.5000A
+2026-12-16 17:33:01,513  INFO          C2 delta: 0.5550A → +0.5550A = 1.1100A
+2026-12-16 17:33:01,513  INFO          C3 delta: 0.3750A → +0.3750A = 0.7500A
+2026-12-16 17:33:01,513  INFO          A1 delta: 0.3750A → +0.3750A = 0.7500A
+2026-12-16 17:33:06,720  INFO        Ramp done: 10 steps × 100ms
+2026-12-16 17:33:09,821  INFO        C1 CH1 50%: 4.980V / 1.487A
+2026-12-16 17:33:12,022  INFO        C2 CH3 50%: 8.998V / 1.108A
+2026-12-16 17:33:14,124  INFO        C3 CH1 50%: 4.981V / 0.756A
+2026-12-16 17:33:16,324  INFO        A1 CH3 50%: 4.890V / 0.753A
+2026-12-16 17:33:16,844  INFO        WT310 50%: Pi=30.200W  PF=0.4672
+2026-12-16 17:33:16,852  INFO        Updated current_load_pct to 0.5 for next iteration
+2026-12-16 17:33:17,352  INFO        LOAD 75%
+2026-12-16 17:33:17,353  INFO          C1 delta: 1.5000A → +0.7500A = 2.2500A
+2026-12-16 17:33:17,353  INFO          C2 delta: 1.1100A → +0.5550A = 1.6650A
+2026-12-16 17:33:17,353  INFO          C3 delta: 0.7500A → +0.3750A = 1.1250A
+2026-12-16 17:33:17,354  INFO          A1 delta: 0.7500A → +0.3750A = 1.1250A
+2026-12-16 17:33:22,559  INFO        Ramp done: 10 steps × 100ms
+2026-12-16 17:33:25,661  INFO        C1 CH1 75%: 4.907V / 2.235A
+2026-12-16 17:33:27,862  INFO        C2 CH3 75%: 8.947V / 1.663A
+2026-12-16 17:33:29,963  INFO        C3 CH1 75%: 4.986V / 1.131A
+2026-12-16 17:33:32,164  INFO        A1 CH3 75%: 4.850V / 1.132A
+2026-12-16 17:33:32,670  INFO        WT310 75%: Pi=45.110W  PF=0.5233
+2026-12-16 17:33:32,678  INFO        Updated current_load_pct to 0.75 for next iteration
+2026-12-16 17:33:33,178  INFO        LOAD 100%
+2026-12-16 17:33:33,179  INFO          C1 delta: 2.2500A → +0.7500A = 3.0000A
+2026-12-16 17:33:33,179  INFO          C2 delta: 1.6650A → +0.5550A = 2.2200A
+2026-12-16 17:33:33,179  INFO          C3 delta: 1.1250A → +0.3750A = 1.5000A
+2026-12-16 17:33:33,180  INFO          A1 delta: 1.1250A → +0.3750A = 1.5000A
+2026-12-16 17:33:38,385  INFO        Ramp done: 10 steps × 100ms
+2026-12-16 17:33:41,487  INFO        C1 CH1 100%: 4.835V / 2.985A
+2026-12-16 17:33:43,688  INFO        C2 CH3 100%: 8.895V / 2.218A
+2026-12-16 17:33:45,789  INFO        C3 CH1 100%: 4.969V / 1.505A
+2026-12-16 17:33:47,990  INFO        A1 CH3 100%: 4.781V / 1.508A
+2026-12-16 17:33:48,496  INFO        WT310 100%: Pi=60.650W  PF=0.5669
+2026-12-16 17:33:48,496  INFO        Unloading after final 100% load point (ramp_up mode)...
+2026-12-16 17:33:48,504  INFO        Updated current_load_pct to 1.0 for next iteration
+2026-12-16 17:33:50,005  INFO      COMBO [3/9]: C1 5V/3.0A + C2 12V/1.67A + C3 5V/1.5A + A1 5V/1.5A
+2026-12-16 17:33:50,005  INFO        C1 protocol='PD', checking BC...
+2026-12-16 17:33:51,730  INFO        C1 PD OK: 5.145V  PDO=0
+2026-12-16 17:33:51,731  INFO        C2 protocol='PD', checking BC...
+2026-12-16 17:33:53,452  INFO        C2 PD OK: 12.108V  PDO=2
+2026-12-16 17:33:53,452  INFO        C3 protocol='BC1.2', checking BC...
+2026-12-16 17:33:54,453  INFO        C3 BC (5V fixed): 5.000V  PDO=0
+2026-12-16 17:33:54,453  INFO        A1 protocol='BC1.2', checking BC...
+2026-12-16 17:33:55,454  INFO        A1 BC (5V fixed): 5.000V  PDO=0
+2026-12-16 17:33:56,455  INFO        C1 CH1 check #1: 5.128V (expect 2.5~7.5V)
+2026-12-16 17:33:57,555  INFO        C2 CH3 check #1: 12.110V (expect 6.0~18.0V)
+2026-12-16 17:33:58,556  INFO        C3 CH1 check #1: 4.933V (expect 2.5~7.5V)
+2026-12-16 17:33:59,657  INFO        A1 CH3 check #1: 4.936V (expect 2.5~7.5V)
+2026-12-16 17:33:59,657  INFO        Load mode: ramp_up (漸進式)
+2026-12-16 17:33:59,657  INFO        LOAD 25%
+2026-12-16 17:33:59,658  INFO          C1 delta: 0.0000A → +0.7500A = 0.7500A
+2026-12-16 17:33:59,658  INFO          C2 delta: 0.0000A → +0.4175A = 0.4175A
+2026-12-16 17:33:59,658  INFO          C3 delta: 0.0000A → +0.3750A = 0.3750A
+2026-12-16 17:33:59,659  INFO          A1 delta: 0.0000A → +0.3750A = 0.3750A
+2026-12-16 17:34:00,659  INFO        CH1 load_on (25%)
+2026-12-16 17:34:01,760  INFO        CH3 load_on (25%)
+2026-12-16 17:34:02,761  INFO        CH1 load_on (25%)
+2026-12-16 17:34:03,861  INFO        CH3 load_on (25%)
+2026-12-16 17:34:04,865  INFO        Ramp done: 10 steps × 100ms
+2026-12-16 17:34:07,966  INFO        C1 CH1 25%: 5.050V / 0.737A
+2026-12-16 17:34:10,167  INFO        C2 CH3 25%: 12.062V / 0.407A
+2026-12-16 17:34:12,268  INFO        C3 CH1 25%: 4.795V / 0.379A
+2026-12-16 17:34:14,469  INFO        A1 CH3 25%: 4.751V / 0.378A
+2026-12-16 17:34:14,975  INFO        WT310 25%: Pi=15.238W  PF=0.4050
+2026-12-16 17:34:14,979  INFO        Updated current_load_pct to 0.25 for next iteration
+2026-12-16 17:34:15,480  INFO        LOAD 50%
+2026-12-16 17:34:15,481  INFO          C1 delta: 0.7500A → +0.7500A = 1.5000A
+2026-12-16 17:34:15,481  INFO          C2 delta: 0.4175A → +0.4175A = 0.8350A
+2026-12-16 17:34:15,481  INFO          C3 delta: 0.3750A → +0.3750A = 0.7500A
+2026-12-16 17:34:15,481  INFO          A1 delta: 0.3750A → +0.3750A = 0.7500A
+2026-12-16 17:34:20,687  INFO        Ramp done: 10 steps × 100ms
+2026-12-16 17:34:23,789  INFO        C1 CH1 50%: 4.978V / 1.487A
+2026-12-16 17:34:25,990  INFO        C2 CH3 50%: 12.023V / 0.825A
+2026-12-16 17:34:28,091  INFO        C3 CH1 50%: 4.984V / 0.755A
+2026-12-16 17:34:30,292  INFO        A1 CH3 50%: 4.896V / 0.756A
+2026-12-16 17:34:30,798  INFO        WT310 50%: Pi=29.960W  PF=0.4652
+2026-12-16 17:34:30,804  INFO        Updated current_load_pct to 0.5 for next iteration
+2026-12-16 17:34:31,305  INFO        LOAD 75%
+2026-12-16 17:34:31,305  INFO          C1 delta: 1.5000A → +0.7500A = 2.2500A
+2026-12-16 17:34:31,306  INFO          C2 delta: 0.8350A → +0.4175A = 1.2525A
+2026-12-16 17:34:31,306  INFO          C3 delta: 0.7500A → +0.3750A = 1.1250A
+2026-12-16 17:34:31,306  INFO          A1 delta: 0.7500A → +0.3750A = 1.1250A
+2026-12-16 17:34:36,512  INFO        Ramp done: 10 steps × 100ms
+2026-12-16 17:34:39,613  INFO        C1 CH1 75%: 4.907V / 2.235A
+2026-12-16 17:34:41,814  INFO        C2 CH3 75%: 11.980V / 1.243A
+2026-12-16 17:34:43,916  INFO        C3 CH1 75%: 4.990V / 1.130A
+2026-12-16 17:34:46,116  INFO        A1 CH3 75%: 4.857V / 1.132A
+2026-12-16 17:34:46,634  INFO        WT310 75%: Pi=44.940W  PF=0.5275
+2026-12-16 17:34:46,638  INFO        Updated current_load_pct to 0.75 for next iteration
+2026-12-16 17:34:47,139  INFO        LOAD 100%
+2026-12-16 17:34:47,140  INFO          C1 delta: 2.2500A → +0.7500A = 3.0000A
+2026-12-16 17:34:47,140  INFO          C2 delta: 1.2525A → +0.4175A = 1.6700A
+2026-12-16 17:34:47,140  INFO          C3 delta: 1.1250A → +0.3750A = 1.5000A
+2026-12-16 17:34:47,140  INFO          A1 delta: 1.1250A → +0.3750A = 1.5000A
+2026-12-16 17:34:52,346  INFO        Ramp done: 10 steps × 100ms
+2026-12-16 17:34:55,448  INFO        C1 CH1 100%: 4.835V / 2.985A
+2026-12-16 17:34:57,648  INFO        C2 CH3 100%: 11.938V / 1.663A
+2026-12-16 17:34:59,757  INFO        C3 CH1 100%: 4.971V / 1.507A
+2026-12-16 17:35:01,958  INFO        A1 CH3 100%: 4.793V / 1.508A
+2026-12-16 17:35:02,464  INFO        WT310 100%: Pi=60.220W  PF=0.5645
+2026-12-16 17:35:02,464  INFO        Unloading after final 100% load point (ramp_up mode)...
+2026-12-16 17:35:02,469  INFO        Updated current_load_pct to 1.0 for next iteration
+2026-12-16 17:35:03,970  INFO      COMBO [4/9]: C1 9V/2.22A + C2 5V/3.0A + C3 5V/1.5A + A1 5V/1.5A
+2026-12-16 17:35:03,971  INFO        C1 protocol='PD', checking BC...
+2026-12-16 17:35:07,143  INFO        C1 PD OK: 9.135V  PDO=1
+2026-12-16 17:35:07,143  INFO        C2 protocol='PD', checking BC...
+2026-12-16 17:35:08,865  INFO        C2 PD OK: 5.120V  PDO=0
+2026-12-16 17:35:08,865  INFO        C3 protocol='BC1.2', checking BC...
+2026-12-16 17:35:09,865  INFO        C3 BC (5V fixed): 5.000V  PDO=0
+2026-12-16 17:35:09,866  INFO        A1 protocol='BC1.2', checking BC...
+2026-12-16 17:35:10,866  INFO        A1 BC (5V fixed): 5.000V  PDO=0
+2026-12-16 17:35:11,867  INFO        C1 CH1 check #1: 9.137V (expect 4.5~13.5V)
+2026-12-16 17:35:12,968  INFO        C2 CH3 check #1: 5.105V (expect 2.5~7.5V)
+2026-12-16 17:35:13,968  INFO        C3 CH1 check #1: 4.931V (expect 2.5~7.5V)
+2026-12-16 17:35:15,069  INFO        A1 CH3 check #1: 4.933V (expect 2.5~7.5V)
+2026-12-16 17:35:15,069  INFO        Load mode: ramp_up (漸進式)
+2026-12-16 17:35:15,070  INFO        LOAD 25%
+2026-12-16 17:35:15,070  INFO          C1 delta: 0.0000A → +0.5550A = 0.5550A
+2026-12-16 17:35:15,070  INFO          C2 delta: 0.0000A → +0.7500A = 0.7500A
+2026-12-16 17:35:15,071  INFO          C3 delta: 0.0000A → +0.3750A = 0.3750A
+2026-12-16 17:35:15,071  INFO          A1 delta: 0.0000A → +0.3750A = 0.3750A
+2026-12-16 17:35:16,071  INFO        CH1 load_on (25%)
+2026-12-16 17:35:17,172  INFO        CH3 load_on (25%)
+2026-12-16 17:35:18,173  INFO        CH1 load_on (25%)
+2026-12-16 17:35:19,273  INFO        CH3 load_on (25%)
+2026-12-16 17:35:20,278  INFO        Ramp done: 10 steps × 100ms
+2026-12-16 17:35:23,379  INFO        C1 CH1 25%: 9.075V / 0.544A
+2026-12-16 17:35:25,580  INFO        C2 CH3 25%: 5.032V / 0.750A
+2026-12-16 17:35:27,681  INFO        C3 CH1 25%: 4.796V / 0.378A
+2026-12-16 17:35:29,882  INFO        A1 CH3 25%: 4.753V / 0.379A
+2026-12-16 17:35:30,388  INFO        WT310 25%: Pi=15.500W  PF=0.4023
+2026-12-16 17:35:30,396  INFO        Updated current_load_pct to 0.25 for next iteration
+2026-12-16 17:35:30,897  INFO        LOAD 50%
+2026-12-16 17:35:30,898  INFO          C1 delta: 0.5550A → +0.5550A = 1.1100A
+2026-12-16 17:35:30,898  INFO          C2 delta: 0.7500A → +0.7500A = 1.5000A
+2026-12-16 17:35:30,898  INFO          C3 delta: 0.3750A → +0.3750A = 0.7500A
+2026-12-16 17:35:30,898  INFO          A1 delta: 0.3750A → +0.3750A = 0.7500A
+2026-12-16 17:35:36,106  INFO        Ramp done: 10 steps × 100ms
+2026-12-16 17:35:39,207  INFO        C1 CH1 50%: 9.018V / 1.099A
+2026-12-16 17:35:41,408  INFO        C2 CH3 50%: 4.965V / 1.500A
+2026-12-16 17:35:43,510  INFO        C3 CH1 50%: 4.985V / 0.755A
+2026-12-16 17:35:45,710  INFO        A1 CH3 50%: 4.896V / 0.755A
+2026-12-16 17:35:46,247  INFO        WT310 50%: Pi=30.180W  PF=0.4787
+2026-12-16 17:35:46,247  INFO        Updated current_load_pct to 0.5 for next iteration
+2026-12-16 17:35:46,757  INFO        LOAD 75%
+2026-12-16 17:35:46,765  INFO          C1 delta: 1.1100A → +0.5550A = 1.6650A
+2026-12-16 17:35:46,766  INFO          C2 delta: 1.5000A → +0.7500A = 2.2500A
+2026-12-16 17:35:46,766  INFO          C3 delta: 0.7500A → +0.3750A = 1.1250A
+2026-12-16 17:35:46,766  INFO          A1 delta: 0.7500A → +0.3750A = 1.1250A
+2026-12-16 17:35:51,973  INFO        Ramp done: 10 steps × 100ms
+2026-12-16 17:35:55,074  INFO        C1 CH1 75%: 8.960V / 1.652A
+2026-12-16 17:35:57,275  INFO        C2 CH3 75%: 4.897V / 2.248A
+2026-12-16 17:35:59,376  INFO        C3 CH1 75%: 4.989V / 1.131A
+2026-12-16 17:36:01,577  INFO        A1 CH3 75%: 4.862V / 1.133A
+2026-12-16 17:36:02,083  INFO        WT310 75%: Pi=45.080W  PF=0.5321
+2026-12-16 17:36:02,084  INFO        Updated current_load_pct to 0.75 for next iteration
+2026-12-16 17:36:02,599  INFO        LOAD 100%
+2026-12-16 17:36:02,600  INFO          C1 delta: 1.6650A → +0.5550A = 2.2200A
+2026-12-16 17:36:02,600  INFO          C2 delta: 2.2500A → +0.7500A = 3.0000A
+2026-12-16 17:36:02,600  INFO          C3 delta: 1.1250A → +0.3750A = 1.5000A
+2026-12-16 17:36:02,600  INFO          A1 delta: 1.1250A → +0.3750A = 1.5000A
+2026-12-16 17:36:07,807  INFO        Ramp done: 10 steps × 100ms
+2026-12-16 17:36:10,908  INFO        C1 CH1 100%: 8.905V / 2.205A
+2026-12-16 17:36:13,109  INFO        C2 CH3 100%: 4.832V / 2.994A
+2026-12-16 17:36:15,210  INFO        C3 CH1 100%: 4.970V / 1.504A
+2026-12-16 17:36:17,411  INFO        A1 CH3 100%: 4.795V / 1.509A
+2026-12-16 17:36:17,917  INFO        WT310 100%: Pi=60.640W  PF=0.5626
+2026-12-16 17:36:17,918  INFO        Unloading after final 100% load point (ramp_up mode)...
+2026-12-16 17:36:17,925  INFO        Updated current_load_pct to 1.0 for next iteration
+2026-12-16 17:36:19,426  INFO      COMBO [5/9]: C1 9V/2.22A + C2 9V/2.22A + C3 5V/1.5A + A1 5V/1.5A
+2026-12-16 17:36:19,426  INFO        C1 protocol='PD', checking BC...
+2026-12-16 17:36:21,701  INFO        C1 PD OK: 9.140V  PDO=1
+2026-12-16 17:36:21,701  INFO        C2 protocol='PD', checking BC...
+2026-12-16 17:36:23,421  INFO        C2 PD OK: 9.102V  PDO=1
+2026-12-16 17:36:23,421  INFO        C3 protocol='BC1.2', checking BC...
+2026-12-16 17:36:24,421  INFO        C3 BC (5V fixed): 5.000V  PDO=0
+2026-12-16 17:36:24,422  INFO        A1 protocol='BC1.2', checking BC...
+2026-12-16 17:36:25,422  INFO        A1 BC (5V fixed): 5.000V  PDO=0
+2026-12-16 17:36:26,423  INFO        C1 CH1 check #1: 9.137V (expect 4.5~13.5V)
+2026-12-16 17:36:27,524  INFO        C2 CH3 check #1: 9.113V (expect 4.5~13.5V)
+2026-12-16 17:36:28,524  INFO        C3 CH1 check #1: 4.931V (expect 2.5~7.5V)
+2026-12-16 17:36:29,625  INFO        A1 CH3 check #1: 4.933V (expect 2.5~7.5V)
+2026-12-16 17:36:29,625  INFO        Load mode: ramp_up (漸進式)
+2026-12-16 17:36:29,625  INFO        LOAD 25%
+2026-12-16 17:36:29,626  INFO          C1 delta: 0.0000A → +0.5550A = 0.5550A
+2026-12-16 17:36:29,626  INFO          C2 delta: 0.0000A → +0.5550A = 0.5550A
+2026-12-16 17:36:29,626  INFO          C3 delta: 0.0000A → +0.3750A = 0.3750A
+2026-12-16 17:36:29,627  INFO          A1 delta: 0.0000A → +0.3750A = 0.3750A
+2026-12-16 17:36:30,627  INFO        CH1 load_on (25%)
+2026-12-16 17:36:31,728  INFO        CH3 load_on (25%)
+2026-12-16 17:36:32,729  INFO        CH1 load_on (25%)
+2026-12-16 17:36:33,829  INFO        CH3 load_on (25%)
+2026-12-16 17:36:34,833  INFO        Ramp done: 10 steps × 100ms
+2026-12-16 17:36:37,934  INFO        C1 CH1 25%: 9.075V / 0.542A
+2026-12-16 17:36:40,135  INFO        C2 CH3 25%: 9.050V / 0.557A
+2026-12-16 17:36:42,236  INFO        C3 CH1 25%: 4.796V / 0.378A
+2026-12-16 17:36:44,437  INFO        A1 CH3 25%: 4.755V / 0.379A
+2026-12-16 17:36:44,949  INFO        WT310 25%: Pi=16.930W  PF=0.4067
+2026-12-16 17:36:44,954  INFO        Updated current_load_pct to 0.25 for next iteration
+2026-12-16 17:36:45,455  INFO        LOAD 50%
+2026-12-16 17:36:45,456  INFO          C1 delta: 0.5550A → +0.5550A = 1.1100A
+2026-12-16 17:36:45,456  INFO          C2 delta: 0.5550A → +0.5550A = 1.1100A
+2026-12-16 17:36:45,456  INFO          C3 delta: 0.3750A → +0.3750A = 0.7500A
+2026-12-16 17:36:45,456  INFO          A1 delta: 0.3750A → +0.3750A = 0.7500A
+2026-12-16 17:36:50,661  INFO        Ramp done: 10 steps × 100ms
+2026-12-16 17:36:53,763  INFO        C1 CH1 50%: 9.018V / 1.097A
+2026-12-16 17:36:55,963  INFO        C2 CH3 50%: 9.000V / 1.108A
+2026-12-16 17:36:58,065  INFO        C3 CH1 50%: 4.985V / 0.754A
+2026-12-16 17:37:00,265  INFO        A1 CH3 50%: 4.902V / 0.754A
+2026-12-16 17:37:00,771  INFO        WT310 50%: Pi=33.000W  PF=0.4898
+2026-12-16 17:37:00,779  INFO        Updated current_load_pct to 0.5 for next iteration
+2026-12-16 17:37:01,280  INFO        LOAD 75%
+2026-12-16 17:37:01,280  INFO          C1 delta: 1.1100A → +0.5550A = 1.6650A
+2026-12-16 17:37:01,280  INFO          C2 delta: 1.1100A → +0.5550A = 1.6650A
+2026-12-16 17:37:01,281  INFO          C3 delta: 0.7500A → +0.3750A = 1.1250A
+2026-12-16 17:37:01,281  INFO          A1 delta: 0.7500A → +0.3750A = 1.1250A
+2026-12-16 17:37:06,486  INFO        Ramp done: 10 steps × 100ms
+2026-12-16 17:37:09,587  INFO        C1 CH1 75%: 8.963V / 1.652A
+2026-12-16 17:37:11,788  INFO        C2 CH3 75%: 8.947V / 1.663A
+2026-12-16 17:37:13,889  INFO        C3 CH1 75%: 4.991V / 1.132A
+2026-12-16 17:37:16,090  INFO        A1 CH3 75%: 4.871V / 1.131A
+2026-12-16 17:37:16,596  INFO        WT310 75%: Pi=48.980W  PF=0.5413
+2026-12-16 17:37:16,602  INFO        Updated current_load_pct to 0.75 for next iteration
+2026-12-16 17:37:17,103  INFO        LOAD 100%
+2026-12-16 17:37:17,104  INFO          C1 delta: 1.6650A → +0.5550A = 2.2200A
+2026-12-16 17:37:17,104  INFO          C2 delta: 1.6650A → +0.5550A = 2.2200A
+2026-12-16 17:37:17,104  INFO          C3 delta: 1.1250A → +0.3750A = 1.5000A
+2026-12-16 17:37:17,104  INFO          A1 delta: 1.1250A → +0.3750A = 1.5000A
+2026-12-16 17:37:22,310  INFO        Ramp done: 10 steps × 100ms
+2026-12-16 17:37:25,411  INFO        C1 CH1 100%: 8.908V / 2.205A
+2026-12-16 17:37:27,612  INFO        C2 CH3 100%: 8.898V / 2.216A
+2026-12-16 17:37:29,713  INFO        C3 CH1 100%: 4.971V / 1.505A
+2026-12-16 17:37:31,914  INFO        A1 CH3 100%: 4.808V / 1.507A
+2026-12-16 17:37:32,420  INFO        WT310 100%: Pi=65.540W  PF=0.5726
+2026-12-16 17:37:32,420  INFO        Unloading after final 100% load point (ramp_up mode)...
+2026-12-16 17:37:32,425  INFO        Updated current_load_pct to 1.0 for next iteration
+2026-12-16 17:37:33,926  INFO      COMBO [6/9]: C1 9V/2.22A + C2 12V/1.67A + C3 5V/1.5A + A1 5V/1.5A
+2026-12-16 17:37:33,926  INFO        C1 protocol='PD', checking BC...
+2026-12-16 17:37:37,099  INFO        C1 PD OK: 9.132V  PDO=1
+2026-12-16 17:37:37,100  INFO        C2 protocol='PD', checking BC...
+2026-12-16 17:37:38,820  INFO        C2 PD OK: 12.109V  PDO=2
+2026-12-16 17:37:38,820  INFO        C3 protocol='BC1.2', checking BC...
+2026-12-16 17:37:39,821  INFO        C3 BC (5V fixed): 5.000V  PDO=0
+2026-12-16 17:37:39,821  INFO        A1 protocol='BC1.2', checking BC...
+2026-12-16 17:37:40,822  INFO        A1 BC (5V fixed): 5.000V  PDO=0
+2026-12-16 17:37:41,823  INFO        C1 CH1 check #1: 9.133V (expect 4.5~13.5V)
+2026-12-16 17:37:42,923  INFO        C2 CH3 check #1: 12.115V (expect 6.0~18.0V)
+2026-12-16 17:37:43,924  INFO        C3 CH1 check #1: 4.931V (expect 2.5~7.5V)
+2026-12-16 17:37:45,024  INFO        A1 CH3 check #1: 4.935V (expect 2.5~7.5V)
+2026-12-16 17:37:45,025  INFO        Load mode: ramp_up (漸進式)
+2026-12-16 17:37:45,025  INFO        LOAD 25%
+2026-12-16 17:37:45,025  INFO          C1 delta: 0.0000A → +0.5550A = 0.5550A
+2026-12-16 17:37:45,026  INFO          C2 delta: 0.0000A → +0.4175A = 0.4175A
+2026-12-16 17:37:45,026  INFO          C3 delta: 0.0000A → +0.3750A = 0.3750A
+2026-12-16 17:37:45,026  INFO          A1 delta: 0.0000A → +0.3750A = 0.3750A
+2026-12-16 17:37:46,027  INFO        CH1 load_on (25%)
+2026-12-16 17:37:47,127  INFO        CH3 load_on (25%)
+2026-12-16 17:37:48,128  INFO        CH1 load_on (25%)
+2026-12-16 17:37:49,228  INFO        CH3 load_on (25%)
+2026-12-16 17:37:50,232  INFO        Ramp done: 10 steps × 100ms
+2026-12-16 17:37:53,334  INFO        C1 CH1 25%: 9.072V / 0.542A
+2026-12-16 17:37:55,535  INFO        C2 CH3 25%: 12.062V / 0.407A
+2026-12-16 17:37:57,636  INFO        C3 CH1 25%: 4.794V / 0.377A
+2026-12-16 17:37:59,837  INFO        A1 CH3 25%: 4.756V / 0.377A
+2026-12-16 17:38:00,342  INFO        WT310 25%: Pi=16.680W  PF=0.4120
+2026-12-16 17:38:00,345  INFO        Updated current_load_pct to 0.25 for next iteration
+2026-12-16 17:38:00,856  INFO        LOAD 50%
+2026-12-16 17:38:00,856  INFO          C1 delta: 0.5550A → +0.5550A = 1.1100A
+2026-12-16 17:38:00,856  INFO          C2 delta: 0.4175A → +0.4175A = 0.8350A
+2026-12-16 17:38:00,857  INFO          C3 delta: 0.3750A → +0.3750A = 0.7500A
+2026-12-16 17:38:00,857  INFO          A1 delta: 0.3750A → +0.3750A = 0.7500A
+2026-12-16 17:38:06,062  INFO        Ramp done: 10 steps × 100ms
+2026-12-16 17:38:09,163  INFO        C1 CH1 50%: 9.020V / 1.097A
+2026-12-16 17:38:11,364  INFO        C2 CH3 50%: 12.020V / 0.825A
+2026-12-16 17:38:13,473  INFO        C3 CH1 50%: 4.989V / 0.752A
+2026-12-16 17:38:15,674  INFO        A1 CH3 50%: 4.907V / 0.753A
+2026-12-16 17:38:16,180  INFO        WT310 50%: Pi=32.680W  PF=0.4893
+2026-12-16 17:38:16,188  INFO        Updated current_load_pct to 0.5 for next iteration
+2026-12-16 17:38:16,688  INFO        LOAD 75%
+2026-12-16 17:38:16,689  INFO          C1 delta: 1.1100A → +0.5550A = 1.6650A
+2026-12-16 17:38:16,689  INFO          C2 delta: 0.8350A → +0.4175A = 1.2525A
+2026-12-16 17:38:16,690  INFO          C3 delta: 0.7500A → +0.3750A = 1.1250A
+2026-12-16 17:38:16,690  INFO          A1 delta: 0.7500A → +0.3750A = 1.1250A
+2026-12-16 17:38:21,895  INFO        Ramp done: 10 steps × 100ms
+2026-12-16 17:38:24,996  INFO        C1 CH1 75%: 8.965V / 1.652A
+2026-12-16 17:38:27,197  INFO        C2 CH3 75%: 11.980V / 1.243A
+2026-12-16 17:38:29,298  INFO        C3 CH1 75%: 4.992V / 1.131A
+2026-12-16 17:38:31,499  INFO        A1 CH3 75%: 4.876V / 1.133A
+2026-12-16 17:38:32,005  INFO        WT310 75%: Pi=48.760W  PF=0.5380
+2026-12-16 17:38:32,006  INFO        Updated current_load_pct to 0.75 for next iteration
+2026-12-16 17:38:32,511  INFO        LOAD 100%
+2026-12-16 17:38:32,511  INFO          C1 delta: 1.6650A → +0.5550A = 2.2200A
+2026-12-16 17:38:32,512  INFO          C2 delta: 1.2525A → +0.4175A = 1.6700A
+2026-12-16 17:38:32,512  INFO          C3 delta: 1.1250A → +0.3750A = 1.5000A
+2026-12-16 17:38:32,512  INFO          A1 delta: 1.1250A → +0.3750A = 1.5000A
+2026-12-16 17:38:37,718  INFO        Ramp done: 10 steps × 100ms
+2026-12-16 17:38:40,819  INFO        C1 CH1 100%: 8.912V / 2.207A
+2026-12-16 17:38:43,020  INFO        C2 CH3 100%: 11.938V / 1.665A
+2026-12-16 17:38:45,121  INFO        C3 CH1 100%: 4.974V / 1.505A
+2026-12-16 17:38:47,322  INFO        A1 CH3 100%: 4.810V / 1.506A
+2026-12-16 17:38:47,859  INFO        WT310 100%: Pi=65.170W  PF=0.5698
+2026-12-16 17:38:47,860  INFO        Unloading after final 100% load point (ramp_up mode)...
+2026-12-16 17:38:47,864  INFO        Updated current_load_pct to 1.0 for next iteration
+2026-12-16 17:38:49,365  INFO      COMBO [7/9]: C1 12V/1.67A + C2 5V/3.0A + C3 5V/1.5A + A1 5V/1.5A
+2026-12-16 17:38:49,365  INFO        C1 protocol='PD', checking BC...
+2026-12-16 17:38:51,139  INFO        C1 PD OK: 12.144V  PDO=2
+2026-12-16 17:38:51,139  INFO        C2 protocol='PD', checking BC...
+2026-12-16 17:38:54,258  INFO        C2 PD OK: 5.106V  PDO=0
+2026-12-16 17:38:54,259  INFO        C3 protocol='BC1.2', checking BC...
+2026-12-16 17:38:55,260  INFO        C3 BC (5V fixed): 5.000V  PDO=0
+2026-12-16 17:38:55,260  INFO        A1 protocol='BC1.2', checking BC...
+2026-12-16 17:38:56,261  INFO        A1 BC (5V fixed): 5.000V  PDO=0
+2026-12-16 17:38:57,262  INFO        C1 CH1 check #1: 12.137V (expect 6.0~18.0V)
+2026-12-16 17:38:58,362  INFO        C2 CH3 check #1: 5.105V (expect 2.5~7.5V)
+2026-12-16 17:38:59,363  INFO        C3 CH1 check #1: 4.934V (expect 2.5~7.5V)
+2026-12-16 17:39:00,463  INFO        A1 CH3 check #1: 4.935V (expect 2.5~7.5V)
+2026-12-16 17:39:00,464  INFO        Load mode: ramp_up (漸進式)
+2026-12-16 17:39:00,464  INFO        LOAD 25%
+2026-12-16 17:39:00,464  INFO          C1 delta: 0.0000A → +0.4175A = 0.4175A
+2026-12-16 17:39:00,465  INFO          C2 delta: 0.0000A → +0.7500A = 0.7500A
+2026-12-16 17:39:00,465  INFO          C3 delta: 0.0000A → +0.3750A = 0.3750A
+2026-12-16 17:39:00,465  INFO          A1 delta: 0.0000A → +0.3750A = 0.3750A
+2026-12-16 17:39:01,466  INFO        CH1 load_on (25%)
+2026-12-16 17:39:02,566  INFO        CH3 load_on (25%)
+2026-12-16 17:39:03,567  INFO        CH1 load_on (25%)
+2026-12-16 17:39:04,668  INFO        CH3 load_on (25%)
+2026-12-16 17:39:05,673  INFO        Ramp done: 10 steps × 100ms
+2026-12-16 17:39:08,775  INFO        C1 CH1 25%: 12.088V / 0.392A
+2026-12-16 17:39:10,975  INFO        C2 CH3 25%: 5.030V / 0.750A
+2026-12-16 17:39:13,077  INFO        C3 CH1 25%: 4.795V / 0.378A
+2026-12-16 17:39:15,277  INFO        A1 CH3 25%: 4.756V / 0.378A
+2026-12-16 17:39:15,784  INFO        WT310 25%: Pi=15.280W  PF=0.4022
+2026-12-16 17:39:15,793  INFO        Updated current_load_pct to 0.25 for next iteration
+2026-12-16 17:39:16,294  INFO        LOAD 50%
+2026-12-16 17:39:16,294  INFO          C1 delta: 0.4175A → +0.4175A = 0.8350A
+2026-12-16 17:39:16,294  INFO          C2 delta: 0.7500A → +0.7500A = 1.5000A
+2026-12-16 17:39:16,295  INFO          C3 delta: 0.3750A → +0.3750A = 0.7500A
+2026-12-16 17:39:16,295  INFO          A1 delta: 0.3750A → +0.3750A = 0.7500A
+2026-12-16 17:39:21,502  INFO        Ramp done: 10 steps × 100ms
+2026-12-16 17:39:24,603  INFO        C1 CH1 50%: 12.045V / 0.812A
+2026-12-16 17:39:26,804  INFO        C2 CH3 50%: 4.965V / 1.498A
+2026-12-16 17:39:28,905  INFO        C3 CH1 50%: 4.986V / 0.755A
+2026-12-16 17:39:31,106  INFO        A1 CH3 50%: 4.906V / 0.754A
+2026-12-16 17:39:31,612  INFO        WT310 50%: Pi=29.980W  PF=0.4794
+2026-12-16 17:39:31,617  INFO        Updated current_load_pct to 0.5 for next iteration
+2026-12-16 17:39:32,119  INFO        LOAD 75%
+2026-12-16 17:39:32,119  INFO          C1 delta: 0.8350A → +0.4175A = 1.2525A
+2026-12-16 17:39:32,120  INFO          C2 delta: 1.5000A → +0.7500A = 2.2500A
+2026-12-16 17:39:32,120  INFO          C3 delta: 0.7500A → +0.3750A = 1.1250A
+2026-12-16 17:39:32,120  INFO          A1 delta: 0.7500A → +0.3750A = 1.1250A
+2026-12-16 17:39:37,327  INFO        Ramp done: 10 steps × 100ms
+2026-12-16 17:39:40,438  INFO        C1 CH1 75%: 12.000V / 1.232A
+2026-12-16 17:39:42,639  INFO        C2 CH3 75%: 4.900V / 2.248A
+2026-12-16 17:39:44,740  INFO        C3 CH1 75%: 4.995V / 1.130A
+2026-12-16 17:39:46,941  INFO        A1 CH3 75%: 4.876V / 1.133A
+2026-12-16 17:39:47,447  INFO        WT310 75%: Pi=44.810W  PF=0.5247
+2026-12-16 17:39:47,448  INFO        Updated current_load_pct to 0.75 for next iteration
+2026-12-16 17:39:47,948  INFO        LOAD 100%
+2026-12-16 17:39:47,949  INFO          C1 delta: 1.2525A → +0.4175A = 1.6700A
+2026-12-16 17:39:47,949  INFO          C2 delta: 2.2500A → +0.7500A = 3.0000A
+2026-12-16 17:39:47,950  INFO          C3 delta: 1.1250A → +0.3750A = 1.5000A
+2026-12-16 17:39:47,950  INFO          A1 delta: 1.1250A → +0.3750A = 1.5000A
+2026-12-16 17:39:53,157  INFO        Ramp done: 10 steps × 100ms
+2026-12-16 17:39:56,258  INFO        C1 CH1 100%: 11.955V / 1.650A
+2026-12-16 17:39:58,459  INFO        C2 CH3 100%: 4.832V / 2.996A
+2026-12-16 17:40:00,560  INFO        C3 CH1 100%: 4.970V / 1.504A
+2026-12-16 17:40:02,761  INFO        A1 CH3 100%: 4.808V / 1.507A
+2026-12-16 17:40:03,267  INFO        WT310 100%: Pi=60.150W  PF=0.5629
+2026-12-16 17:40:03,268  INFO        Unloading after final 100% load point (ramp_up mode)...
+2026-12-16 17:40:03,270  INFO        Updated current_load_pct to 1.0 for next iteration
+2026-12-16 17:40:04,785  INFO      COMBO [8/9]: C1 12V/1.67A + C2 9V/2.22A + C3 5V/1.5A + A1 5V/1.5A
+2026-12-16 17:40:04,785  INFO        C1 protocol='PD', checking BC...
+2026-12-16 17:40:06,517  INFO        C1 PD OK: 12.134V  PDO=2
+2026-12-16 17:40:06,517  INFO        C2 protocol='PD', checking BC...
+2026-12-16 17:40:08,236  INFO        C2 PD OK: 9.108V  PDO=1
+2026-12-16 17:40:08,237  INFO        C3 protocol='BC1.2', checking BC...
+2026-12-16 17:40:09,237  INFO        C3 BC (5V fixed): 5.000V  PDO=0
+2026-12-16 17:40:09,237  INFO        A1 protocol='BC1.2', checking BC...
+2026-12-16 17:40:10,238  INFO        A1 BC (5V fixed): 5.000V  PDO=0
+2026-12-16 17:40:11,239  INFO        C1 CH1 check #1: 12.135V (expect 6.0~18.0V)
+2026-12-16 17:40:12,339  INFO        C2 CH3 check #1: 9.113V (expect 4.5~13.5V)
+2026-12-16 17:40:13,340  INFO        C3 CH1 check #1: 4.929V (expect 2.5~7.5V)
+2026-12-16 17:40:14,440  INFO        A1 CH3 check #1: 4.934V (expect 2.5~7.5V)
+2026-12-16 17:40:14,441  INFO        Load mode: ramp_up (漸進式)
+2026-12-16 17:40:14,441  INFO        LOAD 25%
+2026-12-16 17:40:14,441  INFO          C1 delta: 0.0000A → +0.4175A = 0.4175A
+2026-12-16 17:40:14,442  INFO          C2 delta: 0.0000A → +0.5550A = 0.5550A
+2026-12-16 17:40:14,442  INFO          C3 delta: 0.0000A → +0.3750A = 0.3750A
+2026-12-16 17:40:14,442  INFO          A1 delta: 0.0000A → +0.3750A = 0.3750A
+2026-12-16 17:40:15,443  INFO        CH1 load_on (25%)
+2026-12-16 17:40:16,545  INFO        CH3 load_on (25%)
+2026-12-16 17:40:17,553  INFO        CH1 load_on (25%)
+2026-12-16 17:40:18,654  INFO        CH3 load_on (25%)
+2026-12-16 17:40:19,659  INFO        Ramp done: 10 steps × 100ms
+2026-12-16 17:40:22,760  INFO        C1 CH1 25%: 12.085V / 0.394A
+2026-12-16 17:40:24,961  INFO        C2 CH3 25%: 9.050V / 0.555A
+2026-12-16 17:40:27,062  INFO        C3 CH1 25%: 4.795V / 0.379A
+2026-12-16 17:40:29,263  INFO        A1 CH3 25%: 4.758V / 0.376A
+2026-12-16 17:40:29,804  INFO        WT310 25%: Pi=16.670W  PF=0.4111
+2026-12-16 17:40:29,807  INFO        Updated current_load_pct to 0.25 for next iteration
+2026-12-16 17:40:30,318  INFO        LOAD 50%
+2026-12-16 17:40:30,319  INFO          C1 delta: 0.4175A → +0.4175A = 0.8350A
+2026-12-16 17:40:30,319  INFO          C2 delta: 0.5550A → +0.5550A = 1.1100A
+2026-12-16 17:40:30,319  INFO          C3 delta: 0.3750A → +0.3750A = 0.7500A
+2026-12-16 17:40:30,320  INFO          A1 delta: 0.3750A → +0.3750A = 0.7500A
+2026-12-16 17:40:35,526  INFO        Ramp done: 10 steps × 100ms
+2026-12-16 17:40:38,628  INFO        C1 CH1 50%: 12.045V / 0.812A
+2026-12-16 17:40:40,829  INFO        C2 CH3 50%: 8.998V / 1.110A
+2026-12-16 17:40:42,930  INFO        C3 CH1 50%: 4.990V / 0.755A
+2026-12-16 17:40:45,131  INFO        A1 CH3 50%: 4.909V / 0.754A
+2026-12-16 17:40:45,637  INFO        WT310 50%: Pi=32.790W  PF=0.4876
+2026-12-16 17:40:45,644  INFO        Updated current_load_pct to 0.5 for next iteration
+2026-12-16 17:40:46,145  INFO        LOAD 75%
+2026-12-16 17:40:46,145  INFO          C1 delta: 0.8350A → +0.4175A = 1.2525A
+2026-12-16 17:40:46,145  INFO          C2 delta: 1.1100A → +0.5550A = 1.6650A
+2026-12-16 17:40:46,146  INFO          C3 delta: 0.7500A → +0.3750A = 1.1250A
+2026-12-16 17:40:46,146  INFO          A1 delta: 0.7500A → +0.3750A = 1.1250A
+2026-12-16 17:40:51,352  INFO        Ramp done: 10 steps × 100ms
+2026-12-16 17:40:54,454  INFO        C1 CH1 75%: 12.000V / 1.230A
+2026-12-16 17:40:56,655  INFO        C2 CH3 75%: 8.947V / 1.663A
+2026-12-16 17:40:58,756  INFO        C3 CH1 75%: 4.995V / 1.130A
+2026-12-16 17:41:00,957  INFO        A1 CH3 75%: 4.885V / 1.133A
+2026-12-16 17:41:01,463  INFO        WT310 75%: Pi=48.740W  PF=0.5367
+2026-12-16 17:41:01,470  INFO        Updated current_load_pct to 0.75 for next iteration
+2026-12-16 17:41:01,971  INFO        LOAD 100%
+2026-12-16 17:41:01,972  INFO          C1 delta: 1.2525A → +0.4175A = 1.6700A
+2026-12-16 17:41:01,972  INFO          C2 delta: 1.6650A → +0.5550A = 2.2200A
+2026-12-16 17:41:01,973  INFO          C3 delta: 1.1250A → +0.3750A = 1.5000A
+2026-12-16 17:41:01,973  INFO          A1 delta: 1.1250A → +0.3750A = 1.5000A
+2026-12-16 17:41:07,181  INFO        Ramp done: 10 steps × 100ms
+2026-12-16 17:41:10,283  INFO        C1 CH1 100%: 11.955V / 1.652A
+2026-12-16 17:41:12,484  INFO        C2 CH3 100%: 8.898V / 2.216A
+2026-12-16 17:41:14,585  INFO        C3 CH1 100%: 4.974V / 1.506A
+2026-12-16 17:41:16,786  INFO        A1 CH3 100%: 4.811V / 1.507A
+2026-12-16 17:41:17,292  INFO        WT310 100%: Pi=65.100W  PF=0.5693
+2026-12-16 17:41:17,292  INFO        Unloading after final 100% load point (ramp_up mode)...
+2026-12-16 17:41:17,305  INFO        Updated current_load_pct to 1.0 for next iteration
+2026-12-16 17:41:18,806  INFO      COMBO [9/9]: C1 12V/1.67A + C2 12V/1.67A + C3 5V/1.5A + A1 5V/1.5A
+2026-12-16 17:41:18,806  INFO        C1 protocol='PD', checking BC...
+2026-12-16 17:41:21,927  INFO        C1 PD OK: 12.137V  PDO=2
+2026-12-16 17:41:21,927  INFO        C2 protocol='PD', checking BC...
+2026-12-16 17:41:23,648  INFO        C2 PD OK: 12.106V  PDO=2
+2026-12-16 17:41:23,649  INFO        C3 protocol='BC1.2', checking BC...
+2026-12-16 17:41:24,649  INFO        C3 BC (5V fixed): 5.000V  PDO=0
+2026-12-16 17:41:24,649  INFO        A1 protocol='BC1.2', checking BC...
+2026-12-16 17:41:25,650  INFO        A1 BC (5V fixed): 5.000V  PDO=0
+2026-12-16 17:41:26,651  INFO        C1 CH1 check #1: 12.137V (expect 6.0~18.0V)
+2026-12-16 17:41:27,752  INFO        C2 CH3 check #1: 12.115V (expect 6.0~18.0V)
+2026-12-16 17:41:28,753  INFO        C3 CH1 check #1: 4.931V (expect 2.5~7.5V)
+2026-12-16 17:41:29,853  INFO        A1 CH3 check #1: 4.931V (expect 2.5~7.5V)
+2026-12-16 17:41:29,854  INFO        Load mode: ramp_up (漸進式)
+2026-12-16 17:41:29,854  INFO        LOAD 25%
+2026-12-16 17:41:29,855  INFO          C1 delta: 0.0000A → +0.4175A = 0.4175A
+2026-12-16 17:41:29,855  INFO          C2 delta: 0.0000A → +0.4175A = 0.4175A
+2026-12-16 17:41:29,855  INFO          C3 delta: 0.0000A → +0.3750A = 0.3750A
+2026-12-16 17:41:29,856  INFO          A1 delta: 0.0000A → +0.3750A = 0.3750A
+2026-12-16 17:41:30,857  INFO        CH1 load_on (25%)
+2026-12-16 17:41:31,957  INFO        CH3 load_on (25%)
+2026-12-16 17:41:32,958  INFO        CH1 load_on (25%)
+2026-12-16 17:41:34,059  INFO        CH3 load_on (25%)
+2026-12-16 17:41:35,063  INFO        Ramp done: 10 steps × 100ms
+2026-12-16 17:41:38,165  INFO        C1 CH1 25%: 12.092V / 0.392A
+2026-12-16 17:41:40,366  INFO        C2 CH3 25%: 12.060V / 0.405A
+2026-12-16 17:41:42,467  INFO        C3 CH1 25%: 4.794V / 0.378A
+2026-12-16 17:41:44,668  INFO        A1 CH3 25%: 4.756V / 0.378A
+2026-12-16 17:41:45,174  INFO        WT310 25%: Pi=16.440W  PF=0.4085
+2026-12-16 17:41:45,180  INFO        Updated current_load_pct to 0.25 for next iteration
+2026-12-16 17:41:45,681  INFO        LOAD 50%
+2026-12-16 17:41:45,682  INFO          C1 delta: 0.4175A → +0.4175A = 0.8350A
+2026-12-16 17:41:45,682  INFO          C2 delta: 0.4175A → +0.4175A = 0.8350A
+2026-12-16 17:41:45,682  INFO          C3 delta: 0.3750A → +0.3750A = 0.7500A
+2026-12-16 17:41:45,683  INFO          A1 delta: 0.3750A → +0.3750A = 0.7500A
+2026-12-16 17:41:50,889  INFO        Ramp done: 10 steps × 100ms
+2026-12-16 17:41:53,990  INFO        C1 CH1 50%: 12.045V / 0.812A
+2026-12-16 17:41:56,191  INFO        C2 CH3 50%: 12.023V / 0.825A
+2026-12-16 17:41:58,293  INFO        C3 CH1 50%: 4.989V / 0.755A
+2026-12-16 17:42:00,494  INFO        A1 CH3 50%: 4.914V / 0.754A
+2026-12-16 17:42:01,008  INFO        WT310 50%: Pi=32.510W  PF=0.4715
+2026-12-16 17:42:01,015  INFO        Updated current_load_pct to 0.5 for next iteration
+2026-12-16 17:42:01,516  INFO        LOAD 75%
+2026-12-16 17:42:01,517  INFO          C1 delta: 0.8350A → +0.4175A = 1.2525A
+2026-12-16 17:42:01,525  INFO          C2 delta: 0.8350A → +0.4175A = 1.2525A
+2026-12-16 17:42:01,525  INFO          C3 delta: 0.7500A → +0.3750A = 1.1250A
+2026-12-16 17:42:01,526  INFO          A1 delta: 0.7500A → +0.3750A = 1.1250A
+2026-12-16 17:42:06,732  INFO        Ramp done: 10 steps × 100ms
+2026-12-16 17:42:09,834  INFO        C1 CH1 75%: 12.002V / 1.232A
+2026-12-16 17:42:12,035  INFO        C2 CH3 75%: 11.982V / 1.245A
+2026-12-16 17:42:14,136  INFO        C3 CH1 75%: 4.996V / 1.130A
+2026-12-16 17:42:16,337  INFO        A1 CH3 75%: 4.890V / 1.130A
+2026-12-16 17:42:16,843  INFO        WT310 75%: Pi=48.530W  PF=0.5305
+2026-12-16 17:42:16,843  INFO        Updated current_load_pct to 0.75 for next iteration
+2026-12-16 17:42:17,344  INFO        LOAD 100%
+2026-12-16 17:42:17,344  INFO          C1 delta: 1.2525A → +0.4175A = 1.6700A
+2026-12-16 17:42:17,345  INFO          C2 delta: 1.2525A → +0.4175A = 1.6700A
+2026-12-16 17:42:17,345  INFO          C3 delta: 1.1250A → +0.3750A = 1.5000A
+2026-12-16 17:42:17,345  INFO          A1 delta: 1.1250A → +0.3750A = 1.5000A
+2026-12-16 17:42:22,550  INFO        Ramp done: 10 steps × 100ms
+2026-12-16 17:42:25,652  INFO        C1 CH1 100%: 11.960V / 1.652A
+2026-12-16 17:42:27,853  INFO        C2 CH3 100%: 11.940V / 1.663A
+2026-12-16 17:42:29,954  INFO        C3 CH1 100%: 4.973V / 1.504A
+2026-12-16 17:42:32,155  INFO        A1 CH3 100%: 4.821V / 1.507A
+2026-12-16 17:42:32,661  INFO        WT310 100%: Pi=64.690W  PF=0.5694
+2026-12-16 17:42:32,661  INFO        Unloading after final 100% load point (ramp_up mode)...
+2026-12-16 17:42:32,669  INFO        Updated current_load_pct to 1.0 for next iteration
+2026-12-16 17:42:34,195  INFO      CHROMA DISCONNECTED /dev/ttyUSB1
+2026-12-16 17:42:35,495  INFO      CHROMA DISCONNECTED /dev/ttyUSB0
+2026-12-16 17:42:41,496  INFO      KT002 CLOSED KT002_B
+2026-12-16 17:42:48,497  INFO      KT002 CLOSED KT002_D
+2026-12-16 17:42:55,498  INFO      KT002 CLOSED KT002_C
+2026-12-16 17:43:02,498  INFO      KT002 CLOSED KT002_A
+2026-12-16 17:43:04,499  INFO      WT310 DISCONNECTED
+2026-12-16 17:43:04,500  INFO      EXECUTE END
+2026-12-16 17:43:04,506  INFO      CSV report: /home/pi/Documents/github/DoE6/reports/20261216_174304_C1_C2_C3_A1_PD20_PD20_BC5v1.5A_BC5v1.5A.csv
+2026-12-16 17:43:05,041  INFO      Excel report: /home/pi/Documents/github/DoE6/reports/20261216_174304_C1_C2_C3_A1_PD20_PD20_BC5v1.5A_BC5v1.5A.xlsx
+2026-12-16 17:54:55,005  INFO      ============================================================
+2026-12-16 17:54:55,005  INFO      CAPTURING NO_LOAD BASELINE (WT310 only)
+2026-12-16 17:54:55,006  INFO      ============================================================
+2026-12-16 17:54:55,006  WARNING   WT310 not connected, NO_LOAD will use default 0.0W
+2026-12-16 17:54:55,006  INFO      ============================================================
+2026-12-16 17:54:55,006  INFO      NO_LOAD BASELINE CAPTURED
+2026-12-16 17:54:55,006  INFO      ============================================================
+2026-12-16 17:54:55,007  INFO      ✅ NO_LOAD captured: 0.0W
+2026-12-16 17:54:55,013  INFO      execute_by_name: scenario=A1 allocation=BC12
+2026-12-16 17:54:55,013  INFO      Attempting to reconnect WT310 before NO_LOAD capture...
+2026-12-16 17:54:55,019  INFO      ✅ WT310 reconnected: /dev/usbtmc0
+2026-12-16 17:54:55,020  INFO      ============================================================
+2026-12-16 17:54:55,021  INFO      CAPTURING NO_LOAD BASELINE (WT310 only)
+2026-12-16 17:54:55,021  INFO      ============================================================
+2026-12-16 17:54:55,023  INFO      Reading WT310 NO_LOAD data...
+2026-12-16 17:54:55,029  INFO        ✅ WT310 NO_LOAD: Pi=0.251W  PF=0.0000
+2026-12-16 17:54:55,030  INFO      ============================================================
+2026-12-16 17:54:55,030  INFO      NO_LOAD BASELINE CAPTURED
+2026-12-16 17:54:55,031  INFO      ============================================================
+2026-12-16 17:54:55,031  INFO      Auto-captured NO_LOAD: 0.2507W
+2026-12-16 17:54:55,032  INFO      ============================================================
+2026-12-16 17:54:55,032  INFO      EXECUTE START  allocation={'A1': 'BC12'}
+2026-12-16 17:54:55,032  INFO      (LOAD_MODE: independent)
+2026-12-16 17:54:55,033  INFO      (MODE: Use provided NO_LOAD data)
+2026-12-16 17:54:55,033  INFO      ============================================================
+2026-12-16 17:54:55,033  INFO      Pre-cleanup: closing any existing connections...
+2026-12-16 17:54:55,034  INFO      CHROMA DISCONNECTED /dev/ttyUSB1
+2026-12-16 17:54:56,034  INFO      CHROMA DISCONNECTED /dev/ttyUSB0
+2026-12-16 17:54:58,035  INFO      Waiting for serial ports to fully release (15s)...
+2026-12-16 17:55:13,037  INFO      ============================================================
+2026-12-16 17:55:13,037  INFO      ADDING PROVIDED NO_LOAD DATA (at beginning)
+2026-12-16 17:55:13,037  INFO      ============================================================
+2026-12-16 17:55:13,038  INFO        ✅ NO_LOAD record added: 0.251W
+2026-12-16 17:55:13,038  INFO      Ports: ['A1'] | Combinations: 1
+2026-12-16 17:55:13,038  INFO      Building fresh controllers (after cleanup delay)...
+2026-12-16 17:55:15,039  INFO      Built 4 controllers
+2026-12-16 17:55:15,039  INFO      Extra cleanup delay for Lua state (15s)...
+2026-12-16 17:55:30,039  INFO      Waiting for device reset (5s)...
+2026-12-16 17:55:35,040  INFO      KT002 CONNECT KT002_B (1/4)
+2026-12-16 17:56:02,419  INFO      KT002 RESET KT002_B
+2026-12-16 17:56:10,721  INFO      KT002 DRAIN KT002_B
+2026-12-16 17:56:10,870  INFO      KT002 LUA REGISTERED KT002_B (timeout=5.0s, attempts=3)
+2026-12-16 17:56:10,871  INFO      KT002 CONNECTED KT002_B
+2026-12-16 17:56:10,871  INFO      KT002 CONNECT KT002_D (2/4)
+2026-12-16 17:56:36,196  INFO      KT002 RESET KT002_D
+2026-12-16 17:56:45,650  INFO      KT002 DRAIN KT002_D
+2026-12-16 17:56:47,200  INFO      KT002 LUA REGISTERED KT002_D (timeout=5.0s, attempts=3)
+2026-12-16 17:56:47,201  INFO      KT002 CONNECTED KT002_D
+2026-12-16 17:56:47,202  INFO      KT002 CONNECT KT002_C (3/4)
+2026-12-16 17:57:14,632  INFO      KT002 RESET KT002_C
+2026-12-16 17:57:24,085  INFO      KT002 DRAIN KT002_C
+2026-12-16 17:57:25,635  INFO      KT002 LUA REGISTERED KT002_C (timeout=5.0s, attempts=3)
+2026-12-16 17:57:25,635  INFO      KT002 CONNECTED KT002_C
+2026-12-16 17:57:25,636  INFO      KT002 CONNECT KT002_A (4/4)
+2026-12-16 17:57:25,636  INFO      Device KT002_A is #4, using extended delay (3s)
+2026-12-16 17:57:51,317  INFO      KT002 RESET KT002_A
+2026-12-16 17:58:00,770  INFO      KT002 DRAIN KT002_A
+2026-12-16 17:58:02,320  INFO      KT002 LUA REGISTERED KT002_A (timeout=8.0s, attempts=5)
+2026-12-16 17:58:02,320  INFO      KT002 CONNECTED KT002_A
+2026-12-16 17:58:03,322  INFO      CHROMA CONNECT /dev/ttyUSB1
+2026-12-16 17:58:03,330  INFO      CHROMA CONNECTED /dev/ttyUSB1
+2026-12-16 17:58:03,331  INFO      CHROMA CONNECT /dev/ttyUSB0
+2026-12-16 17:58:03,342  INFO      CHROMA CONNECTED /dev/ttyUSB0
+2026-12-16 17:58:03,343  INFO      COMBO [1/1]: A1 5V/2.4A
+2026-12-16 17:58:03,344  INFO        A1 protocol='BC1.2', checking BC...
+2026-12-16 17:58:04,345  INFO        A1 BC (5V fixed): 5.000V  PDO=0
+2026-12-16 17:58:05,346  INFO        A1 CH3 check #1: 4.938V (expect 2.5~7.5V)
+2026-12-16 17:58:05,346  INFO        Load mode: independent (獨立測試)
+2026-12-16 17:58:05,347  INFO        LOAD 25%
+2026-12-16 17:58:06,447  INFO        CH3 load_on (25%)
+2026-12-16 17:58:07,451  INFO        Ramp done: 10 steps × 100ms
+2026-12-16 17:58:10,552  INFO        A1 CH3 25%: 4.726V / 0.605A
+2026-12-16 17:58:11,058  INFO        WT310 25%: Pi=3.811W  PF=0.3034
+2026-12-16 17:58:11,560  INFO        LOAD 50%
+2026-12-16 17:58:12,561  INFO        CH3 load_on (50%)
+2026-12-16 17:58:13,565  INFO        Ramp done: 10 steps × 100ms
+2026-12-16 17:58:16,666  INFO        A1 CH3 50%: 4.701V / 1.206A
+2026-12-16 17:58:17,172  INFO        WT310 50%: Pi=7.419W  PF=0.3442
+2026-12-16 17:58:17,673  INFO        LOAD 75%
+2026-12-16 17:58:18,674  INFO        CH3 load_on (75%)
+2026-12-16 17:58:19,676  INFO        Ramp done: 10 steps × 100ms
+2026-12-16 17:58:22,778  INFO        A1 CH3 75%: 4.529V / 1.808A
+2026-12-16 17:58:23,284  INFO        WT310 75%: Pi=11.085W  PF=0.3736
+2026-12-16 17:58:23,785  INFO        LOAD 100%
+2026-12-16 17:58:24,786  INFO        CH3 load_on (100%)
+2026-12-16 17:58:25,789  INFO        Ramp done: 10 steps × 100ms
+2026-12-16 17:58:28,890  INFO        A1 CH3 100%: 4.366V / 2.409A
+2026-12-16 17:58:29,396  INFO        WT310 100%: Pi=14.956W  PF=0.4043
+2026-12-16 17:58:30,923  INFO      CHROMA DISCONNECTED /dev/ttyUSB1
+2026-12-16 17:58:32,199  INFO      CHROMA DISCONNECTED /dev/ttyUSB0
+2026-12-16 17:58:38,199  INFO      KT002 CLOSED KT002_B
+2026-12-16 17:58:45,200  INFO      KT002 CLOSED KT002_D
+2026-12-16 17:58:52,201  INFO      KT002 CLOSED KT002_C
+2026-12-16 17:58:59,202  INFO      KT002 CLOSED KT002_A
+2026-12-16 17:59:01,202  INFO      WT310 DISCONNECTED
+2026-12-16 17:59:01,203  INFO      EXECUTE END
+2026-12-16 17:59:01,204  INFO      CSV report: /home/pi/Documents/github/DoE6/reports/20261216_175901_A1_BC12.csv
+2026-12-16 17:59:01,331  INFO      Excel report: /home/pi/Documents/github/DoE6/reports/20261216_175901_A1_BC12.xlsx
+2026-12-16 18:02:07,213  INFO      ============================================================
+2026-12-16 18:02:07,214  INFO      🔄 Pre-capturing NO_LOAD baseline (once)...
+2026-12-16 18:02:07,214  INFO      ============================================================
+2026-12-16 18:02:07,214  INFO      ============================================================
+2026-12-16 18:02:07,215  INFO      CAPTURING NO_LOAD BASELINE (WT310 only)
+2026-12-16 18:02:07,215  INFO      ============================================================
+2026-12-16 18:02:07,215  WARNING   WT310 not connected, NO_LOAD will use default 0.0W
+2026-12-16 18:02:07,215  INFO      ============================================================
+2026-12-16 18:02:07,215  INFO      NO_LOAD BASELINE CAPTURED
+2026-12-16 18:02:07,215  INFO      ============================================================
+2026-12-16 18:02:07,215  INFO      ✅ NO_LOAD captured: 0.0W
+2026-12-16 18:02:07,216  WARNING   [C1] PD65: Attempt 1 failed: name 'load_mode' is not defined
+2026-12-16 18:02:07,216  INFO      🔄 RETRY 1/2: [C1] PD65
+2026-12-16 18:02:09,217  WARNING   [C1] PD65: Attempt 2 failed: name 'load_mode' is not defined
+2026-12-16 18:02:09,217  INFO      🔄 RETRY 2/2: [C1] PD65
+2026-12-16 18:02:11,217  ERROR     ❌ FAILED after 3 attempts: name 'load_mode' is not defined
+2026-12-16 18:02:11,218  INFO      🔧 Deep cleanup between jobs (10s)...
+2026-12-16 18:02:21,218  WARNING   [C2] PD20: Attempt 1 failed: name 'load_mode' is not defined
+2026-12-16 18:02:21,218  INFO      🔄 RETRY 1/2: [C2] PD20
+2026-12-16 18:02:23,219  WARNING   [C2] PD20: Attempt 2 failed: name 'load_mode' is not defined
+2026-12-16 18:02:23,219  INFO      🔄 RETRY 2/2: [C2] PD20
+2026-12-16 18:02:25,220  ERROR     ❌ FAILED after 3 attempts: name 'load_mode' is not defined
+2026-12-16 18:02:25,220  INFO      🔧 Deep cleanup between jobs (10s)...
+2026-12-16 18:02:35,220  WARNING   [A1] BC12: Attempt 1 failed: name 'load_mode' is not defined
+2026-12-16 18:02:35,221  INFO      🔄 RETRY 1/2: [A1] BC12
+2026-12-16 18:02:37,221  WARNING   [A1] BC12: Attempt 2 failed: name 'load_mode' is not defined
+2026-12-16 18:02:37,221  INFO      🔄 RETRY 2/2: [A1] BC12
+2026-12-16 18:02:39,222  ERROR     ❌ FAILED after 3 attempts: name 'load_mode' is not defined
+2026-12-16 18:02:39,222  INFO      🔧 Deep cleanup between jobs (10s)...
+2026-12-16 18:02:49,223  WARNING   [A2] BC12: Attempt 1 failed: name 'load_mode' is not defined
+2026-12-16 18:02:49,223  INFO      🔄 RETRY 1/2: [A2] BC12
+2026-12-16 18:02:51,224  WARNING   [A2] BC12: Attempt 2 failed: name 'load_mode' is not defined
+2026-12-16 18:02:51,224  INFO      🔄 RETRY 2/2: [A2] BC12
+2026-12-16 18:02:53,225  ERROR     ❌ FAILED after 3 attempts: name 'load_mode' is not defined
+2026-12-16 18:02:53,225  INFO      🔧 Deep cleanup between jobs (10s)...
+2026-12-16 18:03:03,225  WARNING   [C1+C2] PD45+PD20: Attempt 1 failed: name 'load_mode' is not defined
+2026-12-16 18:03:03,226  INFO      🔄 RETRY 1/2: [C1+C2] PD45+PD20
+2026-12-16 18:03:05,227  WARNING   [C1+C2] PD45+PD20: Attempt 2 failed: name 'load_mode' is not defined
+2026-12-16 18:03:05,227  INFO      🔄 RETRY 2/2: [C1+C2] PD45+PD20
+2026-12-16 18:03:07,228  ERROR     ❌ FAILED after 3 attempts: name 'load_mode' is not defined
+2026-12-16 18:03:07,228  INFO      🔧 Deep cleanup between jobs (10s)...
+2026-12-16 18:03:17,229  WARNING   [A1+A2] BC15+BC15: Attempt 1 failed: name 'load_mode' is not defined
+2026-12-16 18:03:17,229  INFO      🔄 RETRY 1/2: [A1+A2] BC15+BC15
+2026-12-16 18:03:19,230  WARNING   [A1+A2] BC15+BC15: Attempt 2 failed: name 'load_mode' is not defined
+2026-12-16 18:03:19,230  INFO      🔄 RETRY 2/2: [A1+A2] BC15+BC15
+2026-12-16 18:03:21,231  ERROR     ❌ FAILED after 3 attempts: name 'load_mode' is not defined
+2026-12-16 18:03:21,231  INFO      🔧 Deep cleanup between jobs (10s)...
+2026-12-16 18:03:31,232  WARNING   [C1+C2+A1] PD30+PD20+BC12: Attempt 1 failed: name 'load_mode' is not defined
+2026-12-16 18:03:31,232  INFO      🔄 RETRY 1/2: [C1+C2+A1] PD30+PD20+BC12
+2026-12-16 18:03:33,233  WARNING   [C1+C2+A1] PD30+PD20+BC12: Attempt 2 failed: name 'load_mode' is not defined
+2026-12-16 18:03:33,233  INFO      🔄 RETRY 2/2: [C1+C2+A1] PD30+PD20+BC12
+2026-12-16 18:03:35,233  ERROR     ❌ FAILED after 3 attempts: name 'load_mode' is not defined
+2026-12-16 18:03:35,234  INFO      🔧 Deep cleanup between jobs (10s)...
+2026-12-16 18:03:45,235  WARNING   [C1+A1+A2] PD45+BC5+BC5: Attempt 1 failed: name 'load_mode' is not defined
+2026-12-16 18:03:45,235  INFO      🔄 RETRY 1/2: [C1+A1+A2] PD45+BC5+BC5
+2026-12-16 18:03:47,235  WARNING   [C1+A1+A2] PD45+BC5+BC5: Attempt 2 failed: name 'load_mode' is not defined
+2026-12-16 18:03:47,236  INFO      🔄 RETRY 2/2: [C1+A1+A2] PD45+BC5+BC5
+2026-12-16 18:03:49,236  ERROR     ❌ FAILED after 3 attempts: name 'load_mode' is not defined
+2026-12-16 18:03:49,237  INFO      🔧 Deep cleanup between jobs (10s)...
+2026-12-16 18:03:59,237  WARNING   [C1+C2+A1+A2] PD5+PD5+BC5+PD5: Attempt 1 failed: name 'load_mode' is not defined
+2026-12-16 18:03:59,237  INFO      🔄 RETRY 1/2: [C1+C2+A1+A2] PD5+PD5+BC5+PD5
+2026-12-16 18:04:01,238  WARNING   [C1+C2+A1+A2] PD5+PD5+BC5+PD5: Attempt 2 failed: name 'load_mode' is not defined
+2026-12-16 18:04:01,238  INFO      🔄 RETRY 2/2: [C1+C2+A1+A2] PD5+PD5+BC5+PD5
+2026-12-16 18:04:03,239  ERROR     ❌ FAILED after 3 attempts: name 'load_mode' is not defined
+2026-12-16 18:04:03,239  INFO      🔧 Deep cleanup between jobs (10s)...

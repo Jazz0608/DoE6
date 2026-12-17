@@ -1,0 +1,35 @@
+2026-11-20 11:59:22,606  INFO      Log file: /home/pi/Documents/github/DoE6/logs/execution_20261120_115922.log
+2026-11-20 11:59:22,655  INFO      Loaded 20 power profiles
+2026-11-20 11:59:22,659  INFO      Chroma port map: ['C1', 'C2', 'A1', 'A2']
+2026-11-20 11:59:36,046  INFO      execute_by_name: scenario=C1 allocation=65
+2026-11-20 11:59:36,047  INFO      ============================================================
+2026-11-20 11:59:36,048  INFO      EXECUTE START  allocation={'C1': 65}
+2026-11-20 11:59:36,048  INFO      ============================================================
+2026-11-20 11:59:36,049  INFO      KT002 CONNECT KT002_A
+2026-11-20 11:59:36,273  INFO      KT002 CONNECTED KT002_A
+2026-11-20 11:59:36,273  INFO      KT002 CONNECT KT002_D
+2026-11-20 11:59:36,394  INFO      KT002 CONNECTED KT002_D
+2026-11-20 11:59:36,394  INFO      KT002 CONNECT KT002_C
+2026-11-20 11:59:36,519  INFO      KT002 CONNECTED KT002_C
+2026-11-20 11:59:36,519  INFO      KT002 CONNECT KT002_B
+2026-11-20 11:59:36,650  INFO      KT002 CONNECTED KT002_B
+2026-11-20 11:59:36,651  INFO      CHROMA CONNECT /dev/ttyUSB0
+2026-11-20 11:59:36,662  INFO      CHROMA CONNECTED /dev/ttyUSB0
+2026-11-20 11:59:36,662  INFO      CHROMA CONNECT /dev/ttyUSB1
+2026-11-20 11:59:36,672  INFO      CHROMA CONNECTED /dev/ttyUSB1
+2026-11-20 11:59:36,674  INFO      PORT C1 | device=KT002_A | profile=PD65 | PDOs=4
+2026-11-20 11:59:36,674  INFO        PDO 5V / 3.0A
+2026-11-20 11:59:55,936  ERROR       KT002 ERROR C1 5V: Lua putchar setup ACK 0x80010003 was not received after 5 attempts; recent_headers=[]
+2026-11-20 11:59:55,936  INFO        PDO 9V / 3.0A
+2026-11-20 12:00:15,196  ERROR       KT002 ERROR C1 9V: Lua putchar setup ACK 0x80010003 was not received after 5 attempts; recent_headers=[]
+2026-11-20 12:00:15,197  INFO        PDO 12V / 3.0A
+2026-11-20 12:00:34,456  ERROR       KT002 ERROR C1 12V: Lua putchar setup ACK 0x80010003 was not received after 5 attempts; recent_headers=[]
+2026-11-20 12:00:34,457  INFO        PDO 20V / 3.25A
+2026-11-20 12:00:53,717  ERROR       KT002 ERROR C1 20V: Lua putchar setup ACK 0x80010003 was not received after 5 attempts; recent_headers=[]
+2026-11-20 12:00:54,007  INFO      CHROMA DISCONNECTED /dev/ttyUSB0
+2026-11-20 12:00:54,033  INFO      CHROMA DISCONNECTED /dev/ttyUSB1
+2026-11-20 12:00:59,034  INFO      KT002 CLOSED KT002_A
+2026-11-20 12:01:04,035  INFO      KT002 CLOSED KT002_D
+2026-11-20 12:01:09,036  INFO      KT002 CLOSED KT002_C
+2026-11-20 12:01:14,036  INFO      KT002 CLOSED KT002_B
+2026-11-20 12:01:14,037  INFO      EXECUTE END

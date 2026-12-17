@@ -1,0 +1,86 @@
+2026-12-10 15:11:16,960  INFO      Log file: /home/pi/Documents/github/DoE6/logs/execution_20261210_151116.log
+2026-12-10 15:11:17,007  INFO      Loaded 18 power profiles
+2026-12-10 15:11:17,011  INFO      Using fallback port /dev/ttyUSB1 for CHROMA_1
+2026-12-10 15:11:17,012  INFO      Using fallback port /dev/ttyUSB0 for CHROMA_2
+2026-12-10 15:11:17,012  INFO      Chroma port map: ['C3', 'A1', 'C1', 'C2']
+2026-12-10 15:11:17,015  INFO      WT310 connected: /dev/usbtmc0
+2026-12-10 15:11:45,326  INFO      execute_by_name: scenario=A1 allocation=BC12
+2026-12-10 15:11:45,327  INFO      ============================================================
+2026-12-10 15:11:45,328  INFO      EXECUTE START  allocation={'A1': 'BC12'}
+2026-12-10 15:11:45,328  INFO      ============================================================
+2026-12-10 15:11:45,328  INFO      Pre-cleanup: closing any existing connections...
+2026-12-10 15:11:45,329  INFO      CHROMA DISCONNECTED /dev/ttyUSB1
+2026-12-10 15:11:46,329  INFO      CHROMA DISCONNECTED /dev/ttyUSB0
+2026-12-10 15:11:48,330  INFO      WT310 DISCONNECTED
+2026-12-10 15:11:48,831  INFO      Waiting for serial ports to fully release (15s)...
+2026-12-10 15:12:03,831  INFO      Ports: ['A1'] | Combinations: 1
+2026-12-10 15:12:03,832  INFO      Building fresh controllers (after cleanup delay)...
+2026-12-10 15:12:05,834  INFO      Built 4 controllers
+2026-12-10 15:12:05,834  INFO      Extra cleanup delay for Lua state (15s)...
+2026-12-10 15:12:20,835  INFO      Waiting for device reset (5s)...
+2026-12-10 15:12:25,836  INFO      KT002 CONNECT KT002_A (1/4)
+2026-12-10 15:12:51,966  INFO      KT002 RESET KT002_A
+2026-12-10 15:13:01,420  INFO      KT002 DRAIN KT002_A
+2026-12-10 15:13:01,718  INFO      KT002 LUA REGISTERED KT002_A (timeout=3.0s, attempts=3)
+2026-12-10 15:13:01,718  INFO      KT002 CONNECTED KT002_A
+2026-12-10 15:13:01,719  INFO      KT002 CONNECT KT002_D (2/4)
+2026-12-10 15:13:26,994  INFO      KT002 RESET KT002_D
+2026-12-10 15:13:34,696  INFO      KT002 DRAIN KT002_D
+2026-12-10 15:13:34,846  INFO      KT002 LUA REGISTERED KT002_D (timeout=3.0s, attempts=3)
+2026-12-10 15:13:34,847  INFO      KT002 CONNECTED KT002_D
+2026-12-10 15:13:34,848  INFO      KT002 CONNECT KT002_C (3/4)
+2026-12-10 15:13:59,527  INFO      KT002 RESET KT002_C
+2026-12-10 15:14:06,730  INFO      KT002 DRAIN KT002_C
+2026-12-10 15:14:06,880  INFO      KT002 LUA REGISTERED KT002_C (timeout=3.0s, attempts=3)
+2026-12-10 15:14:06,882  INFO      KT002 CONNECTED KT002_C
+2026-12-10 15:14:06,884  INFO      KT002 CONNECT KT002_B (4/4)
+2026-12-10 15:14:06,885  INFO      Device KT002_B is #4, using extended delay (3s)
+2026-12-10 15:14:16,582  INFO      KT002 RESET KT002_B
+2026-12-10 15:14:18,835  INFO      KT002 DRAIN KT002_B
+2026-12-10 15:14:19,038  INFO      KT002 LUA REGISTERED KT002_B (timeout=5.0s, attempts=5)
+2026-12-10 15:14:19,038  INFO      KT002 CONNECTED KT002_B
+2026-12-10 15:14:20,039  INFO      CHROMA CONNECT /dev/ttyUSB1
+2026-12-10 15:14:20,048  INFO      CHROMA CONNECTED /dev/ttyUSB1
+2026-12-10 15:14:20,049  INFO      CHROMA CONNECT /dev/ttyUSB0
+2026-12-10 15:14:20,058  INFO      CHROMA CONNECTED /dev/ttyUSB0
+2026-12-10 15:14:20,059  INFO      COMBO [1/1]: A1 5V/2.4A
+2026-12-10 15:14:20,060  INFO        A1 protocol='BC1.2', checking BC...
+2026-12-10 15:14:21,069  INFO        A1 BC (5V fixed): 5.000V  PDO=0
+2026-12-10 15:14:22,071  INFO        A1 CH3 check #1: 4.938V (expect 4.2~5.8V)
+2026-12-10 15:14:22,072  INFO        LOAD 25%
+2026-12-10 15:14:23,172  INFO        CH3 load_on (25%)
+2026-12-10 15:14:24,176  INFO        Ramp done: 10 steps × 100ms
+2026-12-10 15:14:27,278  INFO        A1 CH3 25%: 4.605V / 0.603A
+2026-12-10 15:14:27,779  WARNING     WT310 connection lost, attempting to reconnect...
+2026-12-10 15:14:27,781  INFO        WT310 reconnected: /dev/usbtmc0
+2026-12-10 15:14:27,786  INFO        WT310 25%: Pi=3.787W  PF=0.2965
+2026-12-10 15:14:28,287  INFO        LOAD 50%
+2026-12-10 15:14:29,289  INFO        CH3 load_on (50%)
+2026-12-10 15:14:30,294  INFO        Ramp done: 10 steps × 100ms
+2026-12-10 15:14:33,396  INFO        A1 CH3 50%: 4.586V / 1.207A
+2026-12-10 15:14:33,903  INFO        WT310 50%: Pi=7.394W  PF=0.3378
+2026-12-10 15:14:34,405  INFO        LOAD 75%
+2026-12-10 15:14:35,406  INFO        CH3 load_on (75%)
+2026-12-10 15:14:36,409  INFO        Ramp done: 10 steps × 100ms
+2026-12-10 15:14:39,511  INFO        A1 CH3 75%: 4.414V / 1.808A
+2026-12-10 15:14:40,017  INFO        WT310 75%: Pi=11.059W  PF=0.3684
+2026-12-10 15:14:40,521  INFO        LOAD 100%
+2026-12-10 15:14:41,523  INFO        CH3 load_on (100%)
+2026-12-10 15:14:42,528  INFO        Ramp done: 10 steps × 100ms
+2026-12-10 15:14:45,630  INFO        A1 CH3 100%: 4.296V / 2.408A
+2026-12-10 15:14:46,136  INFO        WT310 100%: Pi=14.976W  PF=0.3930
+2026-12-10 15:14:46,637  INFO      ============================================================
+2026-12-10 15:14:46,637  INFO      NO LOAD TEST
+2026-12-10 15:14:46,638  INFO      ============================================================
+2026-12-10 15:14:47,638  INFO        Waiting for WT310 reading...
+2026-12-10 15:14:47,644  INFO        WT310 NO LOAD: Pi=0.214W
+2026-12-10 15:14:48,935  INFO      CHROMA DISCONNECTED /dev/ttyUSB1
+2026-12-10 15:14:49,961  INFO      CHROMA DISCONNECTED /dev/ttyUSB0
+2026-12-10 15:14:55,963  INFO      KT002 CLOSED KT002_A
+2026-12-10 15:15:02,964  INFO      KT002 CLOSED KT002_D
+2026-12-10 15:15:09,965  INFO      KT002 CLOSED KT002_C
+2026-12-10 15:15:16,966  INFO      KT002 CLOSED KT002_B
+2026-12-10 15:15:18,966  INFO      WT310 DISCONNECTED
+2026-12-10 15:15:18,967  INFO      EXECUTE END
+2026-12-10 15:15:18,969  INFO      CSV report: /home/pi/Documents/github/DoE6/reports/20261210_151518_A1_BC12.csv
+2026-12-10 15:15:19,018  WARNING   Excel export failed: name 'cells_to_highlight' is not defined

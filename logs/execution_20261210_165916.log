@@ -1,0 +1,52 @@
+2026-12-10 16:59:16,205  INFO      Log file: /home/pi/Documents/github/DoE6/logs/execution_20261210_165916.log
+2026-12-10 16:59:16,252  INFO      Loaded 18 power profiles
+2026-12-10 16:59:16,257  INFO      Using fallback port /dev/ttyUSB1 for CHROMA_1
+2026-12-10 16:59:16,257  INFO      Using fallback port /dev/ttyUSB0 for CHROMA_2
+2026-12-10 16:59:16,258  INFO      Chroma port map: ['C3', 'A1', 'C1', 'C2']
+2026-12-10 16:59:16,261  INFO      WT310 connected: /dev/usbtmc0
+2026-12-10 16:59:40,529  INFO      execute_by_name: scenario=A1 allocation=BC12
+2026-12-10 16:59:40,530  INFO      ============================================================
+2026-12-10 16:59:40,531  INFO      EXECUTE START  allocation={'A1': 'BC12'}
+2026-12-10 16:59:40,532  INFO      ============================================================
+2026-12-10 16:59:40,532  INFO      Pre-cleanup: closing any existing connections...
+2026-12-10 16:59:40,532  INFO      CHROMA DISCONNECTED /dev/ttyUSB1
+2026-12-10 16:59:41,533  INFO      CHROMA DISCONNECTED /dev/ttyUSB0
+2026-12-10 16:59:43,533  INFO      WT310 DISCONNECTED
+2026-12-10 16:59:44,034  INFO      Waiting for serial ports to fully release (15s)...
+2026-12-10 16:59:59,035  INFO      Ports: ['A1'] | Combinations: 1
+2026-12-10 16:59:59,036  INFO      Building fresh controllers (after cleanup delay)...
+2026-12-10 17:00:01,036  INFO      Built 4 controllers
+2026-12-10 17:00:01,037  INFO      Extra cleanup delay for Lua state (15s)...
+2026-12-10 17:00:16,037  INFO      Waiting for device reset (5s)...
+2026-12-10 17:00:21,038  INFO      KT002 CONNECT KT002_A (1/4)
+2026-12-10 17:00:42,213  INFO      KT002 RESET KT002_A
+2026-12-10 17:00:51,416  INFO      KT002 DRAIN KT002_A
+2026-12-10 17:00:52,966  INFO      KT002 LUA REGISTERED KT002_A (timeout=3.0s, attempts=3)
+2026-12-10 17:00:52,967  INFO      KT002 CONNECTED KT002_A
+2026-12-10 17:00:52,967  INFO      KT002 CONNECT KT002_D (2/4)
+2026-12-10 17:01:16,691  INFO      KT002 RESET KT002_D
+2026-12-10 17:01:26,144  INFO      KT002 DRAIN KT002_D
+2026-12-10 17:01:26,943  INFO      KT002 LUA REGISTERED KT002_D (timeout=3.0s, attempts=3)
+2026-12-10 17:01:26,944  INFO      KT002 CONNECTED KT002_D
+2026-12-10 17:01:26,945  INFO      KT002 CONNECT KT002_C (3/4)
+2026-12-10 17:01:35,625  INFO      KT002 RESET KT002_C
+2026-12-10 17:01:37,879  INFO      KT002 DRAIN KT002_C
+2026-12-10 17:01:49,035  WARNING   KT002 LUA REGISTER failed, retrying binary protocol: Lua putchar setup ACK 0x80010003 was not received after 3 attempts; recent_headers=[]
+2026-12-10 17:01:52,087  WARNING   KT002 RESET attempt 1/3 failed: expected KT002 acknowledgement 0x80000009 was not received before timeout
+2026-12-10 17:02:08,764  INFO      KT002 RESET KT002_C
+2026-12-10 17:02:11,018  INFO      KT002 DRAIN KT002_C
+2026-12-10 17:02:22,174  WARNING   KT002 LUA REGISTER failed, retrying binary protocol: Lua putchar setup ACK 0x80010003 was not received after 3 attempts; recent_headers=[]
+2026-12-10 17:02:25,226  WARNING   KT002 RESET attempt 2/3 failed: expected KT002 acknowledgement 0x80000009 was not received before timeout
+2026-12-10 17:02:41,904  INFO      KT002 RESET KT002_C
+2026-12-10 17:02:44,158  INFO      KT002 DRAIN KT002_C
+2026-12-10 17:02:55,314  WARNING   KT002 LUA REGISTER failed, retrying binary protocol: Lua putchar setup ACK 0x80010003 was not received after 3 attempts; recent_headers=[]
+2026-12-10 17:02:58,366  WARNING   KT002 RESET attempt 3/3 failed: expected KT002 acknowledgement 0x80000009 was not received before timeout
+2026-12-10 17:03:03,366  ERROR     KT002 CONNECT FAILED KT002_C: expected KT002 acknowledgement 0x80000009 was not received before timeout
+2026-12-10 17:03:03,367  INFO      CHROMA DISCONNECTED /dev/ttyUSB1
+2026-12-10 17:03:04,367  INFO      CHROMA DISCONNECTED /dev/ttyUSB0
+2026-12-10 17:03:10,368  INFO      KT002 CLOSED KT002_A
+2026-12-10 17:03:17,369  INFO      KT002 CLOSED KT002_D
+2026-12-10 17:03:19,370  INFO      KT002 CLOSED KT002_C
+2026-12-10 17:03:21,370  INFO      KT002 CLOSED KT002_B
+2026-12-10 17:03:23,372  INFO      WT310 DISCONNECTED
+2026-12-10 17:03:23,372  INFO      EXECUTE END
